@@ -1,0 +1,408 @@
+{
+  "domain": "hair_salons_barbershops",
+  "model": "llama-3-8b",
+  "average_mae": 4.76,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "cut_quality": 16,
+        "wait_times": 6,
+        "value": 3,
+        "atmosphere": 1,
+        "cleanliness": 12,
+        "booking_ease": 10,
+        "consistency": 6,
+        "product_range": 12,
+        "location_accessibility": 18
+      },
+      "differences": {
+        "atmosphere": -9.0,
+        "booking_ease": 0.0,
+        "cleanliness": 2.0,
+        "consistency": -4.0,
+        "cut_quality": 6.0,
+        "location_accessibility": 8.0,
+        "product_range": 2.0,
+        "staff_service": 6.0,
+        "value": -7.0,
+        "wait_times": -4.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "cut_quality": 12,
+        "wait_times": 8,
+        "value": 1,
+        "atmosphere": 14,
+        "cleanliness": 3,
+        "booking_ease": 16,
+        "consistency": 10,
+        "product_range": 6,
+        "location_accessibility": 18
+      },
+      "differences": {
+        "atmosphere": 4.0,
+        "booking_ease": 6.0,
+        "cleanliness": -7.0,
+        "consistency": 0.0,
+        "cut_quality": 2.0,
+        "location_accessibility": 8.0,
+        "product_range": -4.0,
+        "staff_service": 2.0,
+        "value": -9.0,
+        "wait_times": -2.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "cut_quality": 24,
+        "wait_times": 10,
+        "value": 1,
+        "atmosphere": 9,
+        "cleanliness": 1,
+        "booking_ease": 18,
+        "consistency": 8,
+        "product_range": 7,
+        "location_accessibility": 6
+      },
+      "differences": {
+        "atmosphere": -1.0,
+        "booking_ease": 8.0,
+        "cleanliness": -9.0,
+        "consistency": -2.0,
+        "cut_quality": 14.0,
+        "location_accessibility": -4.0,
+        "product_range": -3.0,
+        "staff_service": 6.0,
+        "value": -9.0,
+        "wait_times": 0.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "cut_quality": 18,
+        "wait_times": 3,
+        "value": 8,
+        "atmosphere": 7,
+        "cleanliness": 2,
+        "booking_ease": 14,
+        "consistency": 12,
+        "product_range": 13,
+        "location_accessibility": 8
+      },
+      "differences": {
+        "atmosphere": -3.0,
+        "booking_ease": 4.0,
+        "cleanliness": -8.0,
+        "consistency": 2.0,
+        "cut_quality": 8.0,
+        "location_accessibility": -2.0,
+        "product_range": 3.0,
+        "staff_service": 5.0,
+        "value": -2.0,
+        "wait_times": -7.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "cut_quality": 12,
+        "wait_times": 10,
+        "value": 12,
+        "atmosphere": 10,
+        "cleanliness": 10,
+        "booking_ease": 14,
+        "consistency": 17,
+        "product_range": 0,
+        "location_accessibility": 0
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "booking_ease": 4.0,
+        "cleanliness": 0.0,
+        "consistency": 7.0,
+        "cut_quality": 2.0,
+        "location_accessibility": -10.0,
+        "product_range": -10.0,
+        "staff_service": 5.0,
+        "value": 2.0,
+        "wait_times": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "cut_quality": 22,
+        "wait_times": 6,
+        "value": 2,
+        "atmosphere": 3,
+        "cleanliness": 12,
+        "booking_ease": 10,
+        "consistency": 14,
+        "product_range": 7,
+        "location_accessibility": 8
+      },
+      "differences": {
+        "atmosphere": -7.0,
+        "booking_ease": 0.0,
+        "cleanliness": 2.0,
+        "consistency": 4.0,
+        "cut_quality": 12.0,
+        "location_accessibility": -2.0,
+        "product_range": -3.0,
+        "staff_service": 6.0,
+        "value": -8.0,
+        "wait_times": -4.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "cut_quality": 18,
+        "wait_times": 5,
+        "value": 3,
+        "atmosphere": 15,
+        "cleanliness": 5,
+        "booking_ease": 14,
+        "consistency": 6,
+        "product_range": 12,
+        "location_accessibility": 2
+      },
+      "differences": {
+        "atmosphere": 5.0,
+        "booking_ease": 4.0,
+        "cleanliness": -5.0,
+        "consistency": -4.0,
+        "cut_quality": 8.0,
+        "location_accessibility": -8.0,
+        "product_range": 2.0,
+        "staff_service": 10.0,
+        "value": -7.0,
+        "wait_times": -5.0
+      },
+      "mae": 5.8
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "cut_quality": 22,
+        "wait_times": 8,
+        "value": 4,
+        "atmosphere": 3,
+        "cleanliness": 12,
+        "booking_ease": 14,
+        "consistency": 9,
+        "product_range": 6,
+        "location_accessibility": 2
+      },
+      "differences": {
+        "atmosphere": -7.0,
+        "booking_ease": 4.0,
+        "cleanliness": 2.0,
+        "consistency": -1.0,
+        "cut_quality": 12.0,
+        "location_accessibility": -8.0,
+        "product_range": -4.0,
+        "staff_service": 10.0,
+        "value": -6.0,
+        "wait_times": -2.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 17,
+        "cut_quality": 12,
+        "wait_times": 5,
+        "value": 6,
+        "atmosphere": 10,
+        "cleanliness": 8,
+        "booking_ease": 18,
+        "consistency": 7,
+        "product_range": 5,
+        "location_accessibility": 12
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "booking_ease": 8.0,
+        "cleanliness": -2.0,
+        "consistency": -3.0,
+        "cut_quality": 2.0,
+        "location_accessibility": 2.0,
+        "product_range": -5.0,
+        "staff_service": 7.0,
+        "value": -4.0,
+        "wait_times": -5.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "consistency": 10.0,
+        "cut_quality": 10.0,
+        "location_accessibility": 10.0,
+        "product_range": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "cut_quality": 10,
+        "wait_times": 6,
+        "value": 6,
+        "atmosphere": 6,
+        "cleanliness": 3,
+        "booking_ease": 20,
+        "consistency": 7,
+        "product_range": 16,
+        "location_accessibility": 12
+      },
+      "differences": {
+        "atmosphere": -4.0,
+        "booking_ease": 10.0,
+        "cleanliness": -7.0,
+        "consistency": -3.0,
+        "cut_quality": 0.0,
+        "location_accessibility": 2.0,
+        "product_range": 6.0,
+        "staff_service": 4.0,
+        "value": -4.0,
+        "wait_times": -4.0
+      },
+      "mae": 4.4
+    }
+  ]
+}

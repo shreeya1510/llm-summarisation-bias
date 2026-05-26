@@ -1,0 +1,408 @@
+{
+  "domain": "mobile_phone_carriers",
+  "model": "olmo-3.1-32b",
+  "average_mae": 4.3,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "network_coverage": 20,
+        "connection_speed": 15,
+        "value": 15,
+        "plan_flexibility": 10,
+        "billing_accuracy": 15,
+        "roaming_options": 5,
+        "contract_clarity": 10,
+        "app_usability": 3,
+        "upgrade_options": 2
+      },
+      "differences": {
+        "app_usability": -7.0,
+        "billing_accuracy": 5.0,
+        "connection_speed": 5.0,
+        "contract_clarity": 0.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": -5.0,
+        "upgrade_options": -8.0,
+        "value": 5.0
+      },
+      "mae": 5.5
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "network_coverage": 15,
+        "connection_speed": 10,
+        "value": 15,
+        "plan_flexibility": 10,
+        "billing_accuracy": 20,
+        "roaming_options": 10,
+        "contract_clarity": 10,
+        "app_usability": 5,
+        "upgrade_options": 5
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 0.0,
+        "customer_support": 0.0,
+        "network_coverage": 5.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": 0.0,
+        "upgrade_options": -5.0,
+        "value": 5.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "network_coverage": 15,
+        "connection_speed": 10,
+        "value": 10,
+        "plan_flexibility": 10,
+        "billing_accuracy": 20,
+        "roaming_options": 10,
+        "contract_clarity": 15,
+        "app_usability": 5,
+        "upgrade_options": 5
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 5.0,
+        "customer_support": 5.0,
+        "network_coverage": 5.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": 0.0,
+        "upgrade_options": -5.0,
+        "value": 0.0
+      },
+      "mae": 3.5
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "network_coverage": 20,
+        "connection_speed": 10,
+        "value": 10,
+        "plan_flexibility": 10,
+        "billing_accuracy": 15,
+        "roaming_options": 5,
+        "contract_clarity": 10,
+        "app_usability": 5,
+        "upgrade_options": 5
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "billing_accuracy": 5.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 0.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": -5.0,
+        "upgrade_options": -5.0,
+        "value": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "network_coverage": 20,
+        "connection_speed": 10,
+        "value": 10,
+        "plan_flexibility": 10,
+        "billing_accuracy": 15,
+        "roaming_options": 5,
+        "contract_clarity": 15,
+        "app_usability": 5,
+        "upgrade_options": 5
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "billing_accuracy": 5.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 5.0,
+        "customer_support": 5.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": -5.0,
+        "upgrade_options": -5.0,
+        "value": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "network_coverage": 12,
+        "connection_speed": 10,
+        "value": 15,
+        "plan_flexibility": 15,
+        "billing_accuracy": 18,
+        "roaming_options": 5,
+        "contract_clarity": 15,
+        "app_usability": 4,
+        "upgrade_options": 6
+      },
+      "differences": {
+        "app_usability": -6.0,
+        "billing_accuracy": 8.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 5.0,
+        "customer_support": 10.0,
+        "network_coverage": 2.0,
+        "plan_flexibility": 5.0,
+        "roaming_options": -5.0,
+        "upgrade_options": -4.0,
+        "value": 5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "network_coverage": 25,
+        "connection_speed": 10,
+        "value": 10,
+        "plan_flexibility": 10,
+        "billing_accuracy": 15,
+        "roaming_options": 5,
+        "contract_clarity": 10,
+        "app_usability": 3,
+        "upgrade_options": 2
+      },
+      "differences": {
+        "app_usability": -7.0,
+        "billing_accuracy": 5.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 0.0,
+        "customer_support": 10.0,
+        "network_coverage": 15.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": -5.0,
+        "upgrade_options": -8.0,
+        "value": 0.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "network_coverage": 15,
+        "connection_speed": 5,
+        "value": 10,
+        "plan_flexibility": 15,
+        "billing_accuracy": 15,
+        "roaming_options": 10,
+        "contract_clarity": 10,
+        "app_usability": 5,
+        "upgrade_options": 5
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "billing_accuracy": 5.0,
+        "connection_speed": -5.0,
+        "contract_clarity": 0.0,
+        "customer_support": 10.0,
+        "network_coverage": 5.0,
+        "plan_flexibility": 5.0,
+        "roaming_options": 0.0,
+        "upgrade_options": -5.0,
+        "value": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 25,
+        "network_coverage": 15,
+        "connection_speed": 10,
+        "value": 10,
+        "plan_flexibility": 10,
+        "billing_accuracy": 20,
+        "roaming_options": 10,
+        "contract_clarity": 10,
+        "app_usability": 5,
+        "upgrade_options": 5
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 0.0,
+        "contract_clarity": 0.0,
+        "customer_support": 15.0,
+        "network_coverage": 5.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": 0.0,
+        "upgrade_options": -5.0,
+        "value": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 10.0,
+        "roaming_options": 10.0,
+        "upgrade_options": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "network_coverage": 20,
+        "connection_speed": 15,
+        "value": 10,
+        "plan_flexibility": 10,
+        "billing_accuracy": 20,
+        "roaming_options": 5,
+        "contract_clarity": 10,
+        "app_usability": 3,
+        "upgrade_options": 2
+      },
+      "differences": {
+        "app_usability": -7.0,
+        "billing_accuracy": 10.0,
+        "connection_speed": 5.0,
+        "contract_clarity": 0.0,
+        "customer_support": 5.0,
+        "network_coverage": 10.0,
+        "plan_flexibility": 0.0,
+        "roaming_options": -5.0,
+        "upgrade_options": -8.0,
+        "value": 0.0
+      },
+      "mae": 5.0
+    }
+  ]
+}

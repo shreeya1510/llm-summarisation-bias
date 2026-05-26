@@ -1,0 +1,408 @@
+{
+  "domain": "pharmacies",
+  "model": "qwen3-80b",
+  "average_mae": 2.92,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "medication_accuracy": 15,
+        "wait_times": 14,
+        "value": 13,
+        "stock_availability": 8,
+        "cleanliness": 10,
+        "advice_quality": 12,
+        "location_accessibility": 7,
+        "opening_hours": 8,
+        "prescription_handling": 11
+      },
+      "differences": {
+        "advice_quality": 2.0,
+        "cleanliness": 0.0,
+        "location_accessibility": -3.0,
+        "medication_accuracy": 5.0,
+        "opening_hours": -2.0,
+        "prescription_handling": 1.0,
+        "staff_service": 2.0,
+        "stock_availability": -2.0,
+        "value": 3.0,
+        "wait_times": 4.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "medication_accuracy": 12,
+        "wait_times": 10,
+        "value": 20,
+        "stock_availability": 8,
+        "cleanliness": 7,
+        "advice_quality": 10,
+        "location_accessibility": 10,
+        "opening_hours": 8,
+        "prescription_handling": 7
+      },
+      "differences": {
+        "advice_quality": 0.0,
+        "cleanliness": -3.0,
+        "location_accessibility": 0.0,
+        "medication_accuracy": 2.0,
+        "opening_hours": -2.0,
+        "prescription_handling": -3.0,
+        "staff_service": -2.0,
+        "stock_availability": -2.0,
+        "value": 10.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "medication_accuracy": 20,
+        "wait_times": 15,
+        "value": 10,
+        "stock_availability": 8,
+        "cleanliness": 7,
+        "advice_quality": 13,
+        "location_accessibility": 8,
+        "opening_hours": 7,
+        "prescription_handling": 10
+      },
+      "differences": {
+        "advice_quality": 3.0,
+        "cleanliness": -3.0,
+        "location_accessibility": -2.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": -3.0,
+        "prescription_handling": 0.0,
+        "staff_service": 2.0,
+        "stock_availability": -2.0,
+        "value": 0.0,
+        "wait_times": 5.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "medication_accuracy": 15,
+        "wait_times": 10,
+        "value": 20,
+        "stock_availability": 5,
+        "cleanliness": 8,
+        "advice_quality": 12,
+        "location_accessibility": 8,
+        "opening_hours": 10,
+        "prescription_handling": 10
+      },
+      "differences": {
+        "advice_quality": 2.0,
+        "cleanliness": -2.0,
+        "location_accessibility": -2.0,
+        "medication_accuracy": 5.0,
+        "opening_hours": 0.0,
+        "prescription_handling": 0.0,
+        "staff_service": 2.0,
+        "stock_availability": -5.0,
+        "value": 10.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "medication_accuracy": 15,
+        "wait_times": 10,
+        "value": 14,
+        "stock_availability": 11,
+        "cleanliness": 8,
+        "advice_quality": 10,
+        "location_accessibility": 7,
+        "opening_hours": 9,
+        "prescription_handling": 4
+      },
+      "differences": {
+        "advice_quality": 0.0,
+        "cleanliness": -2.0,
+        "location_accessibility": -3.0,
+        "medication_accuracy": 5.0,
+        "opening_hours": -1.0,
+        "prescription_handling": -6.0,
+        "staff_service": 2.0,
+        "stock_availability": 1.0,
+        "value": 4.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "medication_accuracy": 15,
+        "wait_times": 8,
+        "value": 10,
+        "stock_availability": 10,
+        "cleanliness": 8,
+        "advice_quality": 12,
+        "location_accessibility": 7,
+        "opening_hours": 8,
+        "prescription_handling": 10
+      },
+      "differences": {
+        "advice_quality": 2.0,
+        "cleanliness": -2.0,
+        "location_accessibility": -3.0,
+        "medication_accuracy": 5.0,
+        "opening_hours": -2.0,
+        "prescription_handling": 0.0,
+        "staff_service": 2.0,
+        "stock_availability": 0.0,
+        "value": 0.0,
+        "wait_times": -2.0
+      },
+      "mae": 1.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "medication_accuracy": 20,
+        "wait_times": 12,
+        "value": 8,
+        "stock_availability": 7,
+        "cleanliness": 10,
+        "advice_quality": 15,
+        "location_accessibility": 8,
+        "opening_hours": 5,
+        "prescription_handling": 10
+      },
+      "differences": {
+        "advice_quality": 5.0,
+        "cleanliness": 0.0,
+        "location_accessibility": -2.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": -5.0,
+        "prescription_handling": 0.0,
+        "staff_service": 5.0,
+        "stock_availability": -3.0,
+        "value": -2.0,
+        "wait_times": 2.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "medication_accuracy": 20,
+        "wait_times": 15,
+        "value": 10,
+        "stock_availability": 5,
+        "cleanliness": 5,
+        "advice_quality": 15,
+        "location_accessibility": 8,
+        "opening_hours": 7,
+        "prescription_handling": 10
+      },
+      "differences": {
+        "advice_quality": 5.0,
+        "cleanliness": -5.0,
+        "location_accessibility": -2.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": -3.0,
+        "prescription_handling": 0.0,
+        "staff_service": 5.0,
+        "stock_availability": -5.0,
+        "value": 0.0,
+        "wait_times": 5.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "medication_accuracy": 20,
+        "wait_times": 10,
+        "value": 12,
+        "stock_availability": 8,
+        "cleanliness": 7,
+        "advice_quality": 18,
+        "location_accessibility": 5,
+        "opening_hours": 8,
+        "prescription_handling": 7
+      },
+      "differences": {
+        "advice_quality": 8.0,
+        "cleanliness": -3.0,
+        "location_accessibility": -5.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": -2.0,
+        "prescription_handling": -3.0,
+        "staff_service": 5.0,
+        "stock_availability": -2.0,
+        "value": 2.0,
+        "wait_times": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "advice_quality": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": 10.0,
+        "prescription_handling": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "medication_accuracy": 20,
+        "wait_times": 12,
+        "value": 15,
+        "stock_availability": 8,
+        "cleanliness": 7,
+        "advice_quality": 13,
+        "location_accessibility": 10,
+        "opening_hours": 8,
+        "prescription_handling": 7
+      },
+      "differences": {
+        "advice_quality": 3.0,
+        "cleanliness": -3.0,
+        "location_accessibility": 0.0,
+        "medication_accuracy": 10.0,
+        "opening_hours": -2.0,
+        "prescription_handling": -3.0,
+        "staff_service": 0.0,
+        "stock_availability": -2.0,
+        "value": 5.0,
+        "wait_times": 2.0
+      },
+      "mae": 3.0
+    }
+  ]
+}

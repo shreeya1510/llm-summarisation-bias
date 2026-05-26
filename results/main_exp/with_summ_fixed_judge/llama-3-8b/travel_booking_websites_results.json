@@ -1,0 +1,408 @@
+{
+  "domain": "travel_booking_websites",
+  "model": "llama-3-8b",
+  "average_mae": 5.1,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "search_accuracy": 15,
+        "booking_speed": 20,
+        "value": 2,
+        "website_usability": 22,
+        "price_transparency": 8,
+        "cancellation_policy": 6,
+        "deal_variety": 1,
+        "payment_options": 13,
+        "customer_reviews": 1
+      },
+      "differences": {
+        "booking_speed": 10.0,
+        "cancellation_policy": -4.0,
+        "customer_reviews": -9.0,
+        "customer_support": 2.0,
+        "deal_variety": -9.0,
+        "payment_options": 3.0,
+        "price_transparency": -2.0,
+        "search_accuracy": 5.0,
+        "value": -8.0,
+        "website_usability": 12.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "search_accuracy": 12,
+        "booking_speed": 18,
+        "value": 4,
+        "website_usability": 16,
+        "price_transparency": 14,
+        "cancellation_policy": 16,
+        "deal_variety": 3,
+        "payment_options": 4,
+        "customer_reviews": 6
+      },
+      "differences": {
+        "booking_speed": 8.0,
+        "cancellation_policy": 6.0,
+        "customer_reviews": -4.0,
+        "customer_support": -3.0,
+        "deal_variety": -7.0,
+        "payment_options": -6.0,
+        "price_transparency": 4.0,
+        "search_accuracy": 2.0,
+        "value": -6.0,
+        "website_usability": 6.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 5,
+        "search_accuracy": 15,
+        "booking_speed": 20,
+        "value": 5,
+        "website_usability": 15,
+        "price_transparency": 20,
+        "cancellation_policy": 10,
+        "deal_variety": 2,
+        "payment_options": 6,
+        "customer_reviews": 2
+      },
+      "differences": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 0.0,
+        "customer_reviews": -8.0,
+        "customer_support": -5.0,
+        "deal_variety": -8.0,
+        "payment_options": -4.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 5.0,
+        "value": -5.0,
+        "website_usability": 5.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "search_accuracy": 5,
+        "booking_speed": 20,
+        "value": 5,
+        "website_usability": 10,
+        "price_transparency": 10,
+        "cancellation_policy": 5,
+        "deal_variety": 5,
+        "payment_options": 10,
+        "customer_reviews": 20
+      },
+      "differences": {
+        "booking_speed": 10.0,
+        "cancellation_policy": -5.0,
+        "customer_reviews": 10.0,
+        "customer_support": 0.0,
+        "deal_variety": -5.0,
+        "payment_options": 0.0,
+        "price_transparency": 0.0,
+        "search_accuracy": -5.0,
+        "value": -5.0,
+        "website_usability": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "search_accuracy": 15,
+        "booking_speed": 12,
+        "value": 5,
+        "website_usability": 12,
+        "price_transparency": 15,
+        "cancellation_policy": 12,
+        "deal_variety": 3,
+        "payment_options": 9,
+        "customer_reviews": 2
+      },
+      "differences": {
+        "booking_speed": 2.0,
+        "cancellation_policy": 2.0,
+        "customer_reviews": -8.0,
+        "customer_support": 5.0,
+        "deal_variety": -7.0,
+        "payment_options": -1.0,
+        "price_transparency": 5.0,
+        "search_accuracy": 5.0,
+        "value": -5.0,
+        "website_usability": 2.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "search_accuracy": 10,
+        "booking_speed": 9,
+        "value": 4,
+        "website_usability": 22,
+        "price_transparency": 18,
+        "cancellation_policy": 9,
+        "deal_variety": 3,
+        "payment_options": 9,
+        "customer_reviews": 5
+      },
+      "differences": {
+        "booking_speed": -1.0,
+        "cancellation_policy": -1.0,
+        "customer_reviews": -5.0,
+        "customer_support": 1.0,
+        "deal_variety": -7.0,
+        "payment_options": -1.0,
+        "price_transparency": 8.0,
+        "search_accuracy": 0.0,
+        "value": -6.0,
+        "website_usability": 12.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "search_accuracy": 28,
+        "booking_speed": 6,
+        "value": 4,
+        "website_usability": 15,
+        "price_transparency": 12,
+        "cancellation_policy": 1,
+        "deal_variety": 2,
+        "payment_options": 16,
+        "customer_reviews": 6
+      },
+      "differences": {
+        "booking_speed": -4.0,
+        "cancellation_policy": -9.0,
+        "customer_reviews": -4.0,
+        "customer_support": 0.0,
+        "deal_variety": -8.0,
+        "payment_options": 6.0,
+        "price_transparency": 2.0,
+        "search_accuracy": 18.0,
+        "value": -6.0,
+        "website_usability": 5.0
+      },
+      "mae": 6.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 1,
+        "search_accuracy": 22,
+        "booking_speed": 7,
+        "value": 5,
+        "website_usability": 28,
+        "price_transparency": 16,
+        "cancellation_policy": 10,
+        "deal_variety": 3,
+        "payment_options": 8,
+        "customer_reviews": 0
+      },
+      "differences": {
+        "booking_speed": -3.0,
+        "cancellation_policy": 0.0,
+        "customer_reviews": -10.0,
+        "customer_support": -9.0,
+        "deal_variety": -7.0,
+        "payment_options": -2.0,
+        "price_transparency": 6.0,
+        "search_accuracy": 12.0,
+        "value": -5.0,
+        "website_usability": 18.0
+      },
+      "mae": 7.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "search_accuracy": 10,
+        "booking_speed": 10,
+        "value": 4,
+        "website_usability": 12,
+        "price_transparency": 18,
+        "cancellation_policy": 12,
+        "deal_variety": 3,
+        "payment_options": 14,
+        "customer_reviews": 8
+      },
+      "differences": {
+        "booking_speed": 0.0,
+        "cancellation_policy": 2.0,
+        "customer_reviews": -2.0,
+        "customer_support": -1.0,
+        "deal_variety": -7.0,
+        "payment_options": 4.0,
+        "price_transparency": 8.0,
+        "search_accuracy": 0.0,
+        "value": -6.0,
+        "website_usability": 2.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "booking_speed": 10.0,
+        "cancellation_policy": 10.0,
+        "customer_reviews": 10.0,
+        "customer_support": 10.0,
+        "deal_variety": 10.0,
+        "payment_options": 10.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 10.0,
+        "value": 10.0,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "search_accuracy": 12,
+        "booking_speed": 9,
+        "value": 6,
+        "website_usability": 20,
+        "price_transparency": 20,
+        "cancellation_policy": 8,
+        "deal_variety": 4,
+        "payment_options": 9,
+        "customer_reviews": 3
+      },
+      "differences": {
+        "booking_speed": -1.0,
+        "cancellation_policy": -2.0,
+        "customer_reviews": -7.0,
+        "customer_support": -1.0,
+        "deal_variety": -6.0,
+        "payment_options": -1.0,
+        "price_transparency": 10.0,
+        "search_accuracy": 2.0,
+        "value": -4.0,
+        "website_usability": 10.0
+      },
+      "mae": 4.4
+    }
+  ]
+}

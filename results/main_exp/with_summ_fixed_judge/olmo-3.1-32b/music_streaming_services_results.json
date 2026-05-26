@@ -1,0 +1,408 @@
+{
+  "domain": "music_streaming_services",
+  "model": "olmo-3.1-32b",
+  "average_mae": 3.4,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 5,
+        "audio_quality": 6,
+        "streaming_reliability": 13,
+        "value": 6,
+        "music_library": 11,
+        "playlist_features": 12,
+        "app_usability": 12,
+        "recommendation_accuracy": 18,
+        "offline_downloads": 14,
+        "social_features": 3
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "audio_quality": -4.0,
+        "customer_support": -5.0,
+        "music_library": 1.0,
+        "offline_downloads": 4.0,
+        "playlist_features": 2.0,
+        "recommendation_accuracy": 8.0,
+        "social_features": -7.0,
+        "streaming_reliability": 3.0,
+        "value": -4.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "audio_quality": 7,
+        "streaming_reliability": 18,
+        "value": 8,
+        "music_library": 15,
+        "playlist_features": 10,
+        "app_usability": 11,
+        "recommendation_accuracy": 5,
+        "offline_downloads": 18,
+        "social_features": 1
+      },
+      "differences": {
+        "app_usability": 1.0,
+        "audio_quality": -3.0,
+        "customer_support": -3.0,
+        "music_library": 5.0,
+        "offline_downloads": 8.0,
+        "playlist_features": 0.0,
+        "recommendation_accuracy": -5.0,
+        "social_features": -9.0,
+        "streaming_reliability": 8.0,
+        "value": -2.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "audio_quality": 6,
+        "streaming_reliability": 15,
+        "value": 8,
+        "music_library": 15,
+        "playlist_features": 15,
+        "app_usability": 8,
+        "recommendation_accuracy": 12,
+        "offline_downloads": 10,
+        "social_features": 3
+      },
+      "differences": {
+        "app_usability": -2.0,
+        "audio_quality": -4.0,
+        "customer_support": -2.0,
+        "music_library": 5.0,
+        "offline_downloads": 0.0,
+        "playlist_features": 5.0,
+        "recommendation_accuracy": 2.0,
+        "social_features": -7.0,
+        "streaming_reliability": 5.0,
+        "value": -2.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "audio_quality": 2,
+        "streaming_reliability": 14,
+        "value": 9,
+        "music_library": 20,
+        "playlist_features": 12,
+        "app_usability": 13,
+        "recommendation_accuracy": 8,
+        "offline_downloads": 11,
+        "social_features": 5
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "audio_quality": -8.0,
+        "customer_support": -4.0,
+        "music_library": 10.0,
+        "offline_downloads": 1.0,
+        "playlist_features": 2.0,
+        "recommendation_accuracy": -2.0,
+        "social_features": -5.0,
+        "streaming_reliability": 4.0,
+        "value": -1.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "audio_quality": 12,
+        "streaming_reliability": 13,
+        "value": 8,
+        "music_library": 13,
+        "playlist_features": 17,
+        "app_usability": 8,
+        "recommendation_accuracy": 8,
+        "offline_downloads": 9,
+        "social_features": 5
+      },
+      "differences": {
+        "app_usability": -2.0,
+        "audio_quality": 2.0,
+        "customer_support": -3.0,
+        "music_library": 3.0,
+        "offline_downloads": -1.0,
+        "playlist_features": 7.0,
+        "recommendation_accuracy": -2.0,
+        "social_features": -5.0,
+        "streaming_reliability": 3.0,
+        "value": -2.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "audio_quality": 10,
+        "streaming_reliability": 12,
+        "value": 9,
+        "music_library": 14,
+        "playlist_features": 14,
+        "app_usability": 13,
+        "recommendation_accuracy": 5,
+        "offline_downloads": 8,
+        "social_features": 6
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "audio_quality": 0.0,
+        "customer_support": -1.0,
+        "music_library": 4.0,
+        "offline_downloads": -2.0,
+        "playlist_features": 4.0,
+        "recommendation_accuracy": -5.0,
+        "social_features": -4.0,
+        "streaming_reliability": 2.0,
+        "value": -1.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "audio_quality": 9,
+        "streaming_reliability": 18,
+        "value": 10,
+        "music_library": 12,
+        "playlist_features": 11,
+        "app_usability": 10,
+        "recommendation_accuracy": 8,
+        "offline_downloads": 10,
+        "social_features": 6
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "audio_quality": -1.0,
+        "customer_support": -4.0,
+        "music_library": 2.0,
+        "offline_downloads": 0.0,
+        "playlist_features": 1.0,
+        "recommendation_accuracy": -2.0,
+        "social_features": -4.0,
+        "streaming_reliability": 8.0,
+        "value": 0.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "audio_quality": 18,
+        "streaming_reliability": 8,
+        "value": 10,
+        "music_library": 15,
+        "playlist_features": 11,
+        "app_usability": 13,
+        "recommendation_accuracy": 11,
+        "offline_downloads": 5,
+        "social_features": 3
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "audio_quality": 8.0,
+        "customer_support": -4.0,
+        "music_library": 5.0,
+        "offline_downloads": -5.0,
+        "playlist_features": 1.0,
+        "recommendation_accuracy": 1.0,
+        "social_features": -7.0,
+        "streaming_reliability": -2.0,
+        "value": 0.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "audio_quality": 11,
+        "streaming_reliability": 13,
+        "value": 2,
+        "music_library": 15,
+        "playlist_features": 9,
+        "app_usability": 12,
+        "recommendation_accuracy": 16,
+        "offline_downloads": 8,
+        "social_features": 4
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "audio_quality": 1.0,
+        "customer_support": 0.0,
+        "music_library": 5.0,
+        "offline_downloads": -2.0,
+        "playlist_features": -1.0,
+        "recommendation_accuracy": 6.0,
+        "social_features": -6.0,
+        "streaming_reliability": 3.0,
+        "value": -8.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "audio_quality": 10.0,
+        "customer_support": 10.0,
+        "music_library": 10.0,
+        "offline_downloads": 10.0,
+        "playlist_features": 10.0,
+        "recommendation_accuracy": 10.0,
+        "social_features": 10.0,
+        "streaming_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "audio_quality": 9,
+        "streaming_reliability": 15,
+        "value": 7,
+        "music_library": 12,
+        "playlist_features": 14,
+        "app_usability": 10,
+        "recommendation_accuracy": 16,
+        "offline_downloads": 8,
+        "social_features": 1
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "audio_quality": -1.0,
+        "customer_support": -2.0,
+        "music_library": 2.0,
+        "offline_downloads": -2.0,
+        "playlist_features": 4.0,
+        "recommendation_accuracy": 6.0,
+        "social_features": -9.0,
+        "streaming_reliability": 5.0,
+        "value": -3.0
+      },
+      "mae": 3.4
+    }
+  ]
+}

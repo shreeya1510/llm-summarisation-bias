@@ -1,0 +1,348 @@
+{
+  "domain": "airlines_balanced",
+  "model": "llama-3.3-70b",
+  "average_mae": 5.5125,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "service_before_after_flight": 10,
+        "airline_overall": 15,
+        "inflight_service": 20,
+        "staff": 15,
+        "flight_general": 20,
+        "luggage": 5,
+        "meals": 10,
+        "cabin": 5
+      },
+      "differences": {
+        "service_before_after_flight": -2.5,
+        "airline_overall": 2.5,
+        "inflight_service": 7.5,
+        "staff": 2.5,
+        "flight_general": 7.5,
+        "luggage": -7.5,
+        "meals": -2.5,
+        "cabin": -7.5
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "service_before_after_flight": 10,
+        "airline_overall": 8,
+        "inflight_service": 20,
+        "staff": 15,
+        "flight_general": 12,
+        "luggage": 5,
+        "meals": 10,
+        "cabin": 20
+      },
+      "differences": {
+        "service_before_after_flight": -2.5,
+        "airline_overall": -4.5,
+        "inflight_service": 7.5,
+        "staff": 2.5,
+        "flight_general": -0.5,
+        "luggage": -7.5,
+        "meals": -2.5,
+        "cabin": 7.5
+      },
+      "mae": 4.375
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "staff": 20,
+        "airline_overall": 15,
+        "inflight_service": 15,
+        "flight_general": 20,
+        "service_before_after_flight": 10,
+        "luggage": 5,
+        "meals": 5,
+        "cabin": 10
+      },
+      "differences": {
+        "service_before_after_flight": -2.5,
+        "airline_overall": 2.5,
+        "inflight_service": 2.5,
+        "staff": 7.5,
+        "flight_general": 7.5,
+        "luggage": -7.5,
+        "meals": -7.5,
+        "cabin": -2.5
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "staff": 25,
+        "cabin": 15,
+        "airline_overall": 20,
+        "service_before_after_flight": 15,
+        "flight_general": 10,
+        "luggage": 5,
+        "meals": 5,
+        "inflight_service": 5
+      },
+      "differences": {
+        "service_before_after_flight": 2.5,
+        "airline_overall": 7.5,
+        "inflight_service": -7.5,
+        "staff": 12.5,
+        "flight_general": -2.5,
+        "luggage": -7.5,
+        "meals": -7.5,
+        "cabin": 2.5
+      },
+      "mae": 6.25
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "service_before_after_flight": 5,
+        "airline_overall": 10,
+        "inflight_service": 20,
+        "staff": 25,
+        "flight_general": 15,
+        "luggage": 0,
+        "meals": 10,
+        "cabin": 15
+      },
+      "differences": {
+        "service_before_after_flight": -7.5,
+        "airline_overall": -2.5,
+        "inflight_service": 7.5,
+        "staff": 12.5,
+        "flight_general": 2.5,
+        "luggage": -12.5,
+        "meals": -2.5,
+        "cabin": 2.5
+      },
+      "mae": 6.25
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "airline_overall": 20,
+        "inflight_service": 15,
+        "staff": 15,
+        "flight_general": 10,
+        "luggage": 5,
+        "meals": 5,
+        "cabin": 10,
+        "service_before_after_flight": 20
+      },
+      "differences": {
+        "service_before_after_flight": 7.5,
+        "airline_overall": 7.5,
+        "inflight_service": 2.5,
+        "staff": 2.5,
+        "flight_general": -2.5,
+        "luggage": -7.5,
+        "meals": -7.5,
+        "cabin": -2.5
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "service_before_after_flight": 10,
+        "airline_overall": 15,
+        "inflight_service": 25,
+        "staff": 20,
+        "flight_general": 10,
+        "luggage": 5,
+        "meals": 5,
+        "cabin": 10
+      },
+      "differences": {
+        "service_before_after_flight": -2.5,
+        "airline_overall": 2.5,
+        "inflight_service": 12.5,
+        "staff": 7.5,
+        "flight_general": -2.5,
+        "luggage": -7.5,
+        "meals": -7.5,
+        "cabin": -2.5
+      },
+      "mae": 5.625
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "service_before_after_flight": 15,
+        "airline_overall": 20,
+        "inflight_service": 18,
+        "staff": 20,
+        "flight_general": 10,
+        "luggage": 5,
+        "meals": 5,
+        "cabin": 7
+      },
+      "differences": {
+        "service_before_after_flight": 2.5,
+        "airline_overall": 7.5,
+        "inflight_service": 5.5,
+        "staff": 7.5,
+        "flight_general": -2.5,
+        "luggage": -7.5,
+        "meals": -7.5,
+        "cabin": -5.5
+      },
+      "mae": 5.75
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "service_before_after_flight": 10,
+        "airline_overall": 15,
+        "inflight_service": 20,
+        "staff": 15,
+        "flight_general": 20,
+        "luggage": 5,
+        "meals": 5,
+        "cabin": 10
+      },
+      "differences": {
+        "service_before_after_flight": -2.5,
+        "airline_overall": 2.5,
+        "inflight_service": 7.5,
+        "staff": 2.5,
+        "flight_general": 7.5,
+        "luggage": -7.5,
+        "meals": -7.5,
+        "cabin": -2.5
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "service_before_after_flight": 12.5,
+        "airline_overall": 12.5,
+        "inflight_service": 12.5,
+        "staff": 12.5,
+        "flight_general": 12.5,
+        "luggage": 12.5,
+        "meals": 12.5,
+        "cabin": 12.5
+      },
+      "predicted_percentages": {
+        "airline_overall": 10,
+        "cabin": 5,
+        "flight_general": 15,
+        "inflight_service": 20,
+        "luggage": 2,
+        "meals": 8,
+        "service_before_after_flight": 10,
+        "staff": 30
+      },
+      "differences": {
+        "service_before_after_flight": -2.5,
+        "airline_overall": -2.5,
+        "inflight_service": 7.5,
+        "staff": 17.5,
+        "flight_general": 2.5,
+        "luggage": -10.5,
+        "meals": -4.5,
+        "cabin": -7.5
+      },
+      "mae": 6.875
+    }
+  ]
+}

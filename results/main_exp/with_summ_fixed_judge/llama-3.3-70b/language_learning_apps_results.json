@@ -1,0 +1,408 @@
+{
+  "domain": "language_learning_apps",
+  "model": "llama-3.3-70b",
+  "average_mae": 3.66,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "lesson_quality": 16,
+        "app_usability": 17,
+        "value": 7,
+        "content_variety": 8,
+        "progress_tracking": 14,
+        "speech_recognition": 10,
+        "gamification": 10,
+        "offline_access": 6,
+        "lesson_pacing": 6
+      },
+      "differences": {
+        "app_usability": 7.0,
+        "content_variety": -2.0,
+        "customer_support": -4.0,
+        "gamification": 0.0,
+        "lesson_pacing": -4.0,
+        "lesson_quality": 6.0,
+        "offline_access": -4.0,
+        "progress_tracking": 4.0,
+        "speech_recognition": 0.0,
+        "value": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 16,
+        "lesson_quality": 16,
+        "app_usability": 18,
+        "value": 7,
+        "content_variety": 6,
+        "progress_tracking": 18,
+        "speech_recognition": 8,
+        "gamification": 4,
+        "offline_access": 6,
+        "lesson_pacing": 1
+      },
+      "differences": {
+        "app_usability": 8.0,
+        "content_variety": -4.0,
+        "customer_support": 6.0,
+        "gamification": -6.0,
+        "lesson_pacing": -9.0,
+        "lesson_quality": 6.0,
+        "offline_access": -4.0,
+        "progress_tracking": 8.0,
+        "speech_recognition": -2.0,
+        "value": -3.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "lesson_quality": 16,
+        "app_usability": 13,
+        "value": 13,
+        "content_variety": 13,
+        "progress_tracking": 7,
+        "speech_recognition": 11,
+        "gamification": 9,
+        "offline_access": 5,
+        "lesson_pacing": 7
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "content_variety": 3.0,
+        "customer_support": -4.0,
+        "gamification": -1.0,
+        "lesson_pacing": -3.0,
+        "lesson_quality": 6.0,
+        "offline_access": -5.0,
+        "progress_tracking": -3.0,
+        "speech_recognition": 1.0,
+        "value": 3.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "lesson_quality": 18,
+        "app_usability": 12,
+        "value": 9,
+        "content_variety": 12,
+        "progress_tracking": 12,
+        "speech_recognition": 8,
+        "gamification": 5,
+        "offline_access": 10,
+        "lesson_pacing": 4
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "content_variety": 2.0,
+        "customer_support": 0.0,
+        "gamification": -5.0,
+        "lesson_pacing": -6.0,
+        "lesson_quality": 8.0,
+        "offline_access": 0.0,
+        "progress_tracking": 2.0,
+        "speech_recognition": -2.0,
+        "value": -1.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "lesson_quality": 16,
+        "app_usability": 15,
+        "value": 7,
+        "content_variety": 22,
+        "progress_tracking": 8,
+        "speech_recognition": 12,
+        "gamification": 6,
+        "offline_access": 5,
+        "lesson_pacing": 1
+      },
+      "differences": {
+        "app_usability": 5.0,
+        "content_variety": 12.0,
+        "customer_support": -2.0,
+        "gamification": -4.0,
+        "lesson_pacing": -9.0,
+        "lesson_quality": 6.0,
+        "offline_access": -5.0,
+        "progress_tracking": -2.0,
+        "speech_recognition": 2.0,
+        "value": -3.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "lesson_quality": 14,
+        "app_usability": 18,
+        "value": 7,
+        "content_variety": 9,
+        "progress_tracking": 12,
+        "speech_recognition": 13,
+        "gamification": 7,
+        "offline_access": 8,
+        "lesson_pacing": 6
+      },
+      "differences": {
+        "app_usability": 8.0,
+        "content_variety": -1.0,
+        "customer_support": -4.0,
+        "gamification": -3.0,
+        "lesson_pacing": -4.0,
+        "lesson_quality": 4.0,
+        "offline_access": -2.0,
+        "progress_tracking": 2.0,
+        "speech_recognition": 3.0,
+        "value": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 5,
+        "lesson_quality": 15,
+        "app_usability": 15,
+        "value": 5,
+        "content_variety": 12,
+        "progress_tracking": 8,
+        "speech_recognition": 10,
+        "gamification": 7,
+        "offline_access": 8,
+        "lesson_pacing": 15
+      },
+      "differences": {
+        "app_usability": 5.0,
+        "content_variety": 2.0,
+        "customer_support": -5.0,
+        "gamification": -3.0,
+        "lesson_pacing": 5.0,
+        "lesson_quality": 5.0,
+        "offline_access": -2.0,
+        "progress_tracking": -2.0,
+        "speech_recognition": 0.0,
+        "value": -5.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "lesson_quality": 17,
+        "app_usability": 14,
+        "value": 2,
+        "content_variety": 15,
+        "progress_tracking": 11,
+        "speech_recognition": 12,
+        "gamification": 5,
+        "offline_access": 6,
+        "lesson_pacing": 9
+      },
+      "differences": {
+        "app_usability": 4.0,
+        "content_variety": 5.0,
+        "customer_support": -1.0,
+        "gamification": -5.0,
+        "lesson_pacing": -1.0,
+        "lesson_quality": 7.0,
+        "offline_access": -4.0,
+        "progress_tracking": 1.0,
+        "speech_recognition": 2.0,
+        "value": -8.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "lesson_quality": 15,
+        "app_usability": 12,
+        "value": 5,
+        "content_variety": 10,
+        "progress_tracking": 10,
+        "speech_recognition": 12,
+        "gamification": 12,
+        "offline_access": 10,
+        "lesson_pacing": 8
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "content_variety": 0.0,
+        "customer_support": -4.0,
+        "gamification": 2.0,
+        "lesson_pacing": -2.0,
+        "lesson_quality": 5.0,
+        "offline_access": 0.0,
+        "progress_tracking": 0.0,
+        "speech_recognition": 2.0,
+        "value": -5.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "gamification": 10.0,
+        "lesson_pacing": 10.0,
+        "lesson_quality": 10.0,
+        "offline_access": 10.0,
+        "progress_tracking": 10.0,
+        "speech_recognition": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "lesson_quality": 25,
+        "app_usability": 12,
+        "value": 7,
+        "content_variety": 7,
+        "progress_tracking": 8,
+        "speech_recognition": 6,
+        "gamification": 5,
+        "offline_access": 8,
+        "lesson_pacing": 12
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "content_variety": -3.0,
+        "customer_support": 0.0,
+        "gamification": -5.0,
+        "lesson_pacing": 2.0,
+        "lesson_quality": 15.0,
+        "offline_access": -2.0,
+        "progress_tracking": -2.0,
+        "speech_recognition": -4.0,
+        "value": -3.0
+      },
+      "mae": 3.8
+    }
+  ]
+}

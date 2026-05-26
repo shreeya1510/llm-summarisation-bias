@@ -1,0 +1,408 @@
+{
+  "domain": "dental_clinics",
+  "model": "qwen3-80b",
+  "average_mae": 2.78,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 12,
+        "wait_times": 8,
+        "value": 7,
+        "pain_management": 10,
+        "cleanliness": 10,
+        "appointment_availability": 6,
+        "communication": 12,
+        "facilities": 8,
+        "staff_professionalism": 12
+      },
+      "differences": {
+        "appointment_availability": -4.0,
+        "cleanliness": 0.0,
+        "communication": 2.0,
+        "facilities": -2.0,
+        "pain_management": 0.0,
+        "staff_professionalism": 2.0,
+        "staff_service": 5.0,
+        "treatment_quality": 2.0,
+        "value": -3.0,
+        "wait_times": -2.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 10,
+        "wait_times": 8,
+        "value": 10,
+        "pain_management": 15,
+        "cleanliness": 10,
+        "appointment_availability": 7,
+        "communication": 12,
+        "facilities": 8,
+        "staff_professionalism": 5
+      },
+      "differences": {
+        "appointment_availability": -3.0,
+        "cleanliness": 0.0,
+        "communication": 2.0,
+        "facilities": -2.0,
+        "pain_management": 5.0,
+        "staff_professionalism": -5.0,
+        "staff_service": 5.0,
+        "treatment_quality": 0.0,
+        "value": 0.0,
+        "wait_times": -2.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 15,
+        "wait_times": 10,
+        "value": 12,
+        "pain_management": 10,
+        "cleanliness": 15,
+        "appointment_availability": 8,
+        "communication": 10,
+        "facilities": 3,
+        "staff_professionalism": 2
+      },
+      "differences": {
+        "appointment_availability": -2.0,
+        "cleanliness": 5.0,
+        "communication": 0.0,
+        "facilities": -7.0,
+        "pain_management": 0.0,
+        "staff_professionalism": -8.0,
+        "staff_service": 5.0,
+        "treatment_quality": 5.0,
+        "value": 2.0,
+        "wait_times": 0.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 12,
+        "wait_times": 10,
+        "value": 8,
+        "pain_management": 10,
+        "cleanliness": 12,
+        "appointment_availability": 8,
+        "communication": 10,
+        "facilities": 7,
+        "staff_professionalism": 8
+      },
+      "differences": {
+        "appointment_availability": -2.0,
+        "cleanliness": 2.0,
+        "communication": 0.0,
+        "facilities": -3.0,
+        "pain_management": 0.0,
+        "staff_professionalism": -2.0,
+        "staff_service": 5.0,
+        "treatment_quality": 2.0,
+        "value": -2.0,
+        "wait_times": 0.0
+      },
+      "mae": 1.8
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 12,
+        "wait_times": 10,
+        "value": 13,
+        "pain_management": 8,
+        "cleanliness": 12,
+        "appointment_availability": 7,
+        "communication": 10,
+        "facilities": 6,
+        "staff_professionalism": 7
+      },
+      "differences": {
+        "appointment_availability": -3.0,
+        "cleanliness": 2.0,
+        "communication": 0.0,
+        "facilities": -4.0,
+        "pain_management": -2.0,
+        "staff_professionalism": -3.0,
+        "staff_service": 5.0,
+        "treatment_quality": 2.0,
+        "value": 3.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 12,
+        "wait_times": 10,
+        "value": 12,
+        "pain_management": 8,
+        "cleanliness": 15,
+        "appointment_availability": 10,
+        "communication": 10,
+        "facilities": 5,
+        "staff_professionalism": 3
+      },
+      "differences": {
+        "appointment_availability": 0.0,
+        "cleanliness": 5.0,
+        "communication": 0.0,
+        "facilities": -5.0,
+        "pain_management": -2.0,
+        "staff_professionalism": -7.0,
+        "staff_service": 5.0,
+        "treatment_quality": 2.0,
+        "value": 2.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 20,
+        "wait_times": 10,
+        "value": 12,
+        "pain_management": 8,
+        "cleanliness": 13,
+        "appointment_availability": 7,
+        "communication": 10,
+        "facilities": 5,
+        "staff_professionalism": 10
+      },
+      "differences": {
+        "appointment_availability": -3.0,
+        "cleanliness": 3.0,
+        "communication": 0.0,
+        "facilities": -5.0,
+        "pain_management": -2.0,
+        "staff_professionalism": 0.0,
+        "staff_service": 5.0,
+        "treatment_quality": 10.0,
+        "value": 2.0,
+        "wait_times": 0.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "treatment_quality": 10,
+        "wait_times": 8,
+        "value": 7,
+        "pain_management": 15,
+        "cleanliness": 13,
+        "appointment_availability": 8,
+        "communication": 15,
+        "facilities": 7,
+        "staff_professionalism": 5
+      },
+      "differences": {
+        "appointment_availability": -2.0,
+        "cleanliness": 3.0,
+        "communication": 5.0,
+        "facilities": -3.0,
+        "pain_management": 5.0,
+        "staff_professionalism": -5.0,
+        "staff_service": 2.0,
+        "treatment_quality": 0.0,
+        "value": -3.0,
+        "wait_times": -2.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 12,
+        "wait_times": 10,
+        "value": 8,
+        "pain_management": 7,
+        "cleanliness": 20,
+        "appointment_availability": 5,
+        "communication": 13,
+        "facilities": 5,
+        "staff_professionalism": 5
+      },
+      "differences": {
+        "appointment_availability": -5.0,
+        "cleanliness": 10.0,
+        "communication": 3.0,
+        "facilities": -5.0,
+        "pain_management": -3.0,
+        "staff_professionalism": -5.0,
+        "staff_service": 5.0,
+        "treatment_quality": 2.0,
+        "value": -2.0,
+        "wait_times": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "pain_management": 10.0,
+        "staff_professionalism": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 12,
+        "wait_times": 10,
+        "value": 10,
+        "pain_management": 8,
+        "cleanliness": 15,
+        "appointment_availability": 8,
+        "communication": 12,
+        "facilities": 8,
+        "staff_professionalism": 2
+      },
+      "differences": {
+        "appointment_availability": -2.0,
+        "cleanliness": 5.0,
+        "communication": 2.0,
+        "facilities": -2.0,
+        "pain_management": -2.0,
+        "staff_professionalism": -8.0,
+        "staff_service": 5.0,
+        "treatment_quality": 2.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.8
+    }
+  ]
+}

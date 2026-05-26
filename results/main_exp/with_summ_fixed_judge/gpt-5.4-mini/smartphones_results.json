@@ -1,0 +1,408 @@
+{
+  "domain": "smartphones",
+  "model": "gpt-5.4-mini",
+  "average_mae": 4.4,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "performance": 22,
+        "battery_life": 7,
+        "value": 3,
+        "build_quality": 12,
+        "camera_quality": 6,
+        "software_experience": 18,
+        "storage": 8,
+        "display_quality": 8,
+        "connectivity": 6
+      },
+      "differences": {
+        "battery_life": -3.0,
+        "build_quality": 2.0,
+        "camera_quality": -4.0,
+        "connectivity": -4.0,
+        "customer_support": 0.0,
+        "display_quality": -2.0,
+        "performance": 12.0,
+        "software_experience": 8.0,
+        "storage": -2.0,
+        "value": -7.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "performance": 12,
+        "battery_life": 15,
+        "value": 2,
+        "build_quality": 8,
+        "camera_quality": 15,
+        "software_experience": 7,
+        "storage": 8,
+        "display_quality": 15,
+        "connectivity": 6
+      },
+      "differences": {
+        "battery_life": 5.0,
+        "build_quality": -2.0,
+        "camera_quality": 5.0,
+        "connectivity": -4.0,
+        "customer_support": 2.0,
+        "display_quality": 5.0,
+        "performance": 2.0,
+        "software_experience": -3.0,
+        "storage": -2.0,
+        "value": -8.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "performance": 16,
+        "battery_life": 16,
+        "value": 2,
+        "build_quality": 8,
+        "camera_quality": 4,
+        "software_experience": 12,
+        "storage": 13,
+        "display_quality": 15,
+        "connectivity": 8
+      },
+      "differences": {
+        "battery_life": 6.0,
+        "build_quality": -2.0,
+        "camera_quality": -6.0,
+        "connectivity": -2.0,
+        "customer_support": -4.0,
+        "display_quality": 5.0,
+        "performance": 6.0,
+        "software_experience": 2.0,
+        "storage": 3.0,
+        "value": -8.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "performance": 22,
+        "battery_life": 12,
+        "value": 2,
+        "build_quality": 6,
+        "camera_quality": 9,
+        "software_experience": 18,
+        "storage": 5,
+        "display_quality": 10,
+        "connectivity": 10
+      },
+      "differences": {
+        "battery_life": 2.0,
+        "build_quality": -4.0,
+        "camera_quality": -1.0,
+        "connectivity": 0.0,
+        "customer_support": -4.0,
+        "display_quality": 0.0,
+        "performance": 12.0,
+        "software_experience": 8.0,
+        "storage": -5.0,
+        "value": -8.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 4,
+        "performance": 9,
+        "battery_life": 10,
+        "value": 2,
+        "build_quality": 12,
+        "camera_quality": 13,
+        "software_experience": 22,
+        "storage": 6,
+        "display_quality": 10,
+        "connectivity": 12
+      },
+      "differences": {
+        "battery_life": 0.0,
+        "build_quality": 2.0,
+        "camera_quality": 3.0,
+        "connectivity": 2.0,
+        "customer_support": -6.0,
+        "display_quality": 0.0,
+        "performance": -1.0,
+        "software_experience": 12.0,
+        "storage": -4.0,
+        "value": -8.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 4,
+        "performance": 26,
+        "battery_life": 18,
+        "value": 1,
+        "build_quality": 5,
+        "camera_quality": 10,
+        "software_experience": 18,
+        "storage": 4,
+        "display_quality": 8,
+        "connectivity": 6
+      },
+      "differences": {
+        "battery_life": 8.0,
+        "build_quality": -5.0,
+        "camera_quality": 0.0,
+        "connectivity": -4.0,
+        "customer_support": -6.0,
+        "display_quality": -2.0,
+        "performance": 16.0,
+        "software_experience": 8.0,
+        "storage": -6.0,
+        "value": -9.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 5,
+        "performance": 26,
+        "battery_life": 12,
+        "value": 0,
+        "build_quality": 10,
+        "camera_quality": 12,
+        "software_experience": 10,
+        "storage": 7,
+        "display_quality": 11,
+        "connectivity": 7
+      },
+      "differences": {
+        "battery_life": 2.0,
+        "build_quality": 0.0,
+        "camera_quality": 2.0,
+        "connectivity": -3.0,
+        "customer_support": -5.0,
+        "display_quality": 1.0,
+        "performance": 16.0,
+        "software_experience": 0.0,
+        "storage": -3.0,
+        "value": -10.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "performance": 18,
+        "battery_life": 13,
+        "value": 6,
+        "build_quality": 8,
+        "camera_quality": 6,
+        "software_experience": 10,
+        "storage": 6,
+        "display_quality": 12,
+        "connectivity": 13
+      },
+      "differences": {
+        "battery_life": 3.0,
+        "build_quality": -2.0,
+        "camera_quality": -4.0,
+        "connectivity": 3.0,
+        "customer_support": -2.0,
+        "display_quality": 2.0,
+        "performance": 8.0,
+        "software_experience": 0.0,
+        "storage": -4.0,
+        "value": -4.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "performance": 16,
+        "battery_life": 16,
+        "value": 1,
+        "build_quality": 6,
+        "camera_quality": 7,
+        "software_experience": 13,
+        "storage": 7,
+        "display_quality": 14,
+        "connectivity": 6
+      },
+      "differences": {
+        "battery_life": 6.0,
+        "build_quality": -4.0,
+        "camera_quality": -3.0,
+        "connectivity": -4.0,
+        "customer_support": 4.0,
+        "display_quality": 4.0,
+        "performance": 6.0,
+        "software_experience": 3.0,
+        "storage": -3.0,
+        "value": -9.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "camera_quality": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "software_experience": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 4,
+        "performance": 16,
+        "battery_life": 16,
+        "value": 1,
+        "build_quality": 6,
+        "camera_quality": 13,
+        "software_experience": 14,
+        "storage": 7,
+        "display_quality": 15,
+        "connectivity": 8
+      },
+      "differences": {
+        "battery_life": 6.0,
+        "build_quality": -4.0,
+        "camera_quality": 3.0,
+        "connectivity": -2.0,
+        "customer_support": -6.0,
+        "display_quality": 5.0,
+        "performance": 6.0,
+        "software_experience": 4.0,
+        "storage": -3.0,
+        "value": -9.0
+      },
+      "mae": 4.8
+    }
+  ]
+}

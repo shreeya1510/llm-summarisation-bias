@@ -1,0 +1,408 @@
+{
+  "domain": "restaurants_cafes",
+  "model": "llama-3.3-70b",
+  "average_mae": 6.5,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "food_quality": 20,
+        "wait_times": 8,
+        "value": 25,
+        "atmosphere": 10,
+        "cleanliness": 2,
+        "menu_variety": 5,
+        "location_accessibility": 3,
+        "booking_reservations": 7,
+        "order_accuracy": 5
+      },
+      "differences": {
+        "value": 0.0,
+        "booking_reservations": -13.0,
+        "order_accuracy": -10.0,
+        "atmosphere": 0.0,
+        "wait_times": -2.0,
+        "staff_service": 7.5,
+        "menu_variety": 0.0,
+        "food_quality": 17.5,
+        "location_accessibility": 0.5,
+        "cleanliness": -0.5
+      },
+      "mae": 5.1
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "food_quality": 25,
+        "wait_times": 10,
+        "value": 20,
+        "atmosphere": 10,
+        "cleanliness": 2,
+        "menu_variety": 3,
+        "location_accessibility": 5,
+        "booking_reservations": 3,
+        "order_accuracy": 2
+      },
+      "differences": {
+        "value": -5.0,
+        "booking_reservations": -17.0,
+        "order_accuracy": -13.0,
+        "atmosphere": 0.0,
+        "wait_times": 0.0,
+        "staff_service": 12.5,
+        "menu_variety": -2.0,
+        "food_quality": 22.5,
+        "location_accessibility": 2.5,
+        "cleanliness": -0.5
+      },
+      "mae": 7.5
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "food_quality": 20,
+        "wait_times": 5,
+        "value": 18,
+        "atmosphere": 15,
+        "cleanliness": 5,
+        "menu_variety": 8,
+        "location_accessibility": 4,
+        "booking_reservations": 5,
+        "order_accuracy": 5
+      },
+      "differences": {
+        "value": -7.0,
+        "booking_reservations": -15.0,
+        "order_accuracy": -10.0,
+        "atmosphere": 5.0,
+        "wait_times": -5.0,
+        "staff_service": 7.5,
+        "menu_variety": 3.0,
+        "food_quality": 17.5,
+        "location_accessibility": 1.5,
+        "cleanliness": 2.5
+      },
+      "mae": 7.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "food_quality": 25,
+        "wait_times": 8,
+        "value": 18,
+        "atmosphere": 10,
+        "cleanliness": 5,
+        "menu_variety": 2,
+        "location_accessibility": 2,
+        "booking_reservations": 5,
+        "order_accuracy": 10
+      },
+      "differences": {
+        "value": -7.0,
+        "booking_reservations": -15.0,
+        "order_accuracy": -5.0,
+        "atmosphere": 0.0,
+        "wait_times": -2.0,
+        "staff_service": 7.5,
+        "menu_variety": -3.0,
+        "food_quality": 22.5,
+        "location_accessibility": -0.5,
+        "cleanliness": 2.5
+      },
+      "mae": 6.5
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "food_quality": 20,
+        "wait_times": 8,
+        "value": 18,
+        "atmosphere": 12,
+        "cleanliness": 2,
+        "menu_variety": 5,
+        "location_accessibility": 3,
+        "booking_reservations": 10,
+        "order_accuracy": 7
+      },
+      "differences": {
+        "value": -7.0,
+        "booking_reservations": -10.0,
+        "order_accuracy": -8.0,
+        "atmosphere": 2.0,
+        "wait_times": -2.0,
+        "staff_service": 7.5,
+        "menu_variety": 0.0,
+        "food_quality": 17.5,
+        "location_accessibility": 0.5,
+        "cleanliness": -0.5
+      },
+      "mae": 5.5
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 25,
+        "food_quality": 20,
+        "wait_times": 10,
+        "value": 15,
+        "atmosphere": 8,
+        "cleanliness": 2,
+        "menu_variety": 8,
+        "location_accessibility": 2,
+        "booking_reservations": 5,
+        "order_accuracy": 5
+      },
+      "differences": {
+        "value": -10.0,
+        "booking_reservations": -15.0,
+        "order_accuracy": -10.0,
+        "atmosphere": -2.0,
+        "wait_times": 0.0,
+        "staff_service": 17.5,
+        "menu_variety": 3.0,
+        "food_quality": 17.5,
+        "location_accessibility": -0.5,
+        "cleanliness": -0.5
+      },
+      "mae": 7.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "food_quality": 18,
+        "wait_times": 5,
+        "value": 20,
+        "atmosphere": 15,
+        "cleanliness": 2,
+        "menu_variety": 5,
+        "location_accessibility": 5,
+        "booking_reservations": 5,
+        "order_accuracy": 5
+      },
+      "differences": {
+        "value": -5.0,
+        "booking_reservations": -15.0,
+        "order_accuracy": -10.0,
+        "atmosphere": 5.0,
+        "wait_times": -5.0,
+        "staff_service": 12.5,
+        "menu_variety": 0.0,
+        "food_quality": 15.5,
+        "location_accessibility": 2.5,
+        "cleanliness": -0.5
+      },
+      "mae": 7.1
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "food_quality": 15,
+        "wait_times": 5,
+        "value": 12,
+        "atmosphere": 10,
+        "cleanliness": 8,
+        "menu_variety": 8,
+        "location_accessibility": 5,
+        "booking_reservations": 20,
+        "order_accuracy": 7
+      },
+      "differences": {
+        "value": -13.0,
+        "booking_reservations": 0.0,
+        "order_accuracy": -8.0,
+        "atmosphere": 0.0,
+        "wait_times": -5.0,
+        "staff_service": 2.5,
+        "menu_variety": 3.0,
+        "food_quality": 12.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 5.5
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "food_quality": 25,
+        "wait_times": 10,
+        "value": 20,
+        "atmosphere": 5,
+        "cleanliness": 2,
+        "menu_variety": 3,
+        "location_accessibility": 3,
+        "booking_reservations": 5,
+        "order_accuracy": 7
+      },
+      "differences": {
+        "value": -5.0,
+        "booking_reservations": -15.0,
+        "order_accuracy": -8.0,
+        "atmosphere": -5.0,
+        "wait_times": 0.0,
+        "staff_service": 12.5,
+        "menu_variety": -2.0,
+        "food_quality": 22.5,
+        "location_accessibility": 0.5,
+        "cleanliness": -0.5
+      },
+      "mae": 7.1
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "value": 25.0,
+        "booking_reservations": 20.0,
+        "order_accuracy": 15.0,
+        "atmosphere": 10.0,
+        "wait_times": 10.0,
+        "staff_service": 7.5,
+        "menu_variety": 5.0,
+        "food_quality": 2.5,
+        "location_accessibility": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "value": 25,
+        "staff_service": 23,
+        "atmosphere": 15,
+        "cleanliness": 8,
+        "booking_reservations": 8,
+        "order_accuracy": 5,
+        "menu_variety": 4,
+        "location_accessibility": 4,
+        "wait_times": 3,
+        "food_quality": 5
+      },
+      "differences": {
+        "value": 0.0,
+        "booking_reservations": -12.0,
+        "order_accuracy": -10.0,
+        "atmosphere": 5.0,
+        "wait_times": -7.0,
+        "staff_service": 15.5,
+        "menu_variety": -1.0,
+        "food_quality": 2.5,
+        "location_accessibility": 1.5,
+        "cleanliness": 5.5
+      },
+      "mae": 6.0
+    }
+  ]
+}

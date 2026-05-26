@@ -1,0 +1,408 @@
+{
+  "domain": "car_dealerships",
+  "model": "qwen3-80b",
+  "average_mae": 3.52,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "vehicle_quality": 10,
+        "transaction_speed": 10,
+        "value": 15,
+        "vehicle_variety": 5,
+        "transparency": 20,
+        "test_drive_experience": 5,
+        "financing_options": 15,
+        "after_sales_support": 5,
+        "pressure_tactics": 3
+      },
+      "differences": {
+        "after_sales_support": -5.0,
+        "financing_options": 5.0,
+        "pressure_tactics": -7.0,
+        "staff_service": 2.0,
+        "test_drive_experience": -5.0,
+        "transaction_speed": 0.0,
+        "transparency": 10.0,
+        "value": 5.0,
+        "vehicle_quality": 0.0,
+        "vehicle_variety": -5.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "vehicle_quality": 10,
+        "transaction_speed": 10,
+        "value": 12,
+        "vehicle_variety": 8,
+        "transparency": 15,
+        "test_drive_experience": 6,
+        "financing_options": 12,
+        "after_sales_support": 8,
+        "pressure_tactics": 7
+      },
+      "differences": {
+        "after_sales_support": -2.0,
+        "financing_options": 2.0,
+        "pressure_tactics": -3.0,
+        "staff_service": 2.0,
+        "test_drive_experience": -4.0,
+        "transaction_speed": 0.0,
+        "transparency": 5.0,
+        "value": 2.0,
+        "vehicle_quality": 0.0,
+        "vehicle_variety": -2.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 10,
+        "transaction_speed": 8,
+        "value": 12,
+        "vehicle_variety": 7,
+        "transparency": 20,
+        "test_drive_experience": 5,
+        "financing_options": 10,
+        "after_sales_support": 8,
+        "pressure_tactics": 5
+      },
+      "differences": {
+        "after_sales_support": -2.0,
+        "financing_options": 0.0,
+        "pressure_tactics": -5.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -5.0,
+        "transaction_speed": -2.0,
+        "transparency": 10.0,
+        "value": 2.0,
+        "vehicle_quality": 0.0,
+        "vehicle_variety": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 12,
+        "transaction_speed": 10,
+        "value": 13,
+        "vehicle_variety": 8,
+        "transparency": 20,
+        "test_drive_experience": 5,
+        "financing_options": 7,
+        "after_sales_support": 6,
+        "pressure_tactics": 4
+      },
+      "differences": {
+        "after_sales_support": -4.0,
+        "financing_options": -3.0,
+        "pressure_tactics": -6.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -5.0,
+        "transaction_speed": 0.0,
+        "transparency": 10.0,
+        "value": 3.0,
+        "vehicle_quality": 2.0,
+        "vehicle_variety": -2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 12,
+        "transaction_speed": 5,
+        "value": 18,
+        "vehicle_variety": 10,
+        "transparency": 20,
+        "test_drive_experience": 3,
+        "financing_options": 12,
+        "after_sales_support": 10,
+        "pressure_tactics": 15
+      },
+      "differences": {
+        "after_sales_support": 0.0,
+        "financing_options": 2.0,
+        "pressure_tactics": 5.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -7.0,
+        "transaction_speed": -5.0,
+        "transparency": 10.0,
+        "value": 8.0,
+        "vehicle_quality": 2.0,
+        "vehicle_variety": 0.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 12,
+        "transaction_speed": 10,
+        "value": 13,
+        "vehicle_variety": 8,
+        "transparency": 20,
+        "test_drive_experience": 7,
+        "financing_options": 6,
+        "after_sales_support": 8,
+        "pressure_tactics": 3
+      },
+      "differences": {
+        "after_sales_support": -2.0,
+        "financing_options": -4.0,
+        "pressure_tactics": -7.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -3.0,
+        "transaction_speed": 0.0,
+        "transparency": 10.0,
+        "value": 3.0,
+        "vehicle_quality": 2.0,
+        "vehicle_variety": -2.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 10,
+        "transaction_speed": 10,
+        "value": 12,
+        "vehicle_variety": 8,
+        "transparency": 20,
+        "test_drive_experience": 7,
+        "financing_options": 8,
+        "after_sales_support": 10,
+        "pressure_tactics": 10
+      },
+      "differences": {
+        "after_sales_support": 0.0,
+        "financing_options": -2.0,
+        "pressure_tactics": 0.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -3.0,
+        "transaction_speed": 0.0,
+        "transparency": 10.0,
+        "value": 2.0,
+        "vehicle_quality": 0.0,
+        "vehicle_variety": -2.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 12,
+        "transaction_speed": 8,
+        "value": 10,
+        "vehicle_variety": 3,
+        "transparency": 20,
+        "test_drive_experience": 4,
+        "financing_options": 12,
+        "after_sales_support": 10,
+        "pressure_tactics": 6
+      },
+      "differences": {
+        "after_sales_support": 0.0,
+        "financing_options": 2.0,
+        "pressure_tactics": -4.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -6.0,
+        "transaction_speed": -2.0,
+        "transparency": 10.0,
+        "value": 0.0,
+        "vehicle_quality": 2.0,
+        "vehicle_variety": -7.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 10,
+        "transaction_speed": 8,
+        "value": 12,
+        "vehicle_variety": 7,
+        "transparency": 20,
+        "test_drive_experience": 6,
+        "financing_options": 10,
+        "after_sales_support": 6,
+        "pressure_tactics": 6
+      },
+      "differences": {
+        "after_sales_support": -4.0,
+        "financing_options": 0.0,
+        "pressure_tactics": -4.0,
+        "staff_service": 5.0,
+        "test_drive_experience": -4.0,
+        "transaction_speed": -2.0,
+        "transparency": 10.0,
+        "value": 2.0,
+        "vehicle_quality": 0.0,
+        "vehicle_variety": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "financing_options": 10.0,
+        "pressure_tactics": 10.0,
+        "staff_service": 10.0,
+        "test_drive_experience": 10.0,
+        "transaction_speed": 10.0,
+        "transparency": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "vehicle_quality": 15,
+        "transaction_speed": 10,
+        "value": 13,
+        "vehicle_variety": 5,
+        "transparency": 18,
+        "test_drive_experience": 3,
+        "financing_options": 10,
+        "after_sales_support": 12,
+        "pressure_tactics": 12
+      },
+      "differences": {
+        "after_sales_support": 2.0,
+        "financing_options": 0.0,
+        "pressure_tactics": 2.0,
+        "staff_service": 2.0,
+        "test_drive_experience": -7.0,
+        "transaction_speed": 0.0,
+        "transparency": 8.0,
+        "value": 3.0,
+        "vehicle_quality": 5.0,
+        "vehicle_variety": -5.0
+      },
+      "mae": 3.4
+    }
+  ]
+}

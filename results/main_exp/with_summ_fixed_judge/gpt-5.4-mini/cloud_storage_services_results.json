@@ -1,0 +1,408 @@
+{
+  "domain": "cloud_storage_services",
+  "model": "gpt-5.4-mini",
+  "average_mae": 3.68,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 16,
+        "upload_speed": 7,
+        "reliability": 18,
+        "value": 8,
+        "storage_capacity": 5,
+        "security_features": 9,
+        "file_sharing": 5,
+        "app_usability": 5,
+        "sync_performance": 16,
+        "pricing_tiers": 11
+      },
+      "differences": {
+        "app_usability": -5.0,
+        "customer_support": 6.0,
+        "file_sharing": -5.0,
+        "pricing_tiers": 1.0,
+        "reliability": 8.0,
+        "security_features": -1.0,
+        "storage_capacity": -5.0,
+        "sync_performance": 6.0,
+        "upload_speed": -3.0,
+        "value": -2.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "upload_speed": 10,
+        "reliability": 10,
+        "value": 8,
+        "storage_capacity": 5,
+        "security_features": 18,
+        "file_sharing": 8,
+        "app_usability": 7,
+        "sync_performance": 15,
+        "pricing_tiers": 12
+      },
+      "differences": {
+        "app_usability": -3.0,
+        "customer_support": -3.0,
+        "file_sharing": -2.0,
+        "pricing_tiers": 2.0,
+        "reliability": 0.0,
+        "security_features": 8.0,
+        "storage_capacity": -5.0,
+        "sync_performance": 5.0,
+        "upload_speed": 0.0,
+        "value": -2.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "upload_speed": 10,
+        "reliability": 15,
+        "value": 8,
+        "storage_capacity": 4,
+        "security_features": 12,
+        "file_sharing": 12,
+        "app_usability": 3,
+        "sync_performance": 18,
+        "pricing_tiers": 10
+      },
+      "differences": {
+        "app_usability": -7.0,
+        "customer_support": -2.0,
+        "file_sharing": 2.0,
+        "pricing_tiers": 0.0,
+        "reliability": 5.0,
+        "security_features": 2.0,
+        "storage_capacity": -6.0,
+        "sync_performance": 8.0,
+        "upload_speed": 0.0,
+        "value": -2.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "upload_speed": 8,
+        "reliability": 12,
+        "value": 8,
+        "storage_capacity": 6,
+        "security_features": 7,
+        "file_sharing": 13,
+        "app_usability": 10,
+        "sync_performance": 14,
+        "pricing_tiers": 14
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "customer_support": -2.0,
+        "file_sharing": 3.0,
+        "pricing_tiers": 4.0,
+        "reliability": 2.0,
+        "security_features": -3.0,
+        "storage_capacity": -4.0,
+        "sync_performance": 4.0,
+        "upload_speed": -2.0,
+        "value": -2.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "upload_speed": 15,
+        "reliability": 12,
+        "value": 6,
+        "storage_capacity": 5,
+        "security_features": 12,
+        "file_sharing": 8,
+        "app_usability": 7,
+        "sync_performance": 15,
+        "pricing_tiers": 6
+      },
+      "differences": {
+        "app_usability": -3.0,
+        "customer_support": 4.0,
+        "file_sharing": -2.0,
+        "pricing_tiers": -4.0,
+        "reliability": 2.0,
+        "security_features": 2.0,
+        "storage_capacity": -5.0,
+        "sync_performance": 5.0,
+        "upload_speed": 5.0,
+        "value": -4.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "upload_speed": 8,
+        "reliability": 10,
+        "value": 12,
+        "storage_capacity": 8,
+        "security_features": 10,
+        "file_sharing": 6,
+        "app_usability": 4,
+        "sync_performance": 18,
+        "pricing_tiers": 18
+      },
+      "differences": {
+        "app_usability": -6.0,
+        "customer_support": -4.0,
+        "file_sharing": -4.0,
+        "pricing_tiers": 8.0,
+        "reliability": 0.0,
+        "security_features": 0.0,
+        "storage_capacity": -2.0,
+        "sync_performance": 8.0,
+        "upload_speed": -2.0,
+        "value": 2.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "upload_speed": 18,
+        "reliability": 12,
+        "value": 8,
+        "storage_capacity": 10,
+        "security_features": 6,
+        "file_sharing": 5,
+        "app_usability": 4,
+        "sync_performance": 20,
+        "pricing_tiers": 10
+      },
+      "differences": {
+        "app_usability": -6.0,
+        "customer_support": -3.0,
+        "file_sharing": -5.0,
+        "pricing_tiers": 0.0,
+        "reliability": 2.0,
+        "security_features": -4.0,
+        "storage_capacity": 0.0,
+        "sync_performance": 10.0,
+        "upload_speed": 8.0,
+        "value": -2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "upload_speed": 16,
+        "reliability": 13,
+        "value": 8,
+        "storage_capacity": 4,
+        "security_features": 11,
+        "file_sharing": 3,
+        "app_usability": 8,
+        "sync_performance": 22,
+        "pricing_tiers": 6
+      },
+      "differences": {
+        "app_usability": -2.0,
+        "customer_support": -1.0,
+        "file_sharing": -7.0,
+        "pricing_tiers": -4.0,
+        "reliability": 3.0,
+        "security_features": 1.0,
+        "storage_capacity": -6.0,
+        "sync_performance": 12.0,
+        "upload_speed": 6.0,
+        "value": -2.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 3,
+        "upload_speed": 7,
+        "reliability": 14,
+        "value": 12,
+        "storage_capacity": 6,
+        "security_features": 15,
+        "file_sharing": 6,
+        "app_usability": 18,
+        "sync_performance": 9,
+        "pricing_tiers": 10
+      },
+      "differences": {
+        "app_usability": 8.0,
+        "customer_support": -7.0,
+        "file_sharing": -4.0,
+        "pricing_tiers": 0.0,
+        "reliability": 4.0,
+        "security_features": 5.0,
+        "storage_capacity": -4.0,
+        "sync_performance": -1.0,
+        "upload_speed": -3.0,
+        "value": 2.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "file_sharing": 10.0,
+        "pricing_tiers": 10.0,
+        "reliability": 10.0,
+        "security_features": 10.0,
+        "storage_capacity": 10.0,
+        "sync_performance": 10.0,
+        "upload_speed": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "upload_speed": 6,
+        "reliability": 20,
+        "value": 8,
+        "storage_capacity": 6,
+        "security_features": 8,
+        "file_sharing": 6,
+        "app_usability": 6,
+        "sync_performance": 17,
+        "pricing_tiers": 14
+      },
+      "differences": {
+        "app_usability": -4.0,
+        "customer_support": -1.0,
+        "file_sharing": -4.0,
+        "pricing_tiers": 4.0,
+        "reliability": 10.0,
+        "security_features": -2.0,
+        "storage_capacity": -4.0,
+        "sync_performance": 7.0,
+        "upload_speed": -4.0,
+        "value": -2.0
+      },
+      "mae": 4.2
+    }
+  ]
+}

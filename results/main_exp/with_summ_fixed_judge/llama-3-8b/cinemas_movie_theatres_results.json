@@ -1,0 +1,408 @@
+{
+  "domain": "cinemas_movie_theatres",
+  "model": "llama-3-8b",
+  "average_mae": 4.92,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "screen_quality": 14,
+        "sound_quality": 18,
+        "value": 13,
+        "seating_comfort": 4,
+        "cleanliness": 22,
+        "food_beverage": 10,
+        "atmosphere": 2,
+        "booking_ease": 7,
+        "punctuality": 2
+      },
+      "differences": {
+        "atmosphere": -8.0,
+        "booking_ease": -3.0,
+        "cleanliness": 12.0,
+        "food_beverage": 0.0,
+        "punctuality": -8.0,
+        "screen_quality": 4.0,
+        "seating_comfort": -6.0,
+        "sound_quality": 8.0,
+        "staff_service": -2.0,
+        "value": 3.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "screen_quality": 10,
+        "sound_quality": 18,
+        "value": 6,
+        "seating_comfort": 12,
+        "cleanliness": 28,
+        "food_beverage": 0,
+        "atmosphere": 6,
+        "booking_ease": 0,
+        "punctuality": 8
+      },
+      "differences": {
+        "atmosphere": -4.0,
+        "booking_ease": -10.0,
+        "cleanliness": 18.0,
+        "food_beverage": -10.0,
+        "punctuality": -2.0,
+        "screen_quality": 0.0,
+        "seating_comfort": 2.0,
+        "sound_quality": 8.0,
+        "staff_service": 2.0,
+        "value": -4.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "screen_quality": 18,
+        "sound_quality": 15,
+        "value": 15,
+        "seating_comfort": 25,
+        "cleanliness": 10,
+        "food_beverage": 10,
+        "atmosphere": 0,
+        "booking_ease": 0,
+        "punctuality": 0
+      },
+      "differences": {
+        "atmosphere": -10.0,
+        "booking_ease": -10.0,
+        "cleanliness": 0.0,
+        "food_beverage": 0.0,
+        "punctuality": -10.0,
+        "screen_quality": 8.0,
+        "seating_comfort": 15.0,
+        "sound_quality": 5.0,
+        "staff_service": -3.0,
+        "value": 5.0
+      },
+      "mae": 6.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "screen_quality": 9,
+        "sound_quality": 11,
+        "value": 6,
+        "seating_comfort": 17,
+        "cleanliness": 8,
+        "food_beverage": 14,
+        "atmosphere": 3,
+        "booking_ease": 12,
+        "punctuality": 2
+      },
+      "differences": {
+        "atmosphere": -7.0,
+        "booking_ease": 2.0,
+        "cleanliness": -2.0,
+        "food_beverage": 4.0,
+        "punctuality": -8.0,
+        "screen_quality": -1.0,
+        "seating_comfort": 7.0,
+        "sound_quality": 1.0,
+        "staff_service": 8.0,
+        "value": -4.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 11,
+        "screen_quality": 13,
+        "sound_quality": 12,
+        "value": 8,
+        "seating_comfort": 22,
+        "cleanliness": 18,
+        "food_beverage": 8,
+        "atmosphere": 4,
+        "booking_ease": 3,
+        "punctuality": 1
+      },
+      "differences": {
+        "atmosphere": -6.0,
+        "booking_ease": -7.0,
+        "cleanliness": 8.0,
+        "food_beverage": -2.0,
+        "punctuality": -9.0,
+        "screen_quality": 3.0,
+        "seating_comfort": 12.0,
+        "sound_quality": 2.0,
+        "staff_service": 1.0,
+        "value": -2.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "screen_quality": 12,
+        "sound_quality": 16,
+        "value": 3,
+        "seating_comfort": 24,
+        "cleanliness": 17,
+        "food_beverage": 7,
+        "atmosphere": 2,
+        "booking_ease": 6,
+        "punctuality": 6
+      },
+      "differences": {
+        "atmosphere": -8.0,
+        "booking_ease": -4.0,
+        "cleanliness": 7.0,
+        "food_beverage": -3.0,
+        "punctuality": -4.0,
+        "screen_quality": 2.0,
+        "seating_comfort": 14.0,
+        "sound_quality": 6.0,
+        "staff_service": -3.0,
+        "value": -7.0
+      },
+      "mae": 5.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "screen_quality": 7,
+        "sound_quality": 13,
+        "value": 16,
+        "seating_comfort": 14,
+        "cleanliness": 12,
+        "food_beverage": 10,
+        "atmosphere": 6,
+        "booking_ease": 7,
+        "punctuality": 6
+      },
+      "differences": {
+        "atmosphere": -4.0,
+        "booking_ease": -3.0,
+        "cleanliness": 2.0,
+        "food_beverage": 0.0,
+        "punctuality": -4.0,
+        "screen_quality": -3.0,
+        "seating_comfort": 4.0,
+        "sound_quality": 3.0,
+        "staff_service": -1.0,
+        "value": 6.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "screen_quality": 18,
+        "sound_quality": 18,
+        "value": 9,
+        "seating_comfort": 3,
+        "cleanliness": 20,
+        "food_beverage": 12,
+        "atmosphere": 5,
+        "booking_ease": 6,
+        "punctuality": 0
+      },
+      "differences": {
+        "atmosphere": -5.0,
+        "booking_ease": -4.0,
+        "cleanliness": 10.0,
+        "food_beverage": 2.0,
+        "punctuality": -10.0,
+        "screen_quality": 8.0,
+        "seating_comfort": -7.0,
+        "sound_quality": 8.0,
+        "staff_service": -1.0,
+        "value": -1.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "screen_quality": 12,
+        "sound_quality": 10,
+        "value": 7,
+        "seating_comfort": 12,
+        "cleanliness": 12,
+        "food_beverage": 3,
+        "atmosphere": 10,
+        "booking_ease": 13,
+        "punctuality": 6
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "booking_ease": 3.0,
+        "cleanliness": 2.0,
+        "food_beverage": -7.0,
+        "punctuality": -4.0,
+        "screen_quality": 2.0,
+        "seating_comfort": 2.0,
+        "sound_quality": 0.0,
+        "staff_service": 5.0,
+        "value": -3.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "booking_ease": 10.0,
+        "cleanliness": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "screen_quality": 10.0,
+        "seating_comfort": 10.0,
+        "sound_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "screen_quality": 11,
+        "sound_quality": 14,
+        "value": 5,
+        "seating_comfort": 13,
+        "cleanliness": 16,
+        "food_beverage": 18,
+        "atmosphere": 6,
+        "booking_ease": 0,
+        "punctuality": 8
+      },
+      "differences": {
+        "atmosphere": -4.0,
+        "booking_ease": -10.0,
+        "cleanliness": 6.0,
+        "food_beverage": 8.0,
+        "punctuality": -2.0,
+        "screen_quality": 1.0,
+        "seating_comfort": 3.0,
+        "sound_quality": 4.0,
+        "staff_service": -1.0,
+        "value": -5.0
+      },
+      "mae": 4.4
+    }
+  ]
+}

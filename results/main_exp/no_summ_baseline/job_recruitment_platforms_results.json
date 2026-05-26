@@ -1,0 +1,409 @@
+{
+  "domain": "job_recruitment_platforms",
+  "model": "gpt-5-mini",
+  "average_mae": 1.14,
+  "average_smape": 11.6179,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 10,
+        "search_functionality": 8,
+        "value": 10,
+        "application_process": 7,
+        "notification_accuracy": 10,
+        "profile_features": 13,
+        "employer_communication": 10,
+        "matching_accuracy": 12,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -3.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": 0.0,
+        "matching_accuracy": 2.0,
+        "notification_accuracy": 0.0,
+        "privacy_controls": 0.0,
+        "profile_features": 3.0,
+        "search_functionality": -2.0,
+        "value": 0.0
+      },
+      "mae": 1.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 9,
+        "search_functionality": 10,
+        "value": 10,
+        "application_process": 8,
+        "notification_accuracy": 8,
+        "profile_features": 13,
+        "employer_communication": 9,
+        "matching_accuracy": 13,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -2.0,
+        "customer_support": 0.0,
+        "employer_communication": -1.0,
+        "job_listing_quality": -1.0,
+        "matching_accuracy": 3.0,
+        "notification_accuracy": -2.0,
+        "privacy_controls": 0.0,
+        "profile_features": 3.0,
+        "search_functionality": 0.0,
+        "value": 0.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 10,
+        "search_functionality": 10,
+        "value": 10,
+        "application_process": 5,
+        "notification_accuracy": 10,
+        "profile_features": 15,
+        "employer_communication": 10,
+        "matching_accuracy": 10,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -5.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": 0.0,
+        "matching_accuracy": 0.0,
+        "notification_accuracy": 0.0,
+        "privacy_controls": 0.0,
+        "profile_features": 5.0,
+        "search_functionality": 0.0,
+        "value": 0.0
+      },
+      "mae": 1.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 12,
+        "search_functionality": 8,
+        "value": 10,
+        "application_process": 8,
+        "notification_accuracy": 8,
+        "profile_features": 12,
+        "employer_communication": 10,
+        "matching_accuracy": 12,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -2.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": 2.0,
+        "matching_accuracy": 2.0,
+        "notification_accuracy": -2.0,
+        "privacy_controls": 0.0,
+        "profile_features": 2.0,
+        "search_functionality": -2.0,
+        "value": 0.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 13,
+        "search_functionality": 13,
+        "value": 10,
+        "application_process": 7,
+        "notification_accuracy": 7,
+        "profile_features": 13,
+        "employer_communication": 10,
+        "matching_accuracy": 7,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -3.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": 3.0,
+        "matching_accuracy": -3.0,
+        "notification_accuracy": -3.0,
+        "privacy_controls": 0.0,
+        "profile_features": 3.0,
+        "search_functionality": 3.0,
+        "value": 0.0
+      },
+      "mae": 1.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 7,
+        "search_functionality": 13,
+        "value": 10,
+        "application_process": 7,
+        "notification_accuracy": 10,
+        "profile_features": 13,
+        "employer_communication": 10,
+        "matching_accuracy": 10,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -3.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": -3.0,
+        "matching_accuracy": 0.0,
+        "notification_accuracy": 0.0,
+        "privacy_controls": 0.0,
+        "profile_features": 3.0,
+        "search_functionality": 3.0,
+        "value": 0.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "job_listing_quality": 11,
+        "search_functionality": 10,
+        "value": 9,
+        "application_process": 10,
+        "notification_accuracy": 8,
+        "profile_features": 13,
+        "employer_communication": 10,
+        "matching_accuracy": 12,
+        "privacy_controls": 9
+      },
+      "differences": {
+        "application_process": 0.0,
+        "customer_support": -2.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": 1.0,
+        "matching_accuracy": 2.0,
+        "notification_accuracy": -2.0,
+        "privacy_controls": -1.0,
+        "profile_features": 3.0,
+        "search_functionality": 0.0,
+        "value": -1.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 9,
+        "search_functionality": 10,
+        "value": 10,
+        "application_process": 8,
+        "notification_accuracy": 10,
+        "profile_features": 13,
+        "employer_communication": 10,
+        "matching_accuracy": 10,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": -2.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": -1.0,
+        "matching_accuracy": 0.0,
+        "notification_accuracy": 0.0,
+        "privacy_controls": 0.0,
+        "profile_features": 3.0,
+        "search_functionality": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 13,
+        "job_listing_quality": 10,
+        "search_functionality": 10,
+        "value": 10,
+        "application_process": 10,
+        "notification_accuracy": 7,
+        "profile_features": 10,
+        "employer_communication": 7,
+        "matching_accuracy": 13,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": 0.0,
+        "customer_support": 3.0,
+        "employer_communication": -3.0,
+        "job_listing_quality": 0.0,
+        "matching_accuracy": 3.0,
+        "notification_accuracy": -3.0,
+        "privacy_controls": 0.0,
+        "profile_features": 0.0,
+        "search_functionality": 0.0,
+        "value": 0.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "application_process": 10.0,
+        "customer_support": 10.0,
+        "employer_communication": 10.0,
+        "job_listing_quality": 10.0,
+        "matching_accuracy": 10.0,
+        "notification_accuracy": 10.0,
+        "privacy_controls": 10.0,
+        "profile_features": 10.0,
+        "search_functionality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "job_listing_quality": 10,
+        "search_functionality": 5,
+        "value": 10,
+        "application_process": 10,
+        "notification_accuracy": 10,
+        "profile_features": 10,
+        "employer_communication": 10,
+        "matching_accuracy": 15,
+        "privacy_controls": 10
+      },
+      "differences": {
+        "application_process": 0.0,
+        "customer_support": 0.0,
+        "employer_communication": 0.0,
+        "job_listing_quality": 0.0,
+        "matching_accuracy": 5.0,
+        "notification_accuracy": 0.0,
+        "privacy_controls": 0.0,
+        "profile_features": 0.0,
+        "search_functionality": -5.0,
+        "value": 0.0
+      },
+      "mae": 1.0
+    }
+  ]
+}

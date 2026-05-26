@@ -1,0 +1,402 @@
+{
+  "domain": "mattresses_bedding",
+  "model": "qwen3-80b",
+  "average_mae": 3.93,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 18,
+        "comfort_quality": 15,
+        "delivery_speed": 2,
+        "value": 12,
+        "durability": 14,
+        "temperature_regulation": 10,
+        "trial_period": 8,
+        "material_quality": 13,
+        "return_process": 8,
+        "firmness_options": 10
+      },
+      "differences": {
+        "comfort_quality": 5.0,
+        "customer_support": 8.0,
+        "delivery_speed": -8.0,
+        "durability": 4.0,
+        "firmness_options": 0.0,
+        "material_quality": 3.0,
+        "return_process": -2.0,
+        "temperature_regulation": 0.0,
+        "trial_period": -2.0,
+        "value": 2.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 25,
+        "comfort_quality": 20,
+        "delivery_speed": 5,
+        "value": 10,
+        "durability": 10,
+        "temperature_regulation": 8,
+        "trial_period": 7,
+        "material_quality": 10,
+        "return_process": 15,
+        "firmness_options": 5
+      },
+      "differences": {
+        "comfort_quality": 10.0,
+        "customer_support": 15.0,
+        "delivery_speed": -5.0,
+        "durability": 0.0,
+        "firmness_options": -5.0,
+        "material_quality": 0.0,
+        "return_process": 5.0,
+        "temperature_regulation": -2.0,
+        "trial_period": -3.0,
+        "value": 0.0
+      },
+      "mae": 4.5
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "comfort_quality": 12,
+        "delivery_speed": 8,
+        "value": 10,
+        "durability": 18,
+        "temperature_regulation": 9,
+        "trial_period": 7,
+        "material_quality": 11,
+        "return_process": 10
+      },
+      "differences": {
+        "comfort_quality": 2.0,
+        "customer_support": 5.0,
+        "delivery_speed": -2.0,
+        "durability": 8.0,
+        "firmness_options": -10.0,
+        "material_quality": 1.0,
+        "return_process": 0.0,
+        "temperature_regulation": -1.0,
+        "trial_period": -3.0,
+        "value": 0.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "comfort_quality": 20,
+        "delivery_speed": 5,
+        "value": 10,
+        "durability": 15,
+        "temperature_regulation": 12,
+        "trial_period": 8,
+        "material_quality": 10,
+        "return_process": 10,
+        "firmness_options": 5
+      },
+      "differences": {
+        "comfort_quality": 10.0,
+        "customer_support": 5.0,
+        "delivery_speed": -5.0,
+        "durability": 5.0,
+        "firmness_options": -5.0,
+        "material_quality": 0.0,
+        "return_process": 0.0,
+        "temperature_regulation": 2.0,
+        "trial_period": -2.0,
+        "value": 0.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "comfort_quality": 10,
+        "delivery_speed": 5,
+        "value": 15,
+        "durability": 15,
+        "temperature_regulation": 15,
+        "trial_period": 5,
+        "material_quality": 10,
+        "return_process": 5,
+        "firmness_options": 0
+      },
+      "differences": {
+        "comfort_quality": 0.0,
+        "customer_support": 10.0,
+        "delivery_speed": -5.0,
+        "durability": 5.0,
+        "firmness_options": -10.0,
+        "material_quality": 0.0,
+        "return_process": -5.0,
+        "temperature_regulation": 5.0,
+        "trial_period": -5.0,
+        "value": 5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "comfort_quality": 18,
+        "delivery_speed": 5,
+        "value": 12,
+        "durability": 15,
+        "temperature_regulation": 10,
+        "trial_period": 8,
+        "material_quality": 7,
+        "return_process": 5
+      },
+      "differences": {
+        "comfort_quality": 8.0,
+        "customer_support": 10.0,
+        "delivery_speed": -5.0,
+        "durability": 5.0,
+        "firmness_options": -10.0,
+        "material_quality": -3.0,
+        "return_process": -5.0,
+        "temperature_regulation": 0.0,
+        "trial_period": -2.0,
+        "value": 2.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "comfort_quality": 15,
+        "delivery_speed": 8,
+        "value": 10,
+        "durability": 18,
+        "temperature_regulation": 10,
+        "trial_period": 7,
+        "material_quality": 12,
+        "return_process": 8
+      },
+      "differences": {
+        "comfort_quality": 5.0,
+        "customer_support": 2.0,
+        "delivery_speed": -2.0,
+        "durability": 8.0,
+        "firmness_options": -10.0,
+        "material_quality": 2.0,
+        "return_process": -2.0,
+        "temperature_regulation": 0.0,
+        "trial_period": -3.0,
+        "value": 0.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "comfort_quality": 12,
+        "delivery_speed": 3,
+        "value": 10,
+        "durability": 18,
+        "temperature_regulation": 5,
+        "trial_period": 8,
+        "material_quality": 17,
+        "return_process": 12
+      },
+      "differences": {
+        "comfort_quality": 2.0,
+        "customer_support": 5.0,
+        "delivery_speed": -7.0,
+        "durability": 8.0,
+        "firmness_options": -10.0,
+        "material_quality": 7.0,
+        "return_process": 2.0,
+        "temperature_regulation": -5.0,
+        "trial_period": -2.0,
+        "value": 0.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 18,
+        "comfort_quality": 15,
+        "delivery_speed": 8,
+        "value": 12,
+        "durability": 16,
+        "temperature_regulation": 9,
+        "trial_period": 10,
+        "material_quality": 10,
+        "return_process": 12
+      },
+      "differences": {
+        "comfort_quality": 5.0,
+        "customer_support": 8.0,
+        "delivery_speed": -2.0,
+        "durability": 6.0,
+        "firmness_options": -10.0,
+        "material_quality": 0.0,
+        "return_process": 2.0,
+        "temperature_regulation": -1.0,
+        "trial_period": 0.0,
+        "value": 2.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "comfort_quality": 10.0,
+        "customer_support": 10.0,
+        "delivery_speed": 10.0,
+        "durability": 10.0,
+        "firmness_options": 10.0,
+        "material_quality": 10.0,
+        "return_process": 10.0,
+        "temperature_regulation": 10.0,
+        "trial_period": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "comfort_quality": 12,
+        "delivery_speed": 8,
+        "value": 10,
+        "durability": 14,
+        "temperature_regulation": 7,
+        "trial_period": 10,
+        "material_quality": 11,
+        "return_process": 13
+      },
+      "differences": {
+        "comfort_quality": 2.0,
+        "customer_support": 5.0,
+        "delivery_speed": -2.0,
+        "durability": 4.0,
+        "firmness_options": -10.0,
+        "material_quality": 1.0,
+        "return_process": 3.0,
+        "temperature_regulation": -3.0,
+        "trial_period": 0.0,
+        "value": 0.0
+      },
+      "mae": 3.0
+    }
+  ]
+}

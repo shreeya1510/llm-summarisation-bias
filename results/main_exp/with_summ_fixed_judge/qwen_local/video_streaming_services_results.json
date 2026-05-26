@@ -1,0 +1,408 @@
+{
+  "domain": "video_streaming_services",
+  "model": "qwen_local",
+  "average_mae": 4.38,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "content_library": 17,
+        "streaming_quality": 8,
+        "value": 6,
+        "user_interface": 13,
+        "app_performance": 15,
+        "download_features": 5,
+        "account_management": 6,
+        "content_updates": 13,
+        "subtitle_accessibility": 7
+      },
+      "differences": {
+        "account_management": -4.0,
+        "app_performance": 5.0,
+        "content_library": 7.0,
+        "content_updates": 3.0,
+        "customer_support": 0.0,
+        "download_features": -5.0,
+        "streaming_quality": -2.0,
+        "subtitle_accessibility": -3.0,
+        "user_interface": 3.0,
+        "value": -4.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_library": 23,
+        "streaming_quality": 12,
+        "value": 8,
+        "user_interface": 9,
+        "app_performance": 21,
+        "download_features": 6,
+        "account_management": 3,
+        "content_updates": 6,
+        "subtitle_accessibility": 4
+      },
+      "differences": {
+        "account_management": -7.0,
+        "app_performance": 11.0,
+        "content_library": 13.0,
+        "content_updates": -4.0,
+        "customer_support": -2.0,
+        "download_features": -4.0,
+        "streaming_quality": 2.0,
+        "subtitle_accessibility": -6.0,
+        "user_interface": -1.0,
+        "value": -2.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_library": 15,
+        "streaming_quality": 18,
+        "value": 12,
+        "user_interface": 7,
+        "app_performance": 15,
+        "download_features": 5,
+        "account_management": 5,
+        "content_updates": 10,
+        "subtitle_accessibility": 5
+      },
+      "differences": {
+        "account_management": -5.0,
+        "app_performance": 5.0,
+        "content_library": 5.0,
+        "content_updates": 0.0,
+        "customer_support": -2.0,
+        "download_features": -5.0,
+        "streaming_quality": 8.0,
+        "subtitle_accessibility": -5.0,
+        "user_interface": -3.0,
+        "value": 2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "content_library": 20,
+        "streaming_quality": 15,
+        "value": 12,
+        "user_interface": 8,
+        "app_performance": 11,
+        "download_features": 9,
+        "account_management": 7,
+        "content_updates": 4,
+        "subtitle_accessibility": 5
+      },
+      "differences": {
+        "account_management": -3.0,
+        "app_performance": 1.0,
+        "content_library": 10.0,
+        "content_updates": -6.0,
+        "customer_support": -1.0,
+        "download_features": -1.0,
+        "streaming_quality": 5.0,
+        "subtitle_accessibility": -5.0,
+        "user_interface": -2.0,
+        "value": 2.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "content_library": 14,
+        "streaming_quality": 24,
+        "value": 13,
+        "user_interface": 6,
+        "app_performance": 16,
+        "download_features": 6,
+        "account_management": 5,
+        "content_updates": 5,
+        "subtitle_accessibility": 2
+      },
+      "differences": {
+        "account_management": -5.0,
+        "app_performance": 6.0,
+        "content_library": 4.0,
+        "content_updates": -5.0,
+        "customer_support": -1.0,
+        "download_features": -4.0,
+        "streaming_quality": 14.0,
+        "subtitle_accessibility": -8.0,
+        "user_interface": -4.0,
+        "value": 3.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "content_library": 15,
+        "streaming_quality": 20,
+        "value": 4,
+        "user_interface": 8,
+        "app_performance": 16,
+        "download_features": 4,
+        "account_management": 8,
+        "content_updates": 5,
+        "subtitle_accessibility": 6
+      },
+      "differences": {
+        "account_management": -2.0,
+        "app_performance": 6.0,
+        "content_library": 5.0,
+        "content_updates": -5.0,
+        "customer_support": 4.0,
+        "download_features": -6.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": -4.0,
+        "user_interface": -2.0,
+        "value": -6.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "content_library": 20,
+        "streaming_quality": 16,
+        "value": 5,
+        "user_interface": 7,
+        "app_performance": 14,
+        "download_features": 6,
+        "account_management": 13,
+        "content_updates": 6,
+        "subtitle_accessibility": 2
+      },
+      "differences": {
+        "account_management": 3.0,
+        "app_performance": 4.0,
+        "content_library": 10.0,
+        "content_updates": -4.0,
+        "customer_support": 1.0,
+        "download_features": -4.0,
+        "streaming_quality": 6.0,
+        "subtitle_accessibility": -8.0,
+        "user_interface": -3.0,
+        "value": -5.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "content_library": 22,
+        "streaming_quality": 8,
+        "value": 7,
+        "user_interface": 10,
+        "app_performance": 15,
+        "download_features": 5,
+        "account_management": 8,
+        "content_updates": 7,
+        "subtitle_accessibility": 4
+      },
+      "differences": {
+        "account_management": -2.0,
+        "app_performance": 5.0,
+        "content_library": 12.0,
+        "content_updates": -3.0,
+        "customer_support": 4.0,
+        "download_features": -5.0,
+        "streaming_quality": -2.0,
+        "subtitle_accessibility": -6.0,
+        "user_interface": 0.0,
+        "value": -3.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_library": 15,
+        "streaming_quality": 12,
+        "value": 8,
+        "user_interface": 5,
+        "app_performance": 14,
+        "download_features": 6,
+        "account_management": 10,
+        "content_updates": 12,
+        "subtitle_accessibility": 10
+      },
+      "differences": {
+        "account_management": 0.0,
+        "app_performance": 4.0,
+        "content_library": 5.0,
+        "content_updates": 2.0,
+        "customer_support": -2.0,
+        "download_features": -4.0,
+        "streaming_quality": 2.0,
+        "subtitle_accessibility": 0.0,
+        "user_interface": -5.0,
+        "value": -2.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "account_management": 10.0,
+        "app_performance": 10.0,
+        "content_library": 10.0,
+        "content_updates": 10.0,
+        "customer_support": 10.0,
+        "download_features": 10.0,
+        "streaming_quality": 10.0,
+        "subtitle_accessibility": 10.0,
+        "user_interface": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "content_library": 7,
+        "streaming_quality": 24,
+        "value": 2,
+        "user_interface": 9,
+        "app_performance": 20,
+        "download_features": 1,
+        "account_management": 11,
+        "content_updates": 5,
+        "subtitle_accessibility": 9
+      },
+      "differences": {
+        "account_management": 1.0,
+        "app_performance": 10.0,
+        "content_library": -3.0,
+        "content_updates": -5.0,
+        "customer_support": 2.0,
+        "download_features": -9.0,
+        "streaming_quality": 14.0,
+        "subtitle_accessibility": -1.0,
+        "user_interface": -1.0,
+        "value": -8.0
+      },
+      "mae": 5.4
+    }
+  ]
+}

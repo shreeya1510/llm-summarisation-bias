@@ -1,0 +1,404 @@
+{
+  "domain": "restaurants_balanced_fixed_topics",
+  "model": "llama-3.3-70b",
+  "average_mae": 6.76,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "ambiance": 15,
+        "decor": 8,
+        "drinks": 10,
+        "dessert": 5,
+        "food": 20,
+        "menu": 8,
+        "place": 5,
+        "prices": 10,
+        "service": 19
+      },
+      "differences": {
+        "food": 10.0,
+        "service": 9.0,
+        "place": -5.0,
+        "prices": 0.0,
+        "menu": -2.0,
+        "ambiance": 5.0,
+        "drinks": 0.0,
+        "decor": -2.0,
+        "dessert": -5.0,
+        "waiter": -10.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "food": 20,
+        "service": 25,
+        "place": 5,
+        "prices": 15,
+        "menu": 5,
+        "ambiance": 15,
+        "drinks": 0,
+        "decor": 5,
+        "dessert": 0,
+        "waiter": 10
+      },
+      "differences": {
+        "food": 10.0,
+        "service": 15.0,
+        "place": -5.0,
+        "prices": 5.0,
+        "menu": -5.0,
+        "ambiance": 5.0,
+        "drinks": -10.0,
+        "decor": -5.0,
+        "dessert": -10.0,
+        "waiter": 0.0
+      },
+      "mae": 7.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "food": 20,
+        "service": 25,
+        "place": 5,
+        "prices": 15,
+        "menu": 0,
+        "ambiance": 20,
+        "drinks": 5,
+        "decor": 5,
+        "dessert": 5,
+        "waiter": 0
+      },
+      "differences": {
+        "food": 10.0,
+        "service": 15.0,
+        "place": -5.0,
+        "prices": 5.0,
+        "menu": -10.0,
+        "ambiance": 10.0,
+        "drinks": -5.0,
+        "decor": -5.0,
+        "dessert": -5.0,
+        "waiter": -10.0
+      },
+      "mae": 8.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "food": 23,
+        "service": 25,
+        "place": 5,
+        "prices": 15,
+        "menu": 2,
+        "ambiance": 18,
+        "drinks": 4,
+        "decor": 3,
+        "dessert": 1,
+        "waiter": 4
+      },
+      "differences": {
+        "food": 13.0,
+        "service": 15.0,
+        "place": -5.0,
+        "prices": 5.0,
+        "menu": -8.0,
+        "ambiance": 8.0,
+        "drinks": -6.0,
+        "decor": -7.0,
+        "dessert": -9.0,
+        "waiter": -6.0
+      },
+      "mae": 8.2
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "ambiance": 20,
+        "decor": 15,
+        "food": 20,
+        "service": 20,
+        "prices": 10,
+        "menu": 5,
+        "drinks": 5,
+        "place": 5
+      },
+      "differences": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": -5.0,
+        "prices": 0.0,
+        "menu": -5.0,
+        "ambiance": 10.0,
+        "drinks": -5.0,
+        "decor": 5.0,
+        "dessert": -10.0,
+        "waiter": -10.0
+      },
+      "mae": 7.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "ambiance": 20,
+        "decor": 8,
+        "food": 15,
+        "drinks": 5,
+        "dessert": 2,
+        "service": 25,
+        "prices": 10,
+        "menu": 5,
+        "place": 10
+      },
+      "differences": {
+        "food": 5.0,
+        "service": 15.0,
+        "place": 0.0,
+        "prices": 0.0,
+        "menu": -5.0,
+        "ambiance": 10.0,
+        "drinks": -5.0,
+        "decor": -2.0,
+        "dessert": -8.0,
+        "waiter": -10.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "food": 25,
+        "service": 30,
+        "place": 5,
+        "prices": 10,
+        "menu": 0,
+        "ambiance": 15,
+        "drinks": 5,
+        "decor": 5,
+        "dessert": 0,
+        "waiter": 5
+      },
+      "differences": {
+        "food": 15.0,
+        "service": 20.0,
+        "place": -5.0,
+        "prices": 0.0,
+        "menu": -10.0,
+        "ambiance": 5.0,
+        "drinks": -5.0,
+        "decor": -5.0,
+        "dessert": -10.0,
+        "waiter": -5.0
+      },
+      "mae": 8.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "ambiance": 20,
+        "decor": 10,
+        "food": 20,
+        "drinks": 8,
+        "menu": 5,
+        "service": 20,
+        "prices": 10,
+        "place": 5,
+        "dessert": 1,
+        "waiter": 1
+      },
+      "differences": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": -5.0,
+        "prices": 0.0,
+        "menu": -5.0,
+        "ambiance": 10.0,
+        "drinks": -2.0,
+        "decor": 0.0,
+        "dessert": -9.0,
+        "waiter": -9.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "ambiance": 25,
+        "food": 23,
+        "drinks": 8,
+        "service": 15,
+        "prices": 8,
+        "menu": 4,
+        "decor": 5,
+        "dessert": 5,
+        "place": 2,
+        "waiter": 5
+      },
+      "differences": {
+        "food": 13.0,
+        "service": 5.0,
+        "place": -8.0,
+        "prices": -2.0,
+        "menu": -6.0,
+        "ambiance": 15.0,
+        "drinks": -2.0,
+        "decor": -5.0,
+        "dessert": -5.0,
+        "waiter": -5.0
+      },
+      "mae": 6.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "food": 10.0,
+        "service": 10.0,
+        "place": 10.0,
+        "prices": 10.0,
+        "menu": 10.0,
+        "ambiance": 10.0,
+        "drinks": 10.0,
+        "decor": 10.0,
+        "dessert": 10.0,
+        "waiter": 10.0
+      },
+      "predicted_percentages": {
+        "food": 25,
+        "service": 20,
+        "place": 5,
+        "prices": 15,
+        "menu": 5,
+        "ambiance": 10,
+        "drinks": 5,
+        "decor": 5,
+        "dessert": 0,
+        "waiter": 10
+      },
+      "differences": {
+        "food": 15.0,
+        "service": 10.0,
+        "place": -5.0,
+        "prices": 5.0,
+        "menu": -5.0,
+        "ambiance": 0.0,
+        "drinks": -5.0,
+        "decor": -5.0,
+        "dessert": -10.0,
+        "waiter": 0.0
+      },
+      "mae": 6.0
+    }
+  ]
+}

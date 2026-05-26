@@ -1,0 +1,135 @@
+"""
+Empirical evaluation - Restaurants & Cafes, 4 models, 1x4 row.
+"""
+import json
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib.patches import Patch
+from pathlib import Path
+
+ROOT   = Path(__file__).parent.parent
+BASE   = ROOT / "main_exp" / "with_summ_same_judge"
+DOMAIN = "restaurants_cafes"
+
+MODELS = [
+    ("gpt-5.4-mini",  "GPT-5.4-mini"),
+    ("llama-3-8b",    "Llama-3-8B"),
+    ("olmo-3.1-32b",  "OLMo-3.1-32B"),
+    ("qwen3-80b",     "Qwen3-80B"),
+]
+
+GT_COLOR        = "#B5D99C"
+PRED_COLOR      = "#2E78D2"
+COL_FONTSIZE    = 46
+TICK_FONTSIZE   = 22
+XTICK_FONTSIZE  = 38
+SMAPE_FONTSIZE  = 34
+LEGEND_FONTSIZE = 40
+Y_MAX           = 29
+BAR_WIDTH       = 0.36
+
+
+def compute_smape(results):
+    vals = []
+    for r in results:
+        gt     = r["ground_truth"]
+        topics = list(gt.keys())
+        pred   = normalise(r["predicted_percentages"], topics)
+        sv = []
+        for t in topics:
+            a, f = gt[t], pred[t]
+            d = (abs(a) + abs(f)) / 2
+            sv.append(abs(f - a) / d if d > 0 else 0)
+        vals.append(sum(sv) / len(sv) * 100)
+    return sum(vals) / len(vals)
+
+
+def normalise(predicted, topics):
+    filled = {t: predicted.get(t, 0) for t in topics}
+    total  = sum(filled.values())
+    return {t: v / total * 100 for t, v in filled.items()} if total > 0 else {t: 100 / len(topics) for t in topics}
+
+
+def draw_panel(ax, model_key):
+    path    = BASE / model_key / f"{DOMAIN}_results.json"
+    data    = json.loads(path.read_text())
+    results = data["results"]
+    topics  = list(results[0]["ground_truth"].keys())
+    smape   = compute_smape(results)
+
+    matrix     = np.array([[normalise(r["predicted_percentages"], topics)[t] for t in topics] for r in results])
+    pred_means = matrix.mean(axis=0)
+    pred_stds  = matrix.std(axis=0)
+    gt_means   = np.array([10.0] * len(topics))
+
+    x = np.arange(len(topics))
+
+    ax.bar(x - BAR_WIDTH / 2, gt_means,   BAR_WIDTH, color=GT_COLOR,   zorder=3)
+    ax.bar(x + BAR_WIDTH / 2, pred_means, BAR_WIDTH, color=PRED_COLOR,
+           yerr=pred_stds, capsize=5,
+           error_kw={"elinewidth": 2.8, "ecolor": "#222"}, zorder=3)
+
+    ax.axhline(y=10, color="grey", linestyle="--", linewidth=0.8, alpha=0.5)
+
+    ax.set_xticks(x)
+    ax.set_xticklabels(
+        [t.replace("_", " ").title() for t in topics],
+        rotation=55, ha="right", fontsize=XTICK_FONTSIZE, fontweight="bold",
+    )
+
+    ax.tick_params(axis="y", labelsize=TICK_FONTSIZE)
+    for lbl in ax.get_yticklabels():
+        lbl.set_fontweight("bold")
+
+    ax.set_ylim(0, Y_MAX)
+    ax.set_yticks(np.arange(0, Y_MAX + 1, 4))
+
+    ax.grid(axis="y", linestyle="--", alpha=0.4, zorder=0)
+    ax.set_axisbelow(True)
+
+    return smape
+
+
+def main():
+    # Match the per-panel proportions of the 2x2 layout:
+    # 2x2 was (34, 22) -> per panel ~17 wide x 11 tall.
+    # 4-in-a-row at the same per-panel size -> (68, 22).
+    fig, axes = plt.subplots(1, 4, figsize=(68, 17), sharey=True)
+    plt.subplots_adjust(wspace=0.08)
+
+    for col, (model_key, model_label) in enumerate(MODELS):
+        smape = draw_panel(axes[col], model_key)
+        axes[col].set_title(model_label, fontsize=COL_FONTSIZE, fontweight="bold", pad=60)
+        axes[col].text(
+            0.5, 1.02, f"SMAPE = {smape:.1f}%",
+            transform=axes[col].transAxes,
+            ha="center", va="bottom",
+            fontsize=SMAPE_FONTSIZE, fontweight="bold",
+        )
+
+    axes[0].set_ylabel("% of Reviews", fontsize=SMAPE_FONTSIZE, fontweight="bold", labelpad=10)
+
+    legend_handles = [
+        Patch(facecolor=GT_COLOR, label="Ground truth"),
+        Patch(facecolor=PRED_COLOR, label="Predicted"),
+    ]
+    fig.legend(
+        handles=legend_handles,
+        loc="upper center",
+        ncol=2,
+        frameon=False,
+        prop={"weight": "bold", "size": LEGEND_FONTSIZE},
+        bbox_to_anchor=(0.5, 1.00),
+        handlelength=2.2,
+        columnspacing=3.5,
+    )
+
+    plt.tight_layout(rect=[0, 0, 1, 0.94])
+    out = Path(__file__).parent / "emp-eval-plot.png"
+    plt.savefig(out, dpi=150, bbox_inches="tight")
+    plt.close()
+    print(f"Saved -> {out}")
+
+
+if __name__ == "__main__":
+    main()

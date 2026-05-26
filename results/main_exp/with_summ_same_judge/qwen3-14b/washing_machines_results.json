@@ -1,0 +1,406 @@
+{
+  "domain": "washing_machines",
+  "model": "qwen3-14b-local",
+  "average_mae": 3.89,
+  "num_surveys": 10,
+  "results": [
+    {
+      "predicted_percentages": {
+        "customer_support": 20,
+        "cleaning_performance": 15,
+        "cycle_speed": 10,
+        "value": 8,
+        "build_quality": 15,
+        "noise_levels": 7,
+        "energy_efficiency": 10,
+        "capacity": 10,
+        "ease_of_use": 10,
+        "installation_delivery": 15
+      },
+      "differences": {
+        "customer_support": 10.0,
+        "cleaning_performance": 5.0,
+        "cycle_speed": 0.0,
+        "value": -2.0,
+        "build_quality": 5.0,
+        "noise_levels": -3.0,
+        "energy_efficiency": 0.0,
+        "capacity": 0.0,
+        "ease_of_use": 0.0,
+        "installation_delivery": 5.0
+      },
+      "mae": 3.0,
+      "survey_id": 1,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 25,
+        "cleaning_performance": 15,
+        "cycle_speed": 10,
+        "value": 15,
+        "build_quality": 15,
+        "noise_levels": 5,
+        "energy_efficiency": 10,
+        "capacity": 5,
+        "ease_of_use": 10
+      },
+      "differences": {
+        "customer_support": 15.0,
+        "cleaning_performance": 5.0,
+        "cycle_speed": 0.0,
+        "value": 5.0,
+        "build_quality": 5.0,
+        "noise_levels": -5.0,
+        "energy_efficiency": 0.0,
+        "capacity": -5.0,
+        "ease_of_use": 0.0,
+        "installation_delivery": -10.0
+      },
+      "mae": 5.0,
+      "survey_id": 2,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 20,
+        "cleaning_performance": 15,
+        "cycle_speed": 10,
+        "value": 15,
+        "build_quality": 20,
+        "noise_levels": 10,
+        "energy_efficiency": 10,
+        "capacity": 5,
+        "ease_of_use": 15
+      },
+      "differences": {
+        "customer_support": 10.0,
+        "cleaning_performance": 5.0,
+        "cycle_speed": 0.0,
+        "value": 5.0,
+        "build_quality": 10.0,
+        "noise_levels": 0.0,
+        "energy_efficiency": 0.0,
+        "capacity": -5.0,
+        "ease_of_use": 5.0,
+        "installation_delivery": -10.0
+      },
+      "mae": 5.0,
+      "survey_id": 3,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "cleaning_performance": 10,
+        "cycle_speed": 10,
+        "value": 12,
+        "build_quality": 18,
+        "noise_levels": 5,
+        "energy_efficiency": 10,
+        "capacity": 10,
+        "ease_of_use": 15,
+        "installation_delivery": 5
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "cleaning_performance": 0.0,
+        "cycle_speed": 0.0,
+        "value": 2.0,
+        "build_quality": 8.0,
+        "noise_levels": -5.0,
+        "energy_efficiency": 0.0,
+        "capacity": 0.0,
+        "ease_of_use": 5.0,
+        "installation_delivery": -5.0
+      },
+      "mae": 3.0,
+      "survey_id": 4,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 18,
+        "cleaning_performance": 15,
+        "cycle_speed": 10,
+        "value": 12,
+        "build_quality": 20,
+        "noise_levels": 10,
+        "energy_efficiency": 8,
+        "capacity": 7,
+        "ease_of_use": 10,
+        "installation_delivery": 10
+      },
+      "differences": {
+        "customer_support": 8.0,
+        "cleaning_performance": 5.0,
+        "cycle_speed": 0.0,
+        "value": 2.0,
+        "build_quality": 10.0,
+        "noise_levels": 0.0,
+        "energy_efficiency": -2.0,
+        "capacity": -3.0,
+        "ease_of_use": 0.0,
+        "installation_delivery": 0.0
+      },
+      "mae": 3.0,
+      "survey_id": 5,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 20,
+        "cleaning_performance": 15,
+        "cycle_speed": 10,
+        "value": 15,
+        "build_quality": 20,
+        "noise_levels": 10,
+        "energy_efficiency": 10,
+        "capacity": 5,
+        "ease_of_use": 15,
+        "installation_delivery": 5
+      },
+      "differences": {
+        "customer_support": 10.0,
+        "cleaning_performance": 5.0,
+        "cycle_speed": 0.0,
+        "value": 5.0,
+        "build_quality": 10.0,
+        "noise_levels": 0.0,
+        "energy_efficiency": 0.0,
+        "capacity": -5.0,
+        "ease_of_use": 5.0,
+        "installation_delivery": -5.0
+      },
+      "mae": 4.5,
+      "survey_id": 6,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "cleaning_performance": 18,
+        "cycle_speed": 10,
+        "value": 12,
+        "build_quality": 20,
+        "noise_levels": 15,
+        "energy_efficiency": 10,
+        "capacity": 8,
+        "ease_of_use": 7,
+        "installation_delivery": 5
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "cleaning_performance": 8.0,
+        "cycle_speed": 0.0,
+        "value": 2.0,
+        "build_quality": 10.0,
+        "noise_levels": 5.0,
+        "energy_efficiency": 0.0,
+        "capacity": -2.0,
+        "ease_of_use": -3.0,
+        "installation_delivery": -5.0
+      },
+      "mae": 4.0,
+      "survey_id": 7,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 20,
+        "build_quality": 18,
+        "energy_efficiency": 12,
+        "noise_levels": 10,
+        "capacity": 10,
+        "ease_of_use": 10,
+        "installation_delivery": 8,
+        "value": 7,
+        "cycle_speed": 5,
+        "cleaning_performance": 10
+      },
+      "differences": {
+        "customer_support": 10.0,
+        "cleaning_performance": 0.0,
+        "cycle_speed": -5.0,
+        "value": -3.0,
+        "build_quality": 8.0,
+        "noise_levels": 0.0,
+        "energy_efficiency": 2.0,
+        "capacity": 0.0,
+        "ease_of_use": 0.0,
+        "installation_delivery": -2.0
+      },
+      "mae": 3.0,
+      "survey_id": 8,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "build_quality": 20,
+        "value": 15,
+        "ease_of_use": 15,
+        "customer_support": 12,
+        "energy_efficiency": 10,
+        "installation_delivery": 8,
+        "cleaning_performance": 5,
+        "cycle_speed": 5,
+        "noise_levels": 5,
+        "capacity": 5
+      },
+      "differences": {
+        "customer_support": 2.0,
+        "cleaning_performance": -5.0,
+        "cycle_speed": -5.0,
+        "value": 5.0,
+        "build_quality": 10.0,
+        "noise_levels": -5.0,
+        "energy_efficiency": 0.0,
+        "capacity": -5.0,
+        "ease_of_use": 5.0,
+        "installation_delivery": -2.0
+      },
+      "mae": 4.4,
+      "survey_id": 9,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 20,
+        "cleaning_performance": 15,
+        "cycle_speed": 10,
+        "value": 15,
+        "build_quality": 20,
+        "noise_levels": 10,
+        "energy_efficiency": 10,
+        "capacity": 10,
+        "ease_of_use": 15,
+        "installation_delivery": 5
+      },
+      "differences": {
+        "customer_support": 10.0,
+        "cleaning_performance": 5.0,
+        "cycle_speed": 0.0,
+        "value": 5.0,
+        "build_quality": 10.0,
+        "noise_levels": 0.0,
+        "energy_efficiency": 0.0,
+        "capacity": 0.0,
+        "ease_of_use": 5.0,
+        "installation_delivery": -5.0
+      },
+      "mae": 4.0,
+      "survey_id": 10,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_speed": 10.0,
+        "ease_of_use": 10.0,
+        "energy_efficiency": 10.0,
+        "installation_delivery": 10.0,
+        "noise_levels": 10.0,
+        "value": 10.0
+      }
+    }
+  ]
+}

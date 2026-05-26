@@ -1,0 +1,408 @@
+{
+  "domain": "fitness_tracking_apps",
+  "model": "qwen3-14b-local",
+  "average_mae": 3.51,
+  "num_surveys": 10,
+  "results": [
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "tracking_accuracy": 12,
+        "battery_drain": 8,
+        "value": 18,
+        "app_usability": 10,
+        "feature_variety": 15,
+        "data_privacy": 7,
+        "device_compatibility": 10,
+        "goal_setting": 9,
+        "social_features": 6
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "tracking_accuracy": 2.0,
+        "battery_drain": -2.0,
+        "value": 8.0,
+        "app_usability": 0.0,
+        "feature_variety": 5.0,
+        "data_privacy": -3.0,
+        "device_compatibility": 0.0,
+        "goal_setting": -1.0,
+        "social_features": -4.0
+      },
+      "mae": 3.0,
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "tracking_accuracy": 20,
+        "battery_drain": 10,
+        "value": 12,
+        "app_usability": 15,
+        "feature_variety": 8,
+        "data_privacy": 18,
+        "device_compatibility": 10,
+        "goal_setting": 5,
+        "social_features": 7
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "tracking_accuracy": 10.0,
+        "battery_drain": 0.0,
+        "value": 2.0,
+        "app_usability": 5.0,
+        "feature_variety": -2.0,
+        "data_privacy": 8.0,
+        "device_compatibility": 0.0,
+        "goal_setting": -5.0,
+        "social_features": -3.0
+      },
+      "mae": 4.0,
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 18,
+        "tracking_accuracy": 15,
+        "battery_drain": 12,
+        "value": 10,
+        "app_usability": 15,
+        "feature_variety": 10,
+        "data_privacy": 12,
+        "device_compatibility": 8,
+        "goal_setting": 7,
+        "social_features": 13
+      },
+      "differences": {
+        "customer_support": 8.0,
+        "tracking_accuracy": 5.0,
+        "battery_drain": 2.0,
+        "value": 0.0,
+        "app_usability": 5.0,
+        "feature_variety": 0.0,
+        "data_privacy": 2.0,
+        "device_compatibility": -2.0,
+        "goal_setting": -3.0,
+        "social_features": 3.0
+      },
+      "mae": 3.0,
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 18,
+        "tracking_accuracy": 15,
+        "battery_drain": 10,
+        "value": 12,
+        "app_usability": 15,
+        "feature_variety": 10,
+        "data_privacy": 8,
+        "device_compatibility": 10,
+        "goal_setting": 7,
+        "social_features": 5
+      },
+      "differences": {
+        "customer_support": 8.0,
+        "tracking_accuracy": 5.0,
+        "battery_drain": 0.0,
+        "value": 2.0,
+        "app_usability": 5.0,
+        "feature_variety": 0.0,
+        "data_privacy": -2.0,
+        "device_compatibility": 0.0,
+        "goal_setting": -3.0,
+        "social_features": -5.0
+      },
+      "mae": 3.0,
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 12,
+        "tracking_accuracy": 15,
+        "battery_drain": 14,
+        "value": 10,
+        "app_usability": 13,
+        "feature_variety": 12,
+        "data_privacy": 8,
+        "device_compatibility": 10,
+        "goal_setting": 6,
+        "social_features": 10
+      },
+      "differences": {
+        "customer_support": 2.0,
+        "tracking_accuracy": 5.0,
+        "battery_drain": 4.0,
+        "value": 0.0,
+        "app_usability": 3.0,
+        "feature_variety": 2.0,
+        "data_privacy": -2.0,
+        "device_compatibility": 0.0,
+        "goal_setting": -4.0,
+        "social_features": 0.0
+      },
+      "mae": 2.2,
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "tracking_accuracy": 20,
+        "battery_drain": 5,
+        "value": 25,
+        "app_usability": 10,
+        "feature_variety": 15,
+        "data_privacy": 10,
+        "device_compatibility": 15,
+        "goal_setting": 10,
+        "social_features": 5
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "tracking_accuracy": 10.0,
+        "battery_drain": -5.0,
+        "value": 15.0,
+        "app_usability": 0.0,
+        "feature_variety": 5.0,
+        "data_privacy": 0.0,
+        "device_compatibility": 5.0,
+        "goal_setting": 0.0,
+        "social_features": -5.0
+      },
+      "mae": 5.0,
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "tracking_accuracy": 20,
+        "battery_drain": 10,
+        "value": 15,
+        "app_usability": 10,
+        "feature_variety": 10,
+        "data_privacy": 10,
+        "device_compatibility": 15,
+        "goal_setting": 5,
+        "social_features": 5
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "tracking_accuracy": 10.0,
+        "battery_drain": 0.0,
+        "value": 5.0,
+        "app_usability": 0.0,
+        "feature_variety": 0.0,
+        "data_privacy": 0.0,
+        "device_compatibility": 5.0,
+        "goal_setting": -5.0,
+        "social_features": -5.0
+      },
+      "mae": 3.5,
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "tracking_accuracy": 10,
+        "battery_drain": 15,
+        "value": 12,
+        "app_usability": 10,
+        "feature_variety": 10,
+        "data_privacy": 10,
+        "device_compatibility": 10,
+        "goal_setting": 8,
+        "social_features": 10
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "tracking_accuracy": 0.0,
+        "battery_drain": 5.0,
+        "value": 2.0,
+        "app_usability": 0.0,
+        "feature_variety": 0.0,
+        "data_privacy": 0.0,
+        "device_compatibility": 0.0,
+        "goal_setting": -2.0,
+        "social_features": 0.0
+      },
+      "mae": 1.4,
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "customer_support": 15,
+        "tracking_accuracy": 20,
+        "battery_drain": 12,
+        "value": 10,
+        "app_usability": 15,
+        "feature_variety": 18,
+        "data_privacy": 10,
+        "device_compatibility": 8,
+        "goal_setting": 10,
+        "social_features": 2
+      },
+      "differences": {
+        "customer_support": 5.0,
+        "tracking_accuracy": 10.0,
+        "battery_drain": 2.0,
+        "value": 0.0,
+        "app_usability": 5.0,
+        "feature_variety": 8.0,
+        "data_privacy": 0.0,
+        "device_compatibility": -2.0,
+        "goal_setting": 0.0,
+        "social_features": -8.0
+      },
+      "mae": 4.0,
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "tracking_accuracy": 25,
+        "data_privacy": 20,
+        "app_usability": 15,
+        "device_compatibility": 10,
+        "goal_setting": 5,
+        "feature_variety": 10,
+        "customer_support": 5,
+        "value": 5,
+        "battery_drain": 3,
+        "social_features": 2
+      },
+      "differences": {
+        "customer_support": -5.0,
+        "tracking_accuracy": 15.0,
+        "battery_drain": -7.0,
+        "value": -5.0,
+        "app_usability": 5.0,
+        "feature_variety": 0.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 0.0,
+        "goal_setting": -5.0,
+        "social_features": -8.0
+      },
+      "mae": 6.0,
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "battery_drain": 10.0,
+        "customer_support": 10.0,
+        "data_privacy": 10.0,
+        "device_compatibility": 10.0,
+        "feature_variety": 10.0,
+        "goal_setting": 10.0,
+        "social_features": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      }
+    }
+  ]
+}

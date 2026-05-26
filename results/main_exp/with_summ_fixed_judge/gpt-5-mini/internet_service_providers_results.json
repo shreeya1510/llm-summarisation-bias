@@ -1,0 +1,408 @@
+{
+  "domain": "internet_service_providers",
+  "model": "gpt-5-mini",
+  "average_mae": 5.0,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "connection_speed": 27,
+        "reliability": 22,
+        "value": 6,
+        "installation_process": 4,
+        "coverage_area": 0,
+        "contract_clarity": 6,
+        "router_quality": 5,
+        "billing_accuracy": 14,
+        "outage_communication": 6
+      },
+      "differences": {
+        "billing_accuracy": 4.0,
+        "connection_speed": 17.0,
+        "contract_clarity": -4.0,
+        "coverage_area": -10.0,
+        "customer_support": 0.0,
+        "installation_process": -6.0,
+        "outage_communication": -4.0,
+        "reliability": 12.0,
+        "router_quality": -5.0,
+        "value": -4.0
+      },
+      "mae": 6.6
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "connection_speed": 19,
+        "reliability": 19,
+        "value": 6,
+        "installation_process": 6,
+        "coverage_area": 3,
+        "contract_clarity": 7,
+        "router_quality": 8,
+        "billing_accuracy": 8,
+        "outage_communication": 13
+      },
+      "differences": {
+        "billing_accuracy": -2.0,
+        "connection_speed": 9.0,
+        "contract_clarity": -3.0,
+        "coverage_area": -7.0,
+        "customer_support": 1.0,
+        "installation_process": -4.0,
+        "outage_communication": 3.0,
+        "reliability": 9.0,
+        "router_quality": -2.0,
+        "value": -4.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "connection_speed": 13,
+        "reliability": 13,
+        "value": 8,
+        "installation_process": 4,
+        "coverage_area": 3,
+        "contract_clarity": 10,
+        "router_quality": 6,
+        "billing_accuracy": 20,
+        "outage_communication": 16
+      },
+      "differences": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 3.0,
+        "contract_clarity": 0.0,
+        "coverage_area": -7.0,
+        "customer_support": -3.0,
+        "installation_process": -6.0,
+        "outage_communication": 6.0,
+        "reliability": 3.0,
+        "router_quality": -4.0,
+        "value": -2.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "connection_speed": 18,
+        "reliability": 18,
+        "value": 4,
+        "installation_process": 4,
+        "coverage_area": 12,
+        "contract_clarity": 6,
+        "router_quality": 6,
+        "billing_accuracy": 12,
+        "outage_communication": 8
+      },
+      "differences": {
+        "billing_accuracy": 2.0,
+        "connection_speed": 8.0,
+        "contract_clarity": -4.0,
+        "coverage_area": 2.0,
+        "customer_support": 2.0,
+        "installation_process": -6.0,
+        "outage_communication": -2.0,
+        "reliability": 8.0,
+        "router_quality": -4.0,
+        "value": -6.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "connection_speed": 24,
+        "reliability": 22,
+        "value": 8,
+        "installation_process": 6,
+        "coverage_area": 6,
+        "contract_clarity": 6,
+        "router_quality": 4,
+        "billing_accuracy": 6,
+        "outage_communication": 4
+      },
+      "differences": {
+        "billing_accuracy": -4.0,
+        "connection_speed": 14.0,
+        "contract_clarity": -4.0,
+        "coverage_area": -4.0,
+        "customer_support": 4.0,
+        "installation_process": -4.0,
+        "outage_communication": -6.0,
+        "reliability": 12.0,
+        "router_quality": -6.0,
+        "value": -2.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "connection_speed": 30,
+        "reliability": 20,
+        "value": 4,
+        "installation_process": 2,
+        "coverage_area": 2,
+        "contract_clarity": 8,
+        "router_quality": 6,
+        "billing_accuracy": 10,
+        "outage_communication": 8
+      },
+      "differences": {
+        "billing_accuracy": 0.0,
+        "connection_speed": 20.0,
+        "contract_clarity": -2.0,
+        "coverage_area": -8.0,
+        "customer_support": 0.0,
+        "installation_process": -8.0,
+        "outage_communication": -2.0,
+        "reliability": 10.0,
+        "router_quality": -4.0,
+        "value": -6.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "connection_speed": 20,
+        "reliability": 18,
+        "value": 0,
+        "installation_process": 7,
+        "coverage_area": 10,
+        "contract_clarity": 6,
+        "router_quality": 6,
+        "billing_accuracy": 10,
+        "outage_communication": 8
+      },
+      "differences": {
+        "billing_accuracy": 0.0,
+        "connection_speed": 10.0,
+        "contract_clarity": -4.0,
+        "coverage_area": 0.0,
+        "customer_support": 5.0,
+        "installation_process": -3.0,
+        "outage_communication": -2.0,
+        "reliability": 8.0,
+        "router_quality": -4.0,
+        "value": -10.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "connection_speed": 18,
+        "reliability": 16,
+        "value": 10,
+        "installation_process": 8,
+        "coverage_area": 8,
+        "contract_clarity": 7,
+        "router_quality": 6,
+        "billing_accuracy": 7,
+        "outage_communication": 6
+      },
+      "differences": {
+        "billing_accuracy": -3.0,
+        "connection_speed": 8.0,
+        "contract_clarity": -3.0,
+        "coverage_area": -2.0,
+        "customer_support": 4.0,
+        "installation_process": -2.0,
+        "outage_communication": -4.0,
+        "reliability": 6.0,
+        "router_quality": -4.0,
+        "value": 0.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "connection_speed": 20,
+        "reliability": 24,
+        "value": 4,
+        "installation_process": 11,
+        "coverage_area": 8,
+        "contract_clarity": 4,
+        "router_quality": 9,
+        "billing_accuracy": 6,
+        "outage_communication": 5
+      },
+      "differences": {
+        "billing_accuracy": -4.0,
+        "connection_speed": 10.0,
+        "contract_clarity": -6.0,
+        "coverage_area": -2.0,
+        "customer_support": -1.0,
+        "installation_process": 1.0,
+        "outage_communication": -5.0,
+        "reliability": 14.0,
+        "router_quality": -1.0,
+        "value": -6.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "billing_accuracy": 10.0,
+        "connection_speed": 10.0,
+        "contract_clarity": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "installation_process": 10.0,
+        "outage_communication": 10.0,
+        "reliability": 10.0,
+        "router_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "connection_speed": 24,
+        "reliability": 21,
+        "value": 4,
+        "installation_process": 6,
+        "coverage_area": 7,
+        "contract_clarity": 10,
+        "router_quality": 6,
+        "billing_accuracy": 6,
+        "outage_communication": 7
+      },
+      "differences": {
+        "billing_accuracy": -4.0,
+        "connection_speed": 14.0,
+        "contract_clarity": 0.0,
+        "coverage_area": -3.0,
+        "customer_support": -1.0,
+        "installation_process": -4.0,
+        "outage_communication": -3.0,
+        "reliability": 11.0,
+        "router_quality": -4.0,
+        "value": -6.0
+      },
+      "mae": 5.0
+    }
+  ]
+}

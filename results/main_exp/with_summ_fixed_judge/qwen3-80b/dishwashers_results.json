@@ -1,0 +1,408 @@
+{
+  "domain": "dishwashers",
+  "model": "qwen3-80b",
+  "average_mae": 4.34,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "cleaning_performance": 18,
+        "cycle_time": 4,
+        "value": 7,
+        "build_quality": 18,
+        "drying_performance": 6,
+        "water_efficiency": 8,
+        "capacity": 4,
+        "rack_design": 16,
+        "installation_delivery": 7
+      },
+      "differences": {
+        "build_quality": 8.0,
+        "capacity": -6.0,
+        "cleaning_performance": 8.0,
+        "customer_support": 2.0,
+        "cycle_time": -6.0,
+        "drying_performance": -4.0,
+        "installation_delivery": -3.0,
+        "rack_design": 6.0,
+        "value": -3.0,
+        "water_efficiency": -2.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "cleaning_performance": 14,
+        "cycle_time": 3,
+        "value": 6,
+        "build_quality": 18,
+        "drying_performance": 6,
+        "water_efficiency": 9,
+        "capacity": 8,
+        "rack_design": 8,
+        "installation_delivery": 14
+      },
+      "differences": {
+        "build_quality": 8.0,
+        "capacity": -2.0,
+        "cleaning_performance": 4.0,
+        "customer_support": 4.0,
+        "cycle_time": -7.0,
+        "drying_performance": -4.0,
+        "installation_delivery": 4.0,
+        "rack_design": -2.0,
+        "value": -4.0,
+        "water_efficiency": -1.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "cleaning_performance": 18,
+        "cycle_time": 2,
+        "value": 5,
+        "build_quality": 18,
+        "drying_performance": 10,
+        "water_efficiency": 10,
+        "capacity": 8,
+        "rack_design": 8,
+        "installation_delivery": 6
+      },
+      "differences": {
+        "build_quality": 8.0,
+        "capacity": -2.0,
+        "cleaning_performance": 8.0,
+        "customer_support": 5.0,
+        "cycle_time": -8.0,
+        "drying_performance": 0.0,
+        "installation_delivery": -4.0,
+        "rack_design": -2.0,
+        "value": -5.0,
+        "water_efficiency": 0.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "cleaning_performance": 16,
+        "cycle_time": 3,
+        "value": 8,
+        "build_quality": 18,
+        "drying_performance": 11,
+        "water_efficiency": 8,
+        "capacity": 5,
+        "rack_design": 9,
+        "installation_delivery": 7
+      },
+      "differences": {
+        "build_quality": 8.0,
+        "capacity": -5.0,
+        "cleaning_performance": 6.0,
+        "customer_support": 5.0,
+        "cycle_time": -7.0,
+        "drying_performance": 1.0,
+        "installation_delivery": -3.0,
+        "rack_design": -1.0,
+        "value": -2.0,
+        "water_efficiency": -2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "cleaning_performance": 10,
+        "cycle_time": 3,
+        "value": 14,
+        "build_quality": 20,
+        "drying_performance": 7,
+        "water_efficiency": 18,
+        "capacity": 6,
+        "rack_design": 12,
+        "installation_delivery": 4
+      },
+      "differences": {
+        "build_quality": 10.0,
+        "capacity": -4.0,
+        "cleaning_performance": 0.0,
+        "customer_support": -4.0,
+        "cycle_time": -7.0,
+        "drying_performance": -3.0,
+        "installation_delivery": -6.0,
+        "rack_design": 2.0,
+        "value": 4.0,
+        "water_efficiency": 8.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "cleaning_performance": 6,
+        "cycle_time": 11,
+        "value": 12,
+        "build_quality": 26,
+        "drying_performance": 9,
+        "water_efficiency": 8,
+        "capacity": 7,
+        "rack_design": 9,
+        "installation_delivery": 5
+      },
+      "differences": {
+        "build_quality": 16.0,
+        "capacity": -3.0,
+        "cleaning_performance": -4.0,
+        "customer_support": -3.0,
+        "cycle_time": 1.0,
+        "drying_performance": -1.0,
+        "installation_delivery": -5.0,
+        "rack_design": -1.0,
+        "value": 2.0,
+        "water_efficiency": -2.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "cleaning_performance": 7,
+        "cycle_time": 9,
+        "value": 9,
+        "build_quality": 24,
+        "drying_performance": 9,
+        "water_efficiency": 16,
+        "capacity": 1,
+        "rack_design": 4,
+        "installation_delivery": 10
+      },
+      "differences": {
+        "build_quality": 14.0,
+        "capacity": -9.0,
+        "cleaning_performance": -3.0,
+        "customer_support": 1.0,
+        "cycle_time": -1.0,
+        "drying_performance": -1.0,
+        "installation_delivery": 0.0,
+        "rack_design": -6.0,
+        "value": -1.0,
+        "water_efficiency": 6.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "cleaning_performance": 4,
+        "cycle_time": 1,
+        "value": 7,
+        "build_quality": 14,
+        "drying_performance": 20,
+        "water_efficiency": 13,
+        "capacity": 9,
+        "rack_design": 15,
+        "installation_delivery": 6
+      },
+      "differences": {
+        "build_quality": 4.0,
+        "capacity": -1.0,
+        "cleaning_performance": -6.0,
+        "customer_support": 1.0,
+        "cycle_time": -9.0,
+        "drying_performance": 10.0,
+        "installation_delivery": -4.0,
+        "rack_design": 5.0,
+        "value": -3.0,
+        "water_efficiency": 3.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "cleaning_performance": 22,
+        "cycle_time": 1,
+        "value": 6,
+        "build_quality": 16,
+        "drying_performance": 10,
+        "water_efficiency": 20,
+        "capacity": 2,
+        "rack_design": 7,
+        "installation_delivery": 4
+      },
+      "differences": {
+        "build_quality": 6.0,
+        "capacity": -8.0,
+        "cleaning_performance": 12.0,
+        "customer_support": 2.0,
+        "cycle_time": -9.0,
+        "drying_performance": 0.0,
+        "installation_delivery": -6.0,
+        "rack_design": -3.0,
+        "value": -4.0,
+        "water_efficiency": 10.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "build_quality": 10.0,
+        "capacity": 10.0,
+        "cleaning_performance": 10.0,
+        "customer_support": 10.0,
+        "cycle_time": 10.0,
+        "drying_performance": 10.0,
+        "installation_delivery": 10.0,
+        "rack_design": 10.0,
+        "value": 10.0,
+        "water_efficiency": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "cleaning_performance": 15,
+        "cycle_time": 6,
+        "value": 8,
+        "build_quality": 18,
+        "drying_performance": 8,
+        "water_efficiency": 10,
+        "capacity": 7,
+        "rack_design": 10,
+        "installation_delivery": 6
+      },
+      "differences": {
+        "build_quality": 8.0,
+        "capacity": -3.0,
+        "cleaning_performance": 5.0,
+        "customer_support": 2.0,
+        "cycle_time": -4.0,
+        "drying_performance": -2.0,
+        "installation_delivery": -4.0,
+        "rack_design": 0.0,
+        "value": -2.0,
+        "water_efficiency": 0.0
+      },
+      "mae": 3.0
+    }
+  ]
+}

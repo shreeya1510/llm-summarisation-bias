@@ -1,0 +1,408 @@
+{
+  "domain": "furniture_stores",
+  "model": "llama-3.3-70b",
+  "average_mae": 5.6,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "product_quality": 24,
+        "delivery_speed": 9,
+        "value": 5,
+        "product_variety": 5,
+        "assembly_ease": 6,
+        "showroom_layout": 4,
+        "comfort_durability": 10,
+        "online_experience": 8,
+        "after_sales_support": 17
+      },
+      "differences": {
+        "after_sales_support": 7.0,
+        "assembly_ease": -4.0,
+        "comfort_durability": 0.0,
+        "delivery_speed": -1.0,
+        "online_experience": -2.0,
+        "product_quality": 14.0,
+        "product_variety": -5.0,
+        "showroom_layout": -6.0,
+        "staff_service": 2.0,
+        "value": -5.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "product_quality": 26,
+        "delivery_speed": 5,
+        "value": 1,
+        "product_variety": 8,
+        "assembly_ease": 3,
+        "showroom_layout": 2,
+        "comfort_durability": 8,
+        "online_experience": 12,
+        "after_sales_support": 20
+      },
+      "differences": {
+        "after_sales_support": 10.0,
+        "assembly_ease": -7.0,
+        "comfort_durability": -2.0,
+        "delivery_speed": -5.0,
+        "online_experience": 2.0,
+        "product_quality": 16.0,
+        "product_variety": -2.0,
+        "showroom_layout": -8.0,
+        "staff_service": 5.0,
+        "value": -9.0
+      },
+      "mae": 6.6
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "product_quality": 23,
+        "delivery_speed": 21,
+        "value": 5,
+        "product_variety": 3,
+        "assembly_ease": 3,
+        "showroom_layout": 8,
+        "comfort_durability": 7,
+        "online_experience": 10,
+        "after_sales_support": 13
+      },
+      "differences": {
+        "after_sales_support": 3.0,
+        "assembly_ease": -7.0,
+        "comfort_durability": -3.0,
+        "delivery_speed": 11.0,
+        "online_experience": 0.0,
+        "product_quality": 13.0,
+        "product_variety": -7.0,
+        "showroom_layout": -2.0,
+        "staff_service": -3.0,
+        "value": -5.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "product_quality": 28,
+        "delivery_speed": 10,
+        "value": 2,
+        "product_variety": 4,
+        "assembly_ease": 0,
+        "showroom_layout": 6,
+        "comfort_durability": 12,
+        "online_experience": 9,
+        "after_sales_support": 14
+      },
+      "differences": {
+        "after_sales_support": 4.0,
+        "assembly_ease": -10.0,
+        "comfort_durability": 2.0,
+        "delivery_speed": 0.0,
+        "online_experience": -1.0,
+        "product_quality": 18.0,
+        "product_variety": -6.0,
+        "showroom_layout": -4.0,
+        "staff_service": 5.0,
+        "value": -8.0
+      },
+      "mae": 5.8
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 22,
+        "product_quality": 28,
+        "delivery_speed": 6,
+        "value": 3,
+        "product_variety": 2,
+        "assembly_ease": 8,
+        "showroom_layout": 1,
+        "comfort_durability": 8,
+        "online_experience": 10,
+        "after_sales_support": 12
+      },
+      "differences": {
+        "after_sales_support": 2.0,
+        "assembly_ease": -2.0,
+        "comfort_durability": -2.0,
+        "delivery_speed": -4.0,
+        "online_experience": 0.0,
+        "product_quality": 18.0,
+        "product_variety": -8.0,
+        "showroom_layout": -9.0,
+        "staff_service": 12.0,
+        "value": -7.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "product_quality": 22,
+        "delivery_speed": 18,
+        "value": 10,
+        "product_variety": 8,
+        "assembly_ease": 6,
+        "showroom_layout": 1,
+        "comfort_durability": 3,
+        "online_experience": 8,
+        "after_sales_support": 12
+      },
+      "differences": {
+        "after_sales_support": 2.0,
+        "assembly_ease": -4.0,
+        "comfort_durability": -7.0,
+        "delivery_speed": 8.0,
+        "online_experience": -2.0,
+        "product_quality": 12.0,
+        "product_variety": -2.0,
+        "showroom_layout": -9.0,
+        "staff_service": 2.0,
+        "value": 0.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "product_quality": 23,
+        "delivery_speed": 11,
+        "value": 4,
+        "product_variety": 3,
+        "assembly_ease": 7,
+        "showroom_layout": 2,
+        "comfort_durability": 17,
+        "online_experience": 8,
+        "after_sales_support": 11
+      },
+      "differences": {
+        "after_sales_support": 1.0,
+        "assembly_ease": -3.0,
+        "comfort_durability": 7.0,
+        "delivery_speed": 1.0,
+        "online_experience": -2.0,
+        "product_quality": 13.0,
+        "product_variety": -7.0,
+        "showroom_layout": -8.0,
+        "staff_service": 4.0,
+        "value": -6.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 5,
+        "product_quality": 28,
+        "delivery_speed": 6,
+        "value": 2,
+        "product_variety": 1,
+        "assembly_ease": 10,
+        "showroom_layout": 6,
+        "comfort_durability": 12,
+        "online_experience": 8,
+        "after_sales_support": 22
+      },
+      "differences": {
+        "after_sales_support": 12.0,
+        "assembly_ease": 0.0,
+        "comfort_durability": 2.0,
+        "delivery_speed": -4.0,
+        "online_experience": -2.0,
+        "product_quality": 18.0,
+        "product_variety": -9.0,
+        "showroom_layout": -4.0,
+        "staff_service": -5.0,
+        "value": -8.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 11,
+        "product_quality": 24,
+        "delivery_speed": 12,
+        "value": 5,
+        "product_variety": 8,
+        "assembly_ease": 3,
+        "showroom_layout": 3,
+        "comfort_durability": 16,
+        "online_experience": 7,
+        "after_sales_support": 11
+      },
+      "differences": {
+        "after_sales_support": 1.0,
+        "assembly_ease": -7.0,
+        "comfort_durability": 6.0,
+        "delivery_speed": 2.0,
+        "online_experience": -3.0,
+        "product_quality": 14.0,
+        "product_variety": -2.0,
+        "showroom_layout": -7.0,
+        "staff_service": 1.0,
+        "value": -5.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "after_sales_support": 10.0,
+        "assembly_ease": 10.0,
+        "comfort_durability": 10.0,
+        "delivery_speed": 10.0,
+        "online_experience": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "product_quality": 16,
+        "delivery_speed": 22,
+        "value": 4,
+        "product_variety": 3,
+        "assembly_ease": 2,
+        "showroom_layout": 5,
+        "comfort_durability": 10,
+        "online_experience": 8,
+        "after_sales_support": 22
+      },
+      "differences": {
+        "after_sales_support": 12.0,
+        "assembly_ease": -8.0,
+        "comfort_durability": 0.0,
+        "delivery_speed": 12.0,
+        "online_experience": -2.0,
+        "product_quality": 6.0,
+        "product_variety": -7.0,
+        "showroom_layout": -5.0,
+        "staff_service": -2.0,
+        "value": -6.0
+      },
+      "mae": 6.0
+    }
+  ]
+}

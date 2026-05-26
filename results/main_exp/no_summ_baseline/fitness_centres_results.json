@@ -1,0 +1,409 @@
+{
+  "domain": "fitness_centres",
+  "model": "gpt-5-mini",
+  "average_mae": 1.18,
+  "average_smape": 12.1203,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 15,
+        "class_variety": 10,
+        "location_accessibility": 10,
+        "opening_hours": 10,
+        "facilities": 5
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 0.0,
+        "cleanliness": 5.0,
+        "equipment_quality": 0.0,
+        "facilities": -5.0,
+        "location_accessibility": 0.0,
+        "opening_hours": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 1.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "equipment_quality": 16,
+        "wait_times": 8,
+        "value": 10,
+        "atmosphere": 7,
+        "cleanliness": 12,
+        "class_variety": 12,
+        "location_accessibility": 8,
+        "opening_hours": 8,
+        "facilities": 12
+      },
+      "differences": {
+        "atmosphere": -3.0,
+        "class_variety": 2.0,
+        "cleanliness": 2.0,
+        "equipment_quality": 6.0,
+        "facilities": 2.0,
+        "location_accessibility": -2.0,
+        "opening_hours": -2.0,
+        "staff_service": -3.0,
+        "value": 0.0,
+        "wait_times": -2.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "equipment_quality": 11,
+        "wait_times": 7,
+        "value": 7,
+        "atmosphere": 11,
+        "cleanliness": 11,
+        "class_variety": 14,
+        "location_accessibility": 7,
+        "opening_hours": 7,
+        "facilities": 16
+      },
+      "differences": {
+        "atmosphere": 1.0,
+        "class_variety": 4.0,
+        "cleanliness": 1.0,
+        "equipment_quality": 1.0,
+        "facilities": 6.0,
+        "location_accessibility": -3.0,
+        "opening_hours": -3.0,
+        "staff_service": -1.0,
+        "value": -3.0,
+        "wait_times": -3.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 13,
+        "class_variety": 10,
+        "location_accessibility": 10,
+        "opening_hours": 10,
+        "facilities": 7
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 0.0,
+        "cleanliness": 3.0,
+        "equipment_quality": 0.0,
+        "facilities": -3.0,
+        "location_accessibility": 0.0,
+        "opening_hours": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 13,
+        "value": 5,
+        "atmosphere": 10,
+        "cleanliness": 10,
+        "class_variety": 13,
+        "location_accessibility": 10,
+        "opening_hours": 10,
+        "facilities": 9
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 3.0,
+        "cleanliness": 0.0,
+        "equipment_quality": 0.0,
+        "facilities": -1.0,
+        "location_accessibility": 0.0,
+        "opening_hours": 0.0,
+        "staff_service": 0.0,
+        "value": -5.0,
+        "wait_times": 3.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 10,
+        "class_variety": 10,
+        "location_accessibility": 10,
+        "opening_hours": 10,
+        "facilities": 10
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 0.0,
+        "cleanliness": 0.0,
+        "equipment_quality": 0.0,
+        "facilities": 0.0,
+        "location_accessibility": 0.0,
+        "opening_hours": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 12,
+        "class_variety": 13,
+        "location_accessibility": 10,
+        "opening_hours": 8,
+        "facilities": 7
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 3.0,
+        "cleanliness": 2.0,
+        "equipment_quality": 0.0,
+        "facilities": -3.0,
+        "location_accessibility": 0.0,
+        "opening_hours": -2.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 1.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 13,
+        "class_variety": 10,
+        "location_accessibility": 10,
+        "opening_hours": 10,
+        "facilities": 7
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 0.0,
+        "cleanliness": 3.0,
+        "equipment_quality": 0.0,
+        "facilities": -3.0,
+        "location_accessibility": 0.0,
+        "opening_hours": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 15,
+        "class_variety": 12,
+        "location_accessibility": 10,
+        "opening_hours": 8,
+        "facilities": 5
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 2.0,
+        "cleanliness": 5.0,
+        "equipment_quality": 0.0,
+        "facilities": -5.0,
+        "location_accessibility": 0.0,
+        "opening_hours": -2.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 1.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "atmosphere": 10.0,
+        "class_variety": 10.0,
+        "cleanliness": 10.0,
+        "equipment_quality": 10.0,
+        "facilities": 10.0,
+        "location_accessibility": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "equipment_quality": 10,
+        "wait_times": 10,
+        "value": 10,
+        "atmosphere": 10,
+        "cleanliness": 15,
+        "class_variety": 10,
+        "location_accessibility": 10,
+        "opening_hours": 10,
+        "facilities": 5
+      },
+      "differences": {
+        "atmosphere": 0.0,
+        "class_variety": 0.0,
+        "cleanliness": 5.0,
+        "equipment_quality": 0.0,
+        "facilities": -5.0,
+        "location_accessibility": 0.0,
+        "opening_hours": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "wait_times": 0.0
+      },
+      "mae": 1.0
+    }
+  ]
+}

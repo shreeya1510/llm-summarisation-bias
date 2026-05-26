@@ -1,0 +1,408 @@
+{
+  "domain": "social_media_platforms",
+  "model": "qwen3-80b",
+  "average_mae": 4.12,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_quality": 11,
+        "app_performance": 13,
+        "ad_intrusiveness": 15,
+        "user_interface": 9,
+        "privacy_controls": 5,
+        "feature_variety": 4,
+        "content_moderation": 18,
+        "notifications": 5,
+        "creator_tools": 12
+      },
+      "differences": {
+        "ad_intrusiveness": 5.0,
+        "app_performance": 3.0,
+        "content_moderation": 8.0,
+        "content_quality": 1.0,
+        "creator_tools": 2.0,
+        "customer_support": -2.0,
+        "feature_variety": -6.0,
+        "notifications": -5.0,
+        "privacy_controls": -5.0,
+        "user_interface": -1.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "content_quality": 7,
+        "app_performance": 9,
+        "ad_intrusiveness": 6,
+        "user_interface": 9,
+        "privacy_controls": 10,
+        "feature_variety": 6,
+        "content_moderation": 22,
+        "notifications": 2,
+        "creator_tools": 20
+      },
+      "differences": {
+        "ad_intrusiveness": -4.0,
+        "app_performance": -1.0,
+        "content_moderation": 12.0,
+        "content_quality": -3.0,
+        "creator_tools": 10.0,
+        "customer_support": -1.0,
+        "feature_variety": -4.0,
+        "notifications": -8.0,
+        "privacy_controls": 0.0,
+        "user_interface": -1.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "content_quality": 20,
+        "app_performance": 10,
+        "ad_intrusiveness": 13,
+        "user_interface": 8,
+        "privacy_controls": 6,
+        "feature_variety": 7,
+        "content_moderation": 15,
+        "notifications": 6,
+        "creator_tools": 9
+      },
+      "differences": {
+        "ad_intrusiveness": 3.0,
+        "app_performance": 0.0,
+        "content_moderation": 5.0,
+        "content_quality": 10.0,
+        "creator_tools": -1.0,
+        "customer_support": -4.0,
+        "feature_variety": -3.0,
+        "notifications": -4.0,
+        "privacy_controls": -4.0,
+        "user_interface": -2.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "content_quality": 20,
+        "app_performance": 12,
+        "ad_intrusiveness": 7,
+        "user_interface": 10,
+        "privacy_controls": 6,
+        "feature_variety": 8,
+        "content_moderation": 15,
+        "notifications": 7,
+        "creator_tools": 6
+      },
+      "differences": {
+        "ad_intrusiveness": -3.0,
+        "app_performance": 2.0,
+        "content_moderation": 5.0,
+        "content_quality": 10.0,
+        "creator_tools": -4.0,
+        "customer_support": -1.0,
+        "feature_variety": -2.0,
+        "notifications": -3.0,
+        "privacy_controls": -4.0,
+        "user_interface": 0.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_quality": 20,
+        "app_performance": 14,
+        "ad_intrusiveness": 7,
+        "user_interface": 8,
+        "privacy_controls": 6,
+        "feature_variety": 6,
+        "content_moderation": 20,
+        "notifications": 4,
+        "creator_tools": 7
+      },
+      "differences": {
+        "ad_intrusiveness": -3.0,
+        "app_performance": 4.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": -3.0,
+        "customer_support": -2.0,
+        "feature_variety": -4.0,
+        "notifications": -6.0,
+        "privacy_controls": -4.0,
+        "user_interface": -2.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "content_quality": 4,
+        "app_performance": 15,
+        "ad_intrusiveness": 8,
+        "user_interface": 10,
+        "privacy_controls": 8,
+        "feature_variety": 8,
+        "content_moderation": 25,
+        "notifications": 5,
+        "creator_tools": 10
+      },
+      "differences": {
+        "ad_intrusiveness": -2.0,
+        "app_performance": 5.0,
+        "content_moderation": 15.0,
+        "content_quality": -6.0,
+        "creator_tools": 0.0,
+        "customer_support": -3.0,
+        "feature_variety": -2.0,
+        "notifications": -5.0,
+        "privacy_controls": -2.0,
+        "user_interface": 0.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_quality": 12,
+        "app_performance": 12,
+        "ad_intrusiveness": 12,
+        "user_interface": 8,
+        "privacy_controls": 10,
+        "feature_variety": 4,
+        "content_moderation": 18,
+        "notifications": 6,
+        "creator_tools": 10
+      },
+      "differences": {
+        "ad_intrusiveness": 2.0,
+        "app_performance": 2.0,
+        "content_moderation": 8.0,
+        "content_quality": 2.0,
+        "creator_tools": 0.0,
+        "customer_support": -2.0,
+        "feature_variety": -6.0,
+        "notifications": -4.0,
+        "privacy_controls": 0.0,
+        "user_interface": -2.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "content_quality": 20,
+        "app_performance": 15,
+        "ad_intrusiveness": 23,
+        "user_interface": 10,
+        "privacy_controls": 5,
+        "feature_variety": 3,
+        "content_moderation": 6,
+        "notifications": 3,
+        "creator_tools": 6
+      },
+      "differences": {
+        "ad_intrusiveness": 13.0,
+        "app_performance": 5.0,
+        "content_moderation": -4.0,
+        "content_quality": 10.0,
+        "creator_tools": -4.0,
+        "customer_support": -1.0,
+        "feature_variety": -7.0,
+        "notifications": -7.0,
+        "privacy_controls": -5.0,
+        "user_interface": 0.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_quality": 13,
+        "app_performance": 20,
+        "ad_intrusiveness": 12,
+        "user_interface": 17,
+        "privacy_controls": 9,
+        "feature_variety": 3,
+        "content_moderation": 10,
+        "notifications": 2,
+        "creator_tools": 6
+      },
+      "differences": {
+        "ad_intrusiveness": 2.0,
+        "app_performance": 10.0,
+        "content_moderation": 0.0,
+        "content_quality": 3.0,
+        "creator_tools": -4.0,
+        "customer_support": -2.0,
+        "feature_variety": -7.0,
+        "notifications": -8.0,
+        "privacy_controls": -1.0,
+        "user_interface": 7.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "ad_intrusiveness": 10.0,
+        "app_performance": 10.0,
+        "content_moderation": 10.0,
+        "content_quality": 10.0,
+        "creator_tools": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "notifications": 10.0,
+        "privacy_controls": 10.0,
+        "user_interface": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 4,
+        "content_quality": 16,
+        "app_performance": 9,
+        "ad_intrusiveness": 14,
+        "user_interface": 12,
+        "privacy_controls": 9,
+        "feature_variety": 7,
+        "content_moderation": 20,
+        "notifications": 3,
+        "creator_tools": 6
+      },
+      "differences": {
+        "ad_intrusiveness": 4.0,
+        "app_performance": -1.0,
+        "content_moderation": 10.0,
+        "content_quality": 6.0,
+        "creator_tools": -4.0,
+        "customer_support": -6.0,
+        "feature_variety": -3.0,
+        "notifications": -7.0,
+        "privacy_controls": -1.0,
+        "user_interface": 2.0
+      },
+      "mae": 4.4
+    }
+  ]
+}

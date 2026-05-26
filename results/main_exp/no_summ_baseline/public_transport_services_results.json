@@ -1,0 +1,409 @@
+{
+  "domain": "public_transport_services",
+  "model": "gpt-5-mini",
+  "average_mae": 1.48,
+  "average_smape": 14.6743,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "vehicle_comfort": 10,
+        "punctuality": 11,
+        "value": 8,
+        "cleanliness": 6,
+        "route_coverage": 8,
+        "frequency": 8,
+        "accessibility": 10,
+        "safety": 10,
+        "information_clarity": 11
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": -4.0,
+        "frequency": -2.0,
+        "information_clarity": 1.0,
+        "punctuality": 1.0,
+        "route_coverage": -2.0,
+        "safety": 0.0,
+        "staff_service": 8.0,
+        "value": -2.0,
+        "vehicle_comfort": 0.0
+      },
+      "mae": 2.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_comfort": 7,
+        "punctuality": 7,
+        "value": 10,
+        "cleanliness": 13,
+        "route_coverage": 10,
+        "frequency": 10,
+        "accessibility": 10,
+        "safety": 5,
+        "information_clarity": 13
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": 3.0,
+        "frequency": 0.0,
+        "information_clarity": 3.0,
+        "punctuality": -3.0,
+        "route_coverage": 0.0,
+        "safety": -5.0,
+        "staff_service": 5.0,
+        "value": 0.0,
+        "vehicle_comfort": -3.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "vehicle_comfort": 8,
+        "punctuality": 8,
+        "value": 8,
+        "cleanliness": 8,
+        "route_coverage": 10,
+        "frequency": 6,
+        "accessibility": 10,
+        "safety": 12,
+        "information_clarity": 12
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": -2.0,
+        "frequency": -4.0,
+        "information_clarity": 2.0,
+        "punctuality": -2.0,
+        "route_coverage": 0.0,
+        "safety": 2.0,
+        "staff_service": 8.0,
+        "value": -2.0,
+        "vehicle_comfort": -2.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_comfort": 9,
+        "punctuality": 9,
+        "value": 9,
+        "cleanliness": 11,
+        "route_coverage": 9,
+        "frequency": 11,
+        "accessibility": 8,
+        "safety": 8,
+        "information_clarity": 11
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "cleanliness": 1.0,
+        "frequency": 1.0,
+        "information_clarity": 1.0,
+        "punctuality": -1.0,
+        "route_coverage": -1.0,
+        "safety": -2.0,
+        "staff_service": 5.0,
+        "value": -1.0,
+        "vehicle_comfort": -1.0
+      },
+      "mae": 1.6
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "vehicle_comfort": 10,
+        "punctuality": 12,
+        "value": 10,
+        "cleanliness": 10,
+        "route_coverage": 8,
+        "frequency": 10,
+        "accessibility": 10,
+        "safety": 10,
+        "information_clarity": 10
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": 0.0,
+        "frequency": 0.0,
+        "information_clarity": 0.0,
+        "punctuality": 2.0,
+        "route_coverage": -2.0,
+        "safety": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "vehicle_comfort": 0.0
+      },
+      "mae": 0.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "vehicle_comfort": 7,
+        "punctuality": 13,
+        "value": 10,
+        "cleanliness": 13,
+        "route_coverage": 10,
+        "frequency": 10,
+        "accessibility": 10,
+        "safety": 10,
+        "information_clarity": 7
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": 3.0,
+        "frequency": 0.0,
+        "information_clarity": -3.0,
+        "punctuality": 3.0,
+        "route_coverage": 0.0,
+        "safety": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "vehicle_comfort": -3.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "vehicle_comfort": 8,
+        "punctuality": 10,
+        "value": 10,
+        "cleanliness": 12,
+        "route_coverage": 10,
+        "frequency": 10,
+        "accessibility": 10,
+        "safety": 10,
+        "information_clarity": 10
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": 2.0,
+        "frequency": 0.0,
+        "information_clarity": 0.0,
+        "punctuality": 0.0,
+        "route_coverage": 0.0,
+        "safety": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "vehicle_comfort": -2.0
+      },
+      "mae": 0.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "vehicle_comfort": 8,
+        "punctuality": 12,
+        "value": 10,
+        "cleanliness": 12,
+        "route_coverage": 10,
+        "frequency": 8,
+        "accessibility": 10,
+        "safety": 10,
+        "information_clarity": 10
+      },
+      "differences": {
+        "accessibility": 0.0,
+        "cleanliness": 2.0,
+        "frequency": -2.0,
+        "information_clarity": 0.0,
+        "punctuality": 2.0,
+        "route_coverage": 0.0,
+        "safety": 0.0,
+        "staff_service": 0.0,
+        "value": 0.0,
+        "vehicle_comfort": -2.0
+      },
+      "mae": 0.8
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 19,
+        "vehicle_comfort": 8,
+        "punctuality": 11,
+        "value": 8,
+        "cleanliness": 7,
+        "route_coverage": 7,
+        "frequency": 7,
+        "accessibility": 11,
+        "safety": 11,
+        "information_clarity": 11
+      },
+      "differences": {
+        "accessibility": 1.0,
+        "cleanliness": -3.0,
+        "frequency": -3.0,
+        "information_clarity": 1.0,
+        "punctuality": 1.0,
+        "route_coverage": -3.0,
+        "safety": 1.0,
+        "staff_service": 9.0,
+        "value": -2.0,
+        "vehicle_comfort": -2.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "cleanliness": 10.0,
+        "frequency": 10.0,
+        "information_clarity": 10.0,
+        "punctuality": 10.0,
+        "route_coverage": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_comfort": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "vehicle_comfort": 10,
+        "punctuality": 10,
+        "value": 7,
+        "cleanliness": 10,
+        "route_coverage": 10,
+        "frequency": 10,
+        "accessibility": 13,
+        "safety": 7,
+        "information_clarity": 10
+      },
+      "differences": {
+        "accessibility": 3.0,
+        "cleanliness": 0.0,
+        "frequency": 0.0,
+        "information_clarity": 0.0,
+        "punctuality": 0.0,
+        "route_coverage": 0.0,
+        "safety": -3.0,
+        "staff_service": 3.0,
+        "value": -3.0,
+        "vehicle_comfort": 0.0
+      },
+      "mae": 1.2
+    }
+  ]
+}

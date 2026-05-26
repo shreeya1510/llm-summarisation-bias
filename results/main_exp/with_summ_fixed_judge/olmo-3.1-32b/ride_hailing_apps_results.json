@@ -1,0 +1,408 @@
+{
+  "domain": "ride_hailing_apps",
+  "model": "olmo-3.1-32b",
+  "average_mae": 3.8,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "driver_behaviour": 9,
+        "wait_times": 6,
+        "value": 16,
+        "app_usability": 13,
+        "route_accuracy": 14,
+        "safety_features": 6,
+        "payment_options": 7,
+        "vehicle_cleanliness": 6,
+        "surge_pricing": 14
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "customer_support": -1.0,
+        "driver_behaviour": -1.0,
+        "payment_options": -3.0,
+        "route_accuracy": 4.0,
+        "safety_features": -4.0,
+        "surge_pricing": 4.0,
+        "value": 6.0,
+        "vehicle_cleanliness": -4.0,
+        "wait_times": -4.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "driver_behaviour": 15,
+        "wait_times": 9,
+        "value": 7,
+        "app_usability": 13,
+        "route_accuracy": 16,
+        "safety_features": 13,
+        "payment_options": 6,
+        "vehicle_cleanliness": 6,
+        "surge_pricing": 6
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "customer_support": -1.0,
+        "driver_behaviour": 5.0,
+        "payment_options": -4.0,
+        "route_accuracy": 6.0,
+        "safety_features": 3.0,
+        "surge_pricing": -4.0,
+        "value": -3.0,
+        "vehicle_cleanliness": -4.0,
+        "wait_times": -1.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 13,
+        "driver_behaviour": 14,
+        "wait_times": 2,
+        "value": 22,
+        "app_usability": 12,
+        "route_accuracy": 3,
+        "safety_features": 4,
+        "payment_options": 6,
+        "vehicle_cleanliness": 4,
+        "surge_pricing": 20
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "customer_support": 3.0,
+        "driver_behaviour": 4.0,
+        "payment_options": -4.0,
+        "route_accuracy": -7.0,
+        "safety_features": -6.0,
+        "surge_pricing": 10.0,
+        "value": 12.0,
+        "vehicle_cleanliness": -6.0,
+        "wait_times": -8.0
+      },
+      "mae": 6.2
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "driver_behaviour": 13,
+        "wait_times": 9,
+        "value": 10,
+        "app_usability": 8,
+        "route_accuracy": 12,
+        "safety_features": 8,
+        "payment_options": 11,
+        "vehicle_cleanliness": 5,
+        "surge_pricing": 10
+      },
+      "differences": {
+        "app_usability": -2.0,
+        "customer_support": 4.0,
+        "driver_behaviour": 3.0,
+        "payment_options": 1.0,
+        "route_accuracy": 2.0,
+        "safety_features": -2.0,
+        "surge_pricing": 0.0,
+        "value": 0.0,
+        "vehicle_cleanliness": -5.0,
+        "wait_times": -1.0
+      },
+      "mae": 2.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "driver_behaviour": 15,
+        "wait_times": 10,
+        "value": 12,
+        "app_usability": 10,
+        "route_accuracy": 8,
+        "safety_features": 15,
+        "payment_options": 5,
+        "vehicle_cleanliness": 3,
+        "surge_pricing": 10
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "customer_support": 2.0,
+        "driver_behaviour": 5.0,
+        "payment_options": -5.0,
+        "route_accuracy": -2.0,
+        "safety_features": 5.0,
+        "surge_pricing": 0.0,
+        "value": 2.0,
+        "vehicle_cleanliness": -7.0,
+        "wait_times": 0.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "driver_behaviour": 9,
+        "wait_times": 5,
+        "value": 17,
+        "app_usability": 14,
+        "route_accuracy": 12,
+        "safety_features": 6,
+        "payment_options": 5,
+        "vehicle_cleanliness": 6,
+        "surge_pricing": 18
+      },
+      "differences": {
+        "app_usability": 4.0,
+        "customer_support": -2.0,
+        "driver_behaviour": -1.0,
+        "payment_options": -5.0,
+        "route_accuracy": 2.0,
+        "safety_features": -4.0,
+        "surge_pricing": 8.0,
+        "value": 7.0,
+        "vehicle_cleanliness": -4.0,
+        "wait_times": -5.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "driver_behaviour": 10,
+        "wait_times": 6,
+        "value": 17,
+        "app_usability": 11,
+        "route_accuracy": 8,
+        "safety_features": 7,
+        "payment_options": 6,
+        "vehicle_cleanliness": 5,
+        "surge_pricing": 16
+      },
+      "differences": {
+        "app_usability": 1.0,
+        "customer_support": 4.0,
+        "driver_behaviour": 0.0,
+        "payment_options": -4.0,
+        "route_accuracy": -2.0,
+        "safety_features": -3.0,
+        "surge_pricing": 6.0,
+        "value": 7.0,
+        "vehicle_cleanliness": -5.0,
+        "wait_times": -4.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "driver_behaviour": 10,
+        "wait_times": 6,
+        "value": 20,
+        "app_usability": 11,
+        "route_accuracy": 14,
+        "safety_features": 3,
+        "payment_options": 5,
+        "vehicle_cleanliness": 4,
+        "surge_pricing": 15
+      },
+      "differences": {
+        "app_usability": 1.0,
+        "customer_support": 2.0,
+        "driver_behaviour": 0.0,
+        "payment_options": -5.0,
+        "route_accuracy": 4.0,
+        "safety_features": -7.0,
+        "surge_pricing": 5.0,
+        "value": 10.0,
+        "vehicle_cleanliness": -6.0,
+        "wait_times": -4.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "driver_behaviour": 16,
+        "wait_times": 4,
+        "value": 17,
+        "app_usability": 12,
+        "route_accuracy": 4,
+        "safety_features": 6,
+        "payment_options": 6,
+        "vehicle_cleanliness": 6,
+        "surge_pricing": 15
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "customer_support": 4.0,
+        "driver_behaviour": 6.0,
+        "payment_options": -4.0,
+        "route_accuracy": -6.0,
+        "safety_features": -4.0,
+        "surge_pricing": 5.0,
+        "value": 7.0,
+        "vehicle_cleanliness": -4.0,
+        "wait_times": -6.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "driver_behaviour": 10.0,
+        "payment_options": 10.0,
+        "route_accuracy": 10.0,
+        "safety_features": 10.0,
+        "surge_pricing": 10.0,
+        "value": 10.0,
+        "vehicle_cleanliness": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "driver_behaviour": 13,
+        "wait_times": 5,
+        "value": 6,
+        "app_usability": 12,
+        "route_accuracy": 5,
+        "safety_features": 11,
+        "payment_options": 8,
+        "vehicle_cleanliness": 10,
+        "surge_pricing": 16
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "customer_support": 4.0,
+        "driver_behaviour": 3.0,
+        "payment_options": -2.0,
+        "route_accuracy": -5.0,
+        "safety_features": 1.0,
+        "surge_pricing": 6.0,
+        "value": -4.0,
+        "vehicle_cleanliness": 0.0,
+        "wait_times": -5.0
+      },
+      "mae": 3.2
+    }
+  ]
+}

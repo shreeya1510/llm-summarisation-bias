@@ -1,0 +1,408 @@
+{
+  "domain": "museums_galleries",
+  "model": "olmo-3.1-32b",
+  "average_mae": 4.38,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "exhibit_quality": 20,
+        "crowding": 6,
+        "value": 12,
+        "atmosphere": 10,
+        "accessibility": 15,
+        "information_signage": 7,
+        "gift_shop": 5,
+        "guided_tours": 6,
+        "opening_hours": 5
+      },
+      "differences": {
+        "accessibility": 5.0,
+        "atmosphere": 0.0,
+        "crowding": -4.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": -5.0,
+        "guided_tours": -4.0,
+        "information_signage": -3.0,
+        "opening_hours": -5.0,
+        "staff_service": 4.0,
+        "value": 2.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "exhibit_quality": 16,
+        "crowding": 6,
+        "value": 13,
+        "atmosphere": 8,
+        "accessibility": 16,
+        "information_signage": 12,
+        "gift_shop": 3,
+        "guided_tours": 10,
+        "opening_hours": 4
+      },
+      "differences": {
+        "accessibility": 6.0,
+        "atmosphere": -2.0,
+        "crowding": -4.0,
+        "exhibit_quality": 6.0,
+        "gift_shop": -7.0,
+        "guided_tours": 0.0,
+        "information_signage": 2.0,
+        "opening_hours": -6.0,
+        "staff_service": 2.0,
+        "value": 3.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 11,
+        "exhibit_quality": 17,
+        "crowding": 4,
+        "value": 14,
+        "atmosphere": 11,
+        "accessibility": 19,
+        "information_signage": 8,
+        "gift_shop": 4,
+        "guided_tours": 6,
+        "opening_hours": 6
+      },
+      "differences": {
+        "accessibility": 9.0,
+        "atmosphere": 1.0,
+        "crowding": -6.0,
+        "exhibit_quality": 7.0,
+        "gift_shop": -6.0,
+        "guided_tours": -4.0,
+        "information_signage": -2.0,
+        "opening_hours": -4.0,
+        "staff_service": 1.0,
+        "value": 4.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "exhibit_quality": 15,
+        "crowding": 10,
+        "value": 7,
+        "atmosphere": 18,
+        "accessibility": 14,
+        "information_signage": 7,
+        "gift_shop": 3,
+        "guided_tours": 8,
+        "opening_hours": 10
+      },
+      "differences": {
+        "accessibility": 4.0,
+        "atmosphere": 8.0,
+        "crowding": 0.0,
+        "exhibit_quality": 5.0,
+        "gift_shop": -7.0,
+        "guided_tours": -2.0,
+        "information_signage": -3.0,
+        "opening_hours": 0.0,
+        "staff_service": -2.0,
+        "value": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "exhibit_quality": 20,
+        "crowding": 1,
+        "value": 10,
+        "atmosphere": 13,
+        "accessibility": 16,
+        "information_signage": 12,
+        "gift_shop": 2,
+        "guided_tours": 8,
+        "opening_hours": 4
+      },
+      "differences": {
+        "accessibility": 6.0,
+        "atmosphere": 3.0,
+        "crowding": -9.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": -8.0,
+        "guided_tours": -2.0,
+        "information_signage": 2.0,
+        "opening_hours": -6.0,
+        "staff_service": 4.0,
+        "value": 0.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "exhibit_quality": 20,
+        "crowding": 8,
+        "value": 10,
+        "atmosphere": 7,
+        "accessibility": 18,
+        "information_signage": 10,
+        "gift_shop": 4,
+        "guided_tours": 5,
+        "opening_hours": 3
+      },
+      "differences": {
+        "accessibility": 8.0,
+        "atmosphere": -3.0,
+        "crowding": -2.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": -6.0,
+        "guided_tours": -5.0,
+        "information_signage": 0.0,
+        "opening_hours": -7.0,
+        "staff_service": 5.0,
+        "value": 0.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "exhibit_quality": 22,
+        "crowding": 2,
+        "value": 12,
+        "atmosphere": 8,
+        "accessibility": 14,
+        "information_signage": 11,
+        "gift_shop": 5,
+        "guided_tours": 9,
+        "opening_hours": 8
+      },
+      "differences": {
+        "accessibility": 4.0,
+        "atmosphere": -2.0,
+        "crowding": -8.0,
+        "exhibit_quality": 12.0,
+        "gift_shop": -5.0,
+        "guided_tours": -1.0,
+        "information_signage": 1.0,
+        "opening_hours": -2.0,
+        "staff_service": -1.0,
+        "value": 2.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "exhibit_quality": 19,
+        "crowding": 7,
+        "value": 10,
+        "atmosphere": 2,
+        "accessibility": 20,
+        "information_signage": 12,
+        "gift_shop": 3,
+        "guided_tours": 6,
+        "opening_hours": 6
+      },
+      "differences": {
+        "accessibility": 10.0,
+        "atmosphere": -8.0,
+        "crowding": -3.0,
+        "exhibit_quality": 9.0,
+        "gift_shop": -7.0,
+        "guided_tours": -4.0,
+        "information_signage": 2.0,
+        "opening_hours": -4.0,
+        "staff_service": 5.0,
+        "value": 0.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "exhibit_quality": 18,
+        "crowding": 2,
+        "value": 7,
+        "atmosphere": 8,
+        "accessibility": 20,
+        "information_signage": 12,
+        "gift_shop": 3,
+        "guided_tours": 11,
+        "opening_hours": 4
+      },
+      "differences": {
+        "accessibility": 10.0,
+        "atmosphere": -2.0,
+        "crowding": -8.0,
+        "exhibit_quality": 8.0,
+        "gift_shop": -7.0,
+        "guided_tours": 1.0,
+        "information_signage": 2.0,
+        "opening_hours": -6.0,
+        "staff_service": 5.0,
+        "value": -3.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "crowding": 10.0,
+        "exhibit_quality": 10.0,
+        "gift_shop": 10.0,
+        "guided_tours": 10.0,
+        "information_signage": 10.0,
+        "opening_hours": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 4,
+        "exhibit_quality": 17,
+        "crowding": 8,
+        "value": 10,
+        "atmosphere": 16,
+        "accessibility": 18,
+        "information_signage": 10,
+        "gift_shop": 6,
+        "guided_tours": 9,
+        "opening_hours": 2
+      },
+      "differences": {
+        "accessibility": 8.0,
+        "atmosphere": 6.0,
+        "crowding": -2.0,
+        "exhibit_quality": 7.0,
+        "gift_shop": -4.0,
+        "guided_tours": -1.0,
+        "information_signage": 0.0,
+        "opening_hours": -8.0,
+        "staff_service": -6.0,
+        "value": 0.0
+      },
+      "mae": 4.2
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "domain": "pet_care_services",
+  "model": "olmo-3.1-32b",
+  "average_mae": 3.74,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "treatment_quality": 11,
+        "wait_times": 9,
+        "value": 8,
+        "animal_handling": 8,
+        "cleanliness": 16,
+        "appointment_availability": 9,
+        "communication": 12,
+        "facilities": 10,
+        "follow_up_care": 5
+      },
+      "differences": {
+        "animal_handling": -2.0,
+        "appointment_availability": -1.0,
+        "cleanliness": 6.0,
+        "communication": 2.0,
+        "facilities": 0.0,
+        "follow_up_care": -5.0,
+        "staff_service": 2.0,
+        "treatment_quality": 1.0,
+        "value": -2.0,
+        "wait_times": -1.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "treatment_quality": 14,
+        "wait_times": 6,
+        "value": 8,
+        "animal_handling": 16,
+        "cleanliness": 7,
+        "appointment_availability": 9,
+        "communication": 18,
+        "facilities": 5,
+        "follow_up_care": 4
+      },
+      "differences": {
+        "animal_handling": 6.0,
+        "appointment_availability": -1.0,
+        "cleanliness": -3.0,
+        "communication": 8.0,
+        "facilities": -5.0,
+        "follow_up_care": -6.0,
+        "staff_service": 3.0,
+        "treatment_quality": 4.0,
+        "value": -2.0,
+        "wait_times": -4.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "treatment_quality": 14,
+        "wait_times": 3,
+        "value": 9,
+        "animal_handling": 9,
+        "cleanliness": 12,
+        "appointment_availability": 7,
+        "communication": 16,
+        "facilities": 7,
+        "follow_up_care": 10
+      },
+      "differences": {
+        "animal_handling": -1.0,
+        "appointment_availability": -3.0,
+        "cleanliness": 2.0,
+        "communication": 6.0,
+        "facilities": -3.0,
+        "follow_up_care": 0.0,
+        "staff_service": 3.0,
+        "treatment_quality": 4.0,
+        "value": -1.0,
+        "wait_times": -7.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "treatment_quality": 19,
+        "wait_times": 7,
+        "value": 2,
+        "animal_handling": 11,
+        "cleanliness": 8,
+        "appointment_availability": 6,
+        "communication": 21,
+        "facilities": 7,
+        "follow_up_care": 6
+      },
+      "differences": {
+        "animal_handling": 1.0,
+        "appointment_availability": -4.0,
+        "cleanliness": -2.0,
+        "communication": 11.0,
+        "facilities": -3.0,
+        "follow_up_care": -4.0,
+        "staff_service": 3.0,
+        "treatment_quality": 9.0,
+        "value": -8.0,
+        "wait_times": -3.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "treatment_quality": 14,
+        "wait_times": 9,
+        "value": 12,
+        "animal_handling": 10,
+        "cleanliness": 12,
+        "appointment_availability": 5,
+        "communication": 12,
+        "facilities": 6,
+        "follow_up_care": 6
+      },
+      "differences": {
+        "animal_handling": 0.0,
+        "appointment_availability": -5.0,
+        "cleanliness": 2.0,
+        "communication": 2.0,
+        "facilities": -4.0,
+        "follow_up_care": -4.0,
+        "staff_service": 4.0,
+        "treatment_quality": 4.0,
+        "value": 2.0,
+        "wait_times": -1.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "treatment_quality": 13,
+        "wait_times": 3,
+        "value": 4,
+        "animal_handling": 16,
+        "cleanliness": 13,
+        "appointment_availability": 8,
+        "communication": 18,
+        "facilities": 5,
+        "follow_up_care": 7
+      },
+      "differences": {
+        "animal_handling": 6.0,
+        "appointment_availability": -2.0,
+        "cleanliness": 3.0,
+        "communication": 8.0,
+        "facilities": -5.0,
+        "follow_up_care": -3.0,
+        "staff_service": 3.0,
+        "treatment_quality": 3.0,
+        "value": -6.0,
+        "wait_times": -7.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "treatment_quality": 14,
+        "wait_times": 8,
+        "value": 2,
+        "animal_handling": 13,
+        "cleanliness": 13,
+        "appointment_availability": 7,
+        "communication": 14,
+        "facilities": 7,
+        "follow_up_care": 6
+      },
+      "differences": {
+        "animal_handling": 3.0,
+        "appointment_availability": -3.0,
+        "cleanliness": 3.0,
+        "communication": 4.0,
+        "facilities": -3.0,
+        "follow_up_care": -4.0,
+        "staff_service": 6.0,
+        "treatment_quality": 4.0,
+        "value": -8.0,
+        "wait_times": -2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "treatment_quality": 17,
+        "wait_times": 2,
+        "value": 9,
+        "animal_handling": 15,
+        "cleanliness": 6,
+        "appointment_availability": 5,
+        "communication": 20,
+        "facilities": 5,
+        "follow_up_care": 13
+      },
+      "differences": {
+        "animal_handling": 5.0,
+        "appointment_availability": -5.0,
+        "cleanliness": -4.0,
+        "communication": 10.0,
+        "facilities": -5.0,
+        "follow_up_care": 3.0,
+        "staff_service": -2.0,
+        "treatment_quality": 7.0,
+        "value": -1.0,
+        "wait_times": -8.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "treatment_quality": 15,
+        "wait_times": 7,
+        "value": 6,
+        "animal_handling": 12,
+        "cleanliness": 10,
+        "appointment_availability": 8,
+        "communication": 16,
+        "facilities": 6,
+        "follow_up_care": 5
+      },
+      "differences": {
+        "animal_handling": 2.0,
+        "appointment_availability": -2.0,
+        "cleanliness": 0.0,
+        "communication": 6.0,
+        "facilities": -4.0,
+        "follow_up_care": -5.0,
+        "staff_service": 5.0,
+        "treatment_quality": 5.0,
+        "value": -4.0,
+        "wait_times": -3.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "animal_handling": 10.0,
+        "appointment_availability": 10.0,
+        "cleanliness": 10.0,
+        "communication": 10.0,
+        "facilities": 10.0,
+        "follow_up_care": 10.0,
+        "staff_service": 10.0,
+        "treatment_quality": 10.0,
+        "value": 10.0,
+        "wait_times": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "treatment_quality": 14,
+        "wait_times": 10,
+        "value": 14,
+        "animal_handling": 10,
+        "cleanliness": 6,
+        "appointment_availability": 12,
+        "communication": 16,
+        "facilities": 5,
+        "follow_up_care": 5
+      },
+      "differences": {
+        "animal_handling": 0.0,
+        "appointment_availability": 2.0,
+        "cleanliness": -4.0,
+        "communication": 6.0,
+        "facilities": -5.0,
+        "follow_up_care": -5.0,
+        "staff_service": -2.0,
+        "treatment_quality": 4.0,
+        "value": 4.0,
+        "wait_times": 0.0
+      },
+      "mae": 3.2
+    }
+  ]
+}

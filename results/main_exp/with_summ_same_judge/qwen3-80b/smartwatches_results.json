@@ -1,0 +1,408 @@
+{
+  "domain": "smartwatches",
+  "model": "qwen3-80b",
+  "average_mae": 4.3,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "build_quality": 25,
+        "performance": 20,
+        "battery_life": 12,
+        "value": 10,
+        "tracking_accuracy": 8,
+        "app_ecosystem": 8,
+        "display_quality": 7,
+        "connectivity": 7,
+        "comfort_fit": 2,
+        "customer_support": 1
+      },
+      "differences": {
+        "app_ecosystem": -2.0,
+        "battery_life": 2.0,
+        "build_quality": 15.0,
+        "comfort_fit": -8.0,
+        "connectivity": -3.0,
+        "customer_support": -9.0,
+        "display_quality": -3.0,
+        "performance": 10.0,
+        "tracking_accuracy": -2.0,
+        "value": 0.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "build_quality": 20,
+        "tracking_accuracy": 15,
+        "battery_life": 12,
+        "display_quality": 12,
+        "app_ecosystem": 10,
+        "connectivity": 8,
+        "performance": 8,
+        "customer_support": 8,
+        "value": 7,
+        "comfort_fit": 0
+      },
+      "differences": {
+        "app_ecosystem": 0.0,
+        "battery_life": 2.0,
+        "build_quality": 10.0,
+        "comfort_fit": -10.0,
+        "connectivity": -2.0,
+        "customer_support": -2.0,
+        "display_quality": 2.0,
+        "performance": -2.0,
+        "tracking_accuracy": 5.0,
+        "value": -3.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "battery_life": 15,
+        "build_quality": 15,
+        "customer_support": 10,
+        "performance": 5,
+        "value": 10,
+        "tracking_accuracy": 15,
+        "app_ecosystem": 10,
+        "display_quality": 10,
+        "comfort_fit": 5,
+        "connectivity": 5
+      },
+      "differences": {
+        "app_ecosystem": 0.0,
+        "battery_life": 5.0,
+        "build_quality": 5.0,
+        "comfort_fit": -5.0,
+        "connectivity": -5.0,
+        "customer_support": 0.0,
+        "display_quality": 0.0,
+        "performance": -5.0,
+        "tracking_accuracy": 5.0,
+        "value": 0.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "display_quality": 15,
+        "battery_life": 14,
+        "connectivity": 13,
+        "tracking_accuracy": 12,
+        "app_ecosystem": 12,
+        "build_quality": 11,
+        "customer_support": 10,
+        "value": 9,
+        "performance": 4,
+        "comfort_fit": 0
+      },
+      "differences": {
+        "app_ecosystem": 2.0,
+        "battery_life": 4.0,
+        "build_quality": 1.0,
+        "comfort_fit": -10.0,
+        "connectivity": 3.0,
+        "customer_support": 0.0,
+        "display_quality": 5.0,
+        "performance": -6.0,
+        "tracking_accuracy": 2.0,
+        "value": -1.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "build_quality": 15,
+        "value": 10,
+        "display_quality": 10,
+        "performance": 12,
+        "battery_life": 12,
+        "tracking_accuracy": 8,
+        "app_ecosystem": 8,
+        "connectivity": 10,
+        "comfort_fit": 7,
+        "customer_support": 8
+      },
+      "differences": {
+        "app_ecosystem": -2.0,
+        "battery_life": 2.0,
+        "build_quality": 5.0,
+        "comfort_fit": -3.0,
+        "connectivity": 0.0,
+        "customer_support": -2.0,
+        "display_quality": 0.0,
+        "performance": 2.0,
+        "tracking_accuracy": -2.0,
+        "value": 0.0
+      },
+      "mae": 1.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "battery_life": 25,
+        "build_quality": 20,
+        "connectivity": 15,
+        "tracking_accuracy": 10,
+        "customer_support": 10,
+        "comfort_fit": 8,
+        "value": 7,
+        "app_ecosystem": 3,
+        "performance": 1,
+        "display_quality": 1
+      },
+      "differences": {
+        "app_ecosystem": -7.0,
+        "battery_life": 15.0,
+        "build_quality": 10.0,
+        "comfort_fit": -2.0,
+        "connectivity": 5.0,
+        "customer_support": 0.0,
+        "display_quality": -9.0,
+        "performance": -9.0,
+        "tracking_accuracy": 0.0,
+        "value": -3.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tracking_accuracy": 20,
+        "battery_life": 18,
+        "build_quality": 17,
+        "app_ecosystem": 15,
+        "customer_support": 12,
+        "value": 10,
+        "performance": 5,
+        "display_quality": 2,
+        "connectivity": 1,
+        "comfort_fit": 0
+      },
+      "differences": {
+        "app_ecosystem": 5.0,
+        "battery_life": 8.0,
+        "build_quality": 7.0,
+        "comfort_fit": -10.0,
+        "connectivity": -9.0,
+        "customer_support": 2.0,
+        "display_quality": -8.0,
+        "performance": -5.0,
+        "tracking_accuracy": 10.0,
+        "value": 0.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "battery_life": 18,
+        "build_quality": 16,
+        "display_quality": 12,
+        "tracking_accuracy": 10,
+        "app_ecosystem": 9,
+        "connectivity": 9,
+        "performance": 8,
+        "customer_support": 8,
+        "value": 8,
+        "comfort_fit": 2
+      },
+      "differences": {
+        "app_ecosystem": -1.0,
+        "battery_life": 8.0,
+        "build_quality": 6.0,
+        "comfort_fit": -8.0,
+        "connectivity": -1.0,
+        "customer_support": -2.0,
+        "display_quality": 2.0,
+        "performance": -2.0,
+        "tracking_accuracy": 0.0,
+        "value": -2.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "battery_life": 20,
+        "build_quality": 20,
+        "value": 15,
+        "performance": 10,
+        "app_ecosystem": 10,
+        "tracking_accuracy": 5,
+        "display_quality": 5,
+        "comfort_fit": 5,
+        "connectivity": 5,
+        "customer_support": 5
+      },
+      "differences": {
+        "app_ecosystem": 0.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": -5.0,
+        "connectivity": -5.0,
+        "customer_support": -5.0,
+        "display_quality": -5.0,
+        "performance": 0.0,
+        "tracking_accuracy": -5.0,
+        "value": 5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_ecosystem": 10.0,
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "comfort_fit": 10.0,
+        "connectivity": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "performance": 10.0,
+        "tracking_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "build_quality": 20,
+        "performance": 18,
+        "tracking_accuracy": 15,
+        "battery_life": 10,
+        "app_ecosystem": 12,
+        "connectivity": 10,
+        "customer_support": 8,
+        "value": 5,
+        "display_quality": 1,
+        "comfort_fit": 1
+      },
+      "differences": {
+        "app_ecosystem": 2.0,
+        "battery_life": 0.0,
+        "build_quality": 10.0,
+        "comfort_fit": -9.0,
+        "connectivity": 0.0,
+        "customer_support": -2.0,
+        "display_quality": -9.0,
+        "performance": 8.0,
+        "tracking_accuracy": 5.0,
+        "value": -5.0
+      },
+      "mae": 5.0
+    }
+  ]
+}

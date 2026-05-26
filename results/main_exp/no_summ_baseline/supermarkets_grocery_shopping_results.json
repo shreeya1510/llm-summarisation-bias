@@ -1,0 +1,409 @@
+{
+  "domain": "supermarkets_grocery_shopping",
+  "model": "gpt-5-mini",
+  "average_mae": 0.66,
+  "average_smape": 6.4928,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 10,
+        "location_accessibility": 10,
+        "stock_availability": 10,
+        "online_ordering": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 10,
+        "location_accessibility": 10,
+        "stock_availability": 10,
+        "online_ordering": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 13,
+        "location_accessibility": 10,
+        "stock_availability": 7,
+        "online_ordering": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 3.0,
+        "staff_service": 0.0,
+        "stock_availability": -3.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 10,
+        "location_accessibility": 10,
+        "stock_availability": 10,
+        "online_ordering": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "product_quality": 10,
+        "checkout_speed": 8,
+        "value": 8,
+        "store_layout": 8,
+        "cleanliness": 10,
+        "product_variety": 12,
+        "location_accessibility": 8,
+        "stock_availability": 13,
+        "online_ordering": 8
+      },
+      "differences": {
+        "checkout_speed": -2.0,
+        "cleanliness": 0.0,
+        "location_accessibility": -2.0,
+        "online_ordering": -2.0,
+        "product_quality": 0.0,
+        "product_variety": 2.0,
+        "staff_service": 5.0,
+        "stock_availability": 3.0,
+        "store_layout": -2.0,
+        "value": -2.0
+      },
+      "mae": 2.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 12,
+        "location_accessibility": 10,
+        "stock_availability": 8,
+        "online_ordering": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 2.0,
+        "staff_service": 0.0,
+        "stock_availability": -2.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.4
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 10,
+        "location_accessibility": 10,
+        "stock_availability": 10,
+        "online_ordering": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 13,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 13,
+        "location_accessibility": 10,
+        "stock_availability": 7,
+        "online_ordering": 7
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": -3.0,
+        "product_quality": 3.0,
+        "product_variety": 3.0,
+        "staff_service": 0.0,
+        "stock_availability": -3.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 11,
+        "product_quality": 11,
+        "checkout_speed": 8,
+        "value": 9,
+        "store_layout": 9,
+        "cleanliness": 9,
+        "product_variety": 8,
+        "location_accessibility": 9,
+        "stock_availability": 17,
+        "online_ordering": 9
+      },
+      "differences": {
+        "checkout_speed": -2.0,
+        "cleanliness": -1.0,
+        "location_accessibility": -1.0,
+        "online_ordering": -1.0,
+        "product_quality": 1.0,
+        "product_variety": -2.0,
+        "staff_service": 1.0,
+        "stock_availability": 7.0,
+        "store_layout": -1.0,
+        "value": -1.0
+      },
+      "mae": 1.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "cleanliness": 10.0,
+        "location_accessibility": 10.0,
+        "online_ordering": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 7,
+        "store_layout": 10,
+        "cleanliness": 10,
+        "product_variety": 10,
+        "location_accessibility": 10,
+        "stock_availability": 10,
+        "online_ordering": 13
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "cleanliness": 0.0,
+        "location_accessibility": 0.0,
+        "online_ordering": 3.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": -3.0
+      },
+      "mae": 0.6
+    }
+  ]
+}

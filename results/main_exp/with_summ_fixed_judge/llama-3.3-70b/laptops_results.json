@@ -1,0 +1,408 @@
+{
+  "domain": "laptops",
+  "model": "llama-3.3-70b",
+  "average_mae": 5.34,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "performance": 22,
+        "battery_life": 10,
+        "value": 8,
+        "build_quality": 22,
+        "display_quality": 8,
+        "keyboard_trackpad": 4,
+        "storage": 4,
+        "portability": 4,
+        "software_compatibility": 4
+      },
+      "differences": {
+        "battery_life": 0.0,
+        "build_quality": 12.0,
+        "customer_support": 4.0,
+        "display_quality": -2.0,
+        "keyboard_trackpad": -6.0,
+        "performance": 12.0,
+        "portability": -6.0,
+        "software_compatibility": -6.0,
+        "storage": -6.0,
+        "value": -2.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "performance": 22,
+        "battery_life": 18,
+        "value": 4,
+        "build_quality": 13,
+        "display_quality": 12,
+        "keyboard_trackpad": 8,
+        "storage": 6,
+        "portability": 6,
+        "software_compatibility": 3
+      },
+      "differences": {
+        "battery_life": 8.0,
+        "build_quality": 3.0,
+        "customer_support": -2.0,
+        "display_quality": 2.0,
+        "keyboard_trackpad": -2.0,
+        "performance": 12.0,
+        "portability": -4.0,
+        "software_compatibility": -7.0,
+        "storage": -4.0,
+        "value": -6.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "performance": 22,
+        "battery_life": 9,
+        "value": 10,
+        "build_quality": 18,
+        "display_quality": 14,
+        "keyboard_trackpad": 11,
+        "storage": 1,
+        "portability": 1,
+        "software_compatibility": 7
+      },
+      "differences": {
+        "battery_life": -1.0,
+        "build_quality": 8.0,
+        "customer_support": -3.0,
+        "display_quality": 4.0,
+        "keyboard_trackpad": 1.0,
+        "performance": 12.0,
+        "portability": -9.0,
+        "software_compatibility": -3.0,
+        "storage": -9.0,
+        "value": 0.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "performance": 17,
+        "battery_life": 17,
+        "value": 5,
+        "build_quality": 13,
+        "display_quality": 13,
+        "keyboard_trackpad": 7,
+        "storage": 5,
+        "portability": 6,
+        "software_compatibility": 7
+      },
+      "differences": {
+        "battery_life": 7.0,
+        "build_quality": 3.0,
+        "customer_support": 0.0,
+        "display_quality": 3.0,
+        "keyboard_trackpad": -3.0,
+        "performance": 7.0,
+        "portability": -4.0,
+        "software_compatibility": -3.0,
+        "storage": -5.0,
+        "value": -5.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "performance": 26,
+        "battery_life": 18,
+        "value": 2,
+        "build_quality": 16,
+        "display_quality": 10,
+        "keyboard_trackpad": 8,
+        "storage": 5,
+        "portability": 2,
+        "software_compatibility": 1
+      },
+      "differences": {
+        "battery_life": 8.0,
+        "build_quality": 6.0,
+        "customer_support": 2.0,
+        "display_quality": 0.0,
+        "keyboard_trackpad": -2.0,
+        "performance": 16.0,
+        "portability": -8.0,
+        "software_compatibility": -9.0,
+        "storage": -5.0,
+        "value": -8.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "performance": 27,
+        "battery_life": 16,
+        "value": 2,
+        "build_quality": 8,
+        "display_quality": 17,
+        "keyboard_trackpad": 6,
+        "storage": 3,
+        "portability": 2,
+        "software_compatibility": 7
+      },
+      "differences": {
+        "battery_life": 6.0,
+        "build_quality": -2.0,
+        "customer_support": 2.0,
+        "display_quality": 7.0,
+        "keyboard_trackpad": -4.0,
+        "performance": 17.0,
+        "portability": -8.0,
+        "software_compatibility": -3.0,
+        "storage": -7.0,
+        "value": -8.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "performance": 22,
+        "battery_life": 18,
+        "value": 9,
+        "build_quality": 14,
+        "display_quality": 16,
+        "keyboard_trackpad": 3,
+        "storage": 6,
+        "portability": 2,
+        "software_compatibility": 1
+      },
+      "differences": {
+        "battery_life": 8.0,
+        "build_quality": 4.0,
+        "customer_support": -1.0,
+        "display_quality": 6.0,
+        "keyboard_trackpad": -7.0,
+        "performance": 12.0,
+        "portability": -8.0,
+        "software_compatibility": -9.0,
+        "storage": -4.0,
+        "value": -1.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "performance": 16,
+        "battery_life": 8,
+        "value": 7,
+        "build_quality": 18,
+        "display_quality": 8,
+        "keyboard_trackpad": 6,
+        "storage": 7,
+        "portability": 12,
+        "software_compatibility": 6
+      },
+      "differences": {
+        "battery_life": -2.0,
+        "build_quality": 8.0,
+        "customer_support": 2.0,
+        "display_quality": -2.0,
+        "keyboard_trackpad": -4.0,
+        "performance": 6.0,
+        "portability": 2.0,
+        "software_compatibility": -4.0,
+        "storage": -3.0,
+        "value": -3.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 18,
+        "performance": 22,
+        "battery_life": 14,
+        "value": 5,
+        "build_quality": 10,
+        "display_quality": 12,
+        "keyboard_trackpad": 7,
+        "storage": 2,
+        "portability": 7,
+        "software_compatibility": 3
+      },
+      "differences": {
+        "battery_life": 4.0,
+        "build_quality": 0.0,
+        "customer_support": 8.0,
+        "display_quality": 2.0,
+        "keyboard_trackpad": -3.0,
+        "performance": 12.0,
+        "portability": -3.0,
+        "software_compatibility": -7.0,
+        "storage": -8.0,
+        "value": -5.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "battery_life": 10.0,
+        "build_quality": 10.0,
+        "customer_support": 10.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": 10.0,
+        "performance": 10.0,
+        "portability": 10.0,
+        "software_compatibility": 10.0,
+        "storage": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "performance": 23,
+        "battery_life": 15,
+        "value": 3,
+        "build_quality": 13,
+        "display_quality": 20,
+        "keyboard_trackpad": 1,
+        "storage": 2,
+        "portability": 8,
+        "software_compatibility": 6
+      },
+      "differences": {
+        "battery_life": 5.0,
+        "build_quality": 3.0,
+        "customer_support": -1.0,
+        "display_quality": 10.0,
+        "keyboard_trackpad": -9.0,
+        "performance": 13.0,
+        "portability": -2.0,
+        "software_compatibility": -4.0,
+        "storage": -8.0,
+        "value": -7.0
+      },
+      "mae": 6.2
+    }
+  ]
+}

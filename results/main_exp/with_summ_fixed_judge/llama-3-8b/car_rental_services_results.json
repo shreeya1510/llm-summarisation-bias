@@ -1,0 +1,408 @@
+{
+  "domain": "car_rental_services",
+  "model": "llama-3-8b",
+  "average_mae": 5.8,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "vehicle_quality": 15,
+        "pickup_speed": 18,
+        "value": 5,
+        "vehicle_variety": 0,
+        "cleanliness": 6,
+        "booking_process": 12,
+        "insurance_clarity": 7,
+        "return_process": 20,
+        "location_accessibility": 5
+      },
+      "differences": {
+        "booking_process": 2.0,
+        "cleanliness": -4.0,
+        "insurance_clarity": -3.0,
+        "location_accessibility": -5.0,
+        "pickup_speed": 8.0,
+        "return_process": 10.0,
+        "staff_service": 2.0,
+        "value": -5.0,
+        "vehicle_quality": 5.0,
+        "vehicle_variety": -10.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "vehicle_quality": 13,
+        "pickup_speed": 8,
+        "value": 15,
+        "vehicle_variety": 6,
+        "cleanliness": 9,
+        "booking_process": 22,
+        "insurance_clarity": 7,
+        "return_process": 3,
+        "location_accessibility": 1
+      },
+      "differences": {
+        "booking_process": 12.0,
+        "cleanliness": -1.0,
+        "insurance_clarity": -3.0,
+        "location_accessibility": -9.0,
+        "pickup_speed": -2.0,
+        "return_process": -7.0,
+        "staff_service": 6.0,
+        "value": 5.0,
+        "vehicle_quality": 3.0,
+        "vehicle_variety": -4.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "vehicle_quality": 12,
+        "pickup_speed": 14,
+        "value": 10,
+        "vehicle_variety": 15,
+        "cleanliness": 8,
+        "booking_process": 10,
+        "insurance_clarity": 8,
+        "return_process": 0,
+        "location_accessibility": 5
+      },
+      "differences": {
+        "booking_process": 0.0,
+        "cleanliness": -2.0,
+        "insurance_clarity": -2.0,
+        "location_accessibility": -5.0,
+        "pickup_speed": 4.0,
+        "return_process": -10.0,
+        "staff_service": 8.0,
+        "value": 0.0,
+        "vehicle_quality": 2.0,
+        "vehicle_variety": 5.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "vehicle_quality": 18,
+        "pickup_speed": 10,
+        "value": 8,
+        "vehicle_variety": 3,
+        "cleanliness": 12,
+        "booking_process": 20,
+        "insurance_clarity": 7,
+        "return_process": 8,
+        "location_accessibility": 2
+      },
+      "differences": {
+        "booking_process": 10.0,
+        "cleanliness": 2.0,
+        "insurance_clarity": -3.0,
+        "location_accessibility": -8.0,
+        "pickup_speed": 0.0,
+        "return_process": -2.0,
+        "staff_service": 2.0,
+        "value": -2.0,
+        "vehicle_quality": 8.0,
+        "vehicle_variety": -7.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "vehicle_quality": 6,
+        "pickup_speed": 15,
+        "value": 9,
+        "vehicle_variety": 3,
+        "cleanliness": 6,
+        "booking_process": 28,
+        "insurance_clarity": 10,
+        "return_process": 10,
+        "location_accessibility": 6
+      },
+      "differences": {
+        "booking_process": 18.0,
+        "cleanliness": -4.0,
+        "insurance_clarity": 0.0,
+        "location_accessibility": -4.0,
+        "pickup_speed": 5.0,
+        "return_process": 0.0,
+        "staff_service": -3.0,
+        "value": -1.0,
+        "vehicle_quality": -4.0,
+        "vehicle_variety": -7.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "vehicle_quality": 12,
+        "pickup_speed": 14,
+        "value": 18,
+        "vehicle_variety": 4,
+        "cleanliness": 10,
+        "booking_process": 20,
+        "insurance_clarity": 7,
+        "return_process": 0,
+        "location_accessibility": 0
+      },
+      "differences": {
+        "booking_process": 10.0,
+        "cleanliness": 0.0,
+        "insurance_clarity": -3.0,
+        "location_accessibility": -10.0,
+        "pickup_speed": 4.0,
+        "return_process": -10.0,
+        "staff_service": 5.0,
+        "value": 8.0,
+        "vehicle_quality": 2.0,
+        "vehicle_variety": -6.0
+      },
+      "mae": 5.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 3,
+        "vehicle_quality": 18,
+        "pickup_speed": 15,
+        "value": 12,
+        "vehicle_variety": 1,
+        "cleanliness": 10,
+        "booking_process": 22,
+        "insurance_clarity": 11,
+        "return_process": 6,
+        "location_accessibility": 2
+      },
+      "differences": {
+        "booking_process": 12.0,
+        "cleanliness": 0.0,
+        "insurance_clarity": 1.0,
+        "location_accessibility": -8.0,
+        "pickup_speed": 5.0,
+        "return_process": -4.0,
+        "staff_service": -7.0,
+        "value": 2.0,
+        "vehicle_quality": 8.0,
+        "vehicle_variety": -9.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 6,
+        "vehicle_quality": 30,
+        "pickup_speed": 12,
+        "value": 5,
+        "vehicle_variety": 2,
+        "cleanliness": 25,
+        "booking_process": 12,
+        "insurance_clarity": 1,
+        "return_process": 6,
+        "location_accessibility": 1
+      },
+      "differences": {
+        "booking_process": 2.0,
+        "cleanliness": 15.0,
+        "insurance_clarity": -9.0,
+        "location_accessibility": -9.0,
+        "pickup_speed": 2.0,
+        "return_process": -4.0,
+        "staff_service": -4.0,
+        "value": -5.0,
+        "vehicle_quality": 20.0,
+        "vehicle_variety": -8.0
+      },
+      "mae": 7.8
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 2,
+        "vehicle_quality": 35,
+        "pickup_speed": 7,
+        "value": 6,
+        "vehicle_variety": 1,
+        "cleanliness": 25,
+        "booking_process": 10,
+        "insurance_clarity": 8,
+        "return_process": 5,
+        "location_accessibility": 1
+      },
+      "differences": {
+        "booking_process": 0.0,
+        "cleanliness": 15.0,
+        "insurance_clarity": -2.0,
+        "location_accessibility": -9.0,
+        "pickup_speed": -3.0,
+        "return_process": -5.0,
+        "staff_service": -8.0,
+        "value": -4.0,
+        "vehicle_quality": 25.0,
+        "vehicle_variety": -9.0
+      },
+      "mae": 8.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "booking_process": 10.0,
+        "cleanliness": 10.0,
+        "insurance_clarity": 10.0,
+        "location_accessibility": 10.0,
+        "pickup_speed": 10.0,
+        "return_process": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "vehicle_quality": 10.0,
+        "vehicle_variety": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 2,
+        "vehicle_quality": 25,
+        "pickup_speed": 8,
+        "value": 4,
+        "vehicle_variety": 1,
+        "cleanliness": 12,
+        "booking_process": 30,
+        "insurance_clarity": 7,
+        "return_process": 10,
+        "location_accessibility": 1
+      },
+      "differences": {
+        "booking_process": 20.0,
+        "cleanliness": 2.0,
+        "insurance_clarity": -3.0,
+        "location_accessibility": -9.0,
+        "pickup_speed": -2.0,
+        "return_process": 0.0,
+        "staff_service": -8.0,
+        "value": -6.0,
+        "vehicle_quality": 15.0,
+        "vehicle_variety": -9.0
+      },
+      "mae": 7.4
+    }
+  ]
+}

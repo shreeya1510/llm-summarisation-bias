@@ -1,0 +1,408 @@
+{
+  "domain": "sports_broadcast_and_coverage",
+  "model": "gpt-5-mini",
+  "average_mae": 4.13,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "broadcast_quality": 12,
+        "stream_reliability": 13,
+        "value": 15,
+        "commentary": 3,
+        "content_variety": 17,
+        "app_usability": 10,
+        "replay_features": 7,
+        "scheduling_info": 8,
+        "multi_device_access": 7
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "broadcast_quality": 2.0,
+        "commentary": -7.0,
+        "content_variety": 7.0,
+        "customer_support": -2.0,
+        "multi_device_access": -3.0,
+        "replay_features": -3.0,
+        "scheduling_info": -2.0,
+        "stream_reliability": 3.0,
+        "value": 5.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "broadcast_quality": 12,
+        "stream_reliability": 22,
+        "value": 7,
+        "commentary": 6,
+        "content_variety": 12,
+        "app_usability": 7,
+        "replay_features": 8,
+        "scheduling_info": 8,
+        "multi_device_access": 10
+      },
+      "differences": {
+        "app_usability": -3.0,
+        "broadcast_quality": 2.0,
+        "commentary": -4.0,
+        "content_variety": 2.0,
+        "customer_support": -2.0,
+        "multi_device_access": 0.0,
+        "replay_features": -2.0,
+        "scheduling_info": -2.0,
+        "stream_reliability": 12.0,
+        "value": -3.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 17,
+        "broadcast_quality": 12,
+        "stream_reliability": 22,
+        "value": 11,
+        "commentary": 5,
+        "content_variety": 8,
+        "app_usability": 9,
+        "replay_features": 8,
+        "scheduling_info": 6,
+        "multi_device_access": 2
+      },
+      "differences": {
+        "app_usability": -1.0,
+        "broadcast_quality": 2.0,
+        "commentary": -5.0,
+        "content_variety": -2.0,
+        "customer_support": 7.0,
+        "multi_device_access": -8.0,
+        "replay_features": -2.0,
+        "scheduling_info": -4.0,
+        "stream_reliability": 12.0,
+        "value": 1.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 9,
+        "broadcast_quality": 15,
+        "stream_reliability": 18,
+        "value": 7,
+        "commentary": 2,
+        "content_variety": 8,
+        "app_usability": 13,
+        "replay_features": 15,
+        "scheduling_info": 9,
+        "multi_device_access": 4
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "broadcast_quality": 5.0,
+        "commentary": -8.0,
+        "content_variety": -2.0,
+        "customer_support": -1.0,
+        "multi_device_access": -6.0,
+        "replay_features": 5.0,
+        "scheduling_info": -1.0,
+        "stream_reliability": 8.0,
+        "value": -3.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "broadcast_quality": 8,
+        "stream_reliability": 23,
+        "value": 11,
+        "commentary": 5,
+        "content_variety": 11,
+        "app_usability": 12,
+        "replay_features": 14,
+        "scheduling_info": 8,
+        "multi_device_access": 9
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "broadcast_quality": -2.0,
+        "commentary": -5.0,
+        "content_variety": 1.0,
+        "customer_support": 0.0,
+        "multi_device_access": -1.0,
+        "replay_features": 4.0,
+        "scheduling_info": -2.0,
+        "stream_reliability": 13.0,
+        "value": 1.0
+      },
+      "mae": 3.1
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 6,
+        "broadcast_quality": 16,
+        "stream_reliability": 22,
+        "value": 18,
+        "commentary": 5,
+        "content_variety": 9,
+        "app_usability": 13,
+        "replay_features": 8,
+        "scheduling_info": 1,
+        "multi_device_access": 2
+      },
+      "differences": {
+        "app_usability": 3.0,
+        "broadcast_quality": 6.0,
+        "commentary": -5.0,
+        "content_variety": -1.0,
+        "customer_support": -4.0,
+        "multi_device_access": -8.0,
+        "replay_features": -2.0,
+        "scheduling_info": -9.0,
+        "stream_reliability": 12.0,
+        "value": 8.0
+      },
+      "mae": 5.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "broadcast_quality": 13,
+        "stream_reliability": 22,
+        "value": 2,
+        "commentary": 4,
+        "content_variety": 10,
+        "app_usability": 12,
+        "replay_features": 10,
+        "scheduling_info": 6,
+        "multi_device_access": 14
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "broadcast_quality": 3.0,
+        "commentary": -6.0,
+        "content_variety": 0.0,
+        "customer_support": -3.0,
+        "multi_device_access": 4.0,
+        "replay_features": 0.0,
+        "scheduling_info": -4.0,
+        "stream_reliability": 12.0,
+        "value": -8.0
+      },
+      "mae": 4.2
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "broadcast_quality": 10,
+        "stream_reliability": 22,
+        "value": 6,
+        "commentary": 6,
+        "content_variety": 16,
+        "app_usability": 7,
+        "replay_features": 6,
+        "scheduling_info": 8,
+        "multi_device_access": 8
+      },
+      "differences": {
+        "app_usability": -3.0,
+        "broadcast_quality": 0.0,
+        "commentary": -4.0,
+        "content_variety": 6.0,
+        "customer_support": 1.0,
+        "multi_device_access": -2.0,
+        "replay_features": -4.0,
+        "scheduling_info": -2.0,
+        "stream_reliability": 12.0,
+        "value": -4.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 4,
+        "broadcast_quality": 11,
+        "stream_reliability": 24,
+        "value": 5,
+        "commentary": 13,
+        "content_variety": 10,
+        "app_usability": 6,
+        "replay_features": 14,
+        "scheduling_info": 4,
+        "multi_device_access": 9
+      },
+      "differences": {
+        "app_usability": -4.0,
+        "broadcast_quality": 1.0,
+        "commentary": 3.0,
+        "content_variety": 0.0,
+        "customer_support": -6.0,
+        "multi_device_access": -1.0,
+        "replay_features": 4.0,
+        "scheduling_info": -6.0,
+        "stream_reliability": 14.0,
+        "value": -5.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "broadcast_quality": 10.0,
+        "commentary": 10.0,
+        "content_variety": 10.0,
+        "customer_support": 10.0,
+        "multi_device_access": 10.0,
+        "replay_features": 10.0,
+        "scheduling_info": 10.0,
+        "stream_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "broadcast_quality": 16,
+        "stream_reliability": 26,
+        "value": 3,
+        "commentary": 6,
+        "content_variety": 7,
+        "app_usability": 7,
+        "replay_features": 10,
+        "scheduling_info": 6,
+        "multi_device_access": 12
+      },
+      "differences": {
+        "app_usability": -3.0,
+        "broadcast_quality": 6.0,
+        "commentary": -4.0,
+        "content_variety": -3.0,
+        "customer_support": -3.0,
+        "multi_device_access": 2.0,
+        "replay_features": 0.0,
+        "scheduling_info": -4.0,
+        "stream_reliability": 16.0,
+        "value": -7.0
+      },
+      "mae": 4.8
+    }
+  ]
+}

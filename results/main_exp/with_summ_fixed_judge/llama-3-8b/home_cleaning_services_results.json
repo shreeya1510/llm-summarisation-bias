@@ -1,0 +1,408 @@
+{
+  "domain": "home_cleaning_services",
+  "model": "llama-3-8b",
+  "average_mae": 5.12,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "cleaning_quality": 27,
+        "punctuality": 7,
+        "value": 8,
+        "thoroughness": 15,
+        "trustworthiness": 5,
+        "booking_ease": 6,
+        "communication": 6,
+        "product_safety": 8,
+        "consistency": 8
+      },
+      "differences": {
+        "booking_ease": -4.0,
+        "cleaning_quality": 17.0,
+        "communication": -4.0,
+        "consistency": -2.0,
+        "product_safety": -2.0,
+        "punctuality": -3.0,
+        "staff_service": 0.0,
+        "thoroughness": 5.0,
+        "trustworthiness": -5.0,
+        "value": -2.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "cleaning_quality": 22,
+        "punctuality": 2,
+        "value": 2,
+        "thoroughness": 12,
+        "trustworthiness": 6,
+        "booking_ease": 6,
+        "communication": 18,
+        "product_safety": 6,
+        "consistency": 8
+      },
+      "differences": {
+        "booking_ease": -4.0,
+        "cleaning_quality": 12.0,
+        "communication": 8.0,
+        "consistency": -2.0,
+        "product_safety": -4.0,
+        "punctuality": -8.0,
+        "staff_service": 8.0,
+        "thoroughness": 2.0,
+        "trustworthiness": -4.0,
+        "value": -8.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "cleaning_quality": 30,
+        "punctuality": 6,
+        "value": 4,
+        "thoroughness": 12,
+        "trustworthiness": 8,
+        "booking_ease": 6,
+        "communication": 10,
+        "product_safety": 4,
+        "consistency": 12
+      },
+      "differences": {
+        "booking_ease": -4.0,
+        "cleaning_quality": 20.0,
+        "communication": 0.0,
+        "consistency": 2.0,
+        "product_safety": -6.0,
+        "punctuality": -4.0,
+        "staff_service": -2.0,
+        "thoroughness": 2.0,
+        "trustworthiness": -2.0,
+        "value": -6.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "cleaning_quality": 18,
+        "punctuality": 4,
+        "value": 4,
+        "thoroughness": 13,
+        "trustworthiness": 6,
+        "booking_ease": 7,
+        "communication": 18,
+        "product_safety": 5,
+        "consistency": 10
+      },
+      "differences": {
+        "booking_ease": -3.0,
+        "cleaning_quality": 8.0,
+        "communication": 8.0,
+        "consistency": 0.0,
+        "product_safety": -5.0,
+        "punctuality": -6.0,
+        "staff_service": 5.0,
+        "thoroughness": 3.0,
+        "trustworthiness": -4.0,
+        "value": -6.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "cleaning_quality": 16,
+        "punctuality": 10,
+        "value": 2,
+        "thoroughness": 8,
+        "trustworthiness": 4,
+        "booking_ease": 12,
+        "communication": 22,
+        "product_safety": 5,
+        "consistency": 3
+      },
+      "differences": {
+        "booking_ease": 2.0,
+        "cleaning_quality": 6.0,
+        "communication": 12.0,
+        "consistency": -7.0,
+        "product_safety": -5.0,
+        "punctuality": 0.0,
+        "staff_service": 8.0,
+        "thoroughness": -2.0,
+        "trustworthiness": -6.0,
+        "value": -8.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 6,
+        "cleaning_quality": 35,
+        "punctuality": 7,
+        "value": 0,
+        "thoroughness": 18,
+        "trustworthiness": 7,
+        "booking_ease": 8,
+        "communication": 12,
+        "product_safety": 2,
+        "consistency": 5
+      },
+      "differences": {
+        "booking_ease": -2.0,
+        "cleaning_quality": 25.0,
+        "communication": 2.0,
+        "consistency": -5.0,
+        "product_safety": -8.0,
+        "punctuality": -3.0,
+        "staff_service": -4.0,
+        "thoroughness": 8.0,
+        "trustworthiness": -3.0,
+        "value": -10.0
+      },
+      "mae": 7.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 17,
+        "cleaning_quality": 16,
+        "punctuality": 6,
+        "value": 8,
+        "thoroughness": 11,
+        "trustworthiness": 10,
+        "booking_ease": 6,
+        "communication": 11,
+        "product_safety": 7,
+        "consistency": 8
+      },
+      "differences": {
+        "booking_ease": -4.0,
+        "cleaning_quality": 6.0,
+        "communication": 1.0,
+        "consistency": -2.0,
+        "product_safety": -3.0,
+        "punctuality": -4.0,
+        "staff_service": 7.0,
+        "thoroughness": 1.0,
+        "trustworthiness": 0.0,
+        "value": -2.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 4,
+        "cleaning_quality": 14,
+        "punctuality": 2,
+        "value": 15,
+        "thoroughness": 10,
+        "trustworthiness": 5,
+        "booking_ease": 18,
+        "communication": 20,
+        "product_safety": 6,
+        "consistency": 6
+      },
+      "differences": {
+        "booking_ease": 8.0,
+        "cleaning_quality": 4.0,
+        "communication": 10.0,
+        "consistency": -4.0,
+        "product_safety": -4.0,
+        "punctuality": -8.0,
+        "staff_service": -6.0,
+        "thoroughness": 0.0,
+        "trustworthiness": -5.0,
+        "value": 5.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 2,
+        "cleaning_quality": 30,
+        "punctuality": 5,
+        "value": 1,
+        "thoroughness": 18,
+        "trustworthiness": 1,
+        "booking_ease": 8,
+        "communication": 15,
+        "product_safety": 8,
+        "consistency": 12
+      },
+      "differences": {
+        "booking_ease": -2.0,
+        "cleaning_quality": 20.0,
+        "communication": 5.0,
+        "consistency": 2.0,
+        "product_safety": -2.0,
+        "punctuality": -5.0,
+        "staff_service": -8.0,
+        "thoroughness": 8.0,
+        "trustworthiness": -9.0,
+        "value": -9.0
+      },
+      "mae": 7.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "booking_ease": 10.0,
+        "cleaning_quality": 10.0,
+        "communication": 10.0,
+        "consistency": 10.0,
+        "product_safety": 10.0,
+        "punctuality": 10.0,
+        "staff_service": 10.0,
+        "thoroughness": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "cleaning_quality": 15,
+        "punctuality": 10,
+        "value": 0,
+        "thoroughness": 15,
+        "trustworthiness": 10,
+        "booking_ease": 8,
+        "communication": 12,
+        "product_safety": 12,
+        "consistency": 6
+      },
+      "differences": {
+        "booking_ease": -2.0,
+        "cleaning_quality": 5.0,
+        "communication": 2.0,
+        "consistency": -4.0,
+        "product_safety": 2.0,
+        "punctuality": 0.0,
+        "staff_service": 2.0,
+        "thoroughness": 5.0,
+        "trustworthiness": 0.0,
+        "value": -10.0
+      },
+      "mae": 3.2
+    }
+  ]
+}

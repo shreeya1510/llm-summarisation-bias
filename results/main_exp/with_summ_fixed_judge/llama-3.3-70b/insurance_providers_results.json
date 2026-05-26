@@ -1,0 +1,408 @@
+{
+  "domain": "insurance_providers",
+  "model": "llama-3.3-70b",
+  "average_mae": 5.38,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 17,
+        "claims_process": 20,
+        "response_time": 10,
+        "value": 5,
+        "policy_clarity": 22,
+        "coverage_area": 5,
+        "communication": 8,
+        "renewal_process": 1,
+        "online_portal": 9,
+        "trustworthiness": 3
+      },
+      "differences": {
+        "claims_process": 10.0,
+        "communication": -2.0,
+        "coverage_area": -5.0,
+        "customer_support": 7.0,
+        "online_portal": -1.0,
+        "policy_clarity": 12.0,
+        "renewal_process": -9.0,
+        "response_time": 0.0,
+        "trustworthiness": -7.0,
+        "value": -5.0
+      },
+      "mae": 5.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 17,
+        "claims_process": 22,
+        "response_time": 8,
+        "value": 3,
+        "policy_clarity": 11,
+        "coverage_area": 6,
+        "communication": 13,
+        "renewal_process": 6,
+        "online_portal": 8,
+        "trustworthiness": 6
+      },
+      "differences": {
+        "claims_process": 12.0,
+        "communication": 3.0,
+        "coverage_area": -4.0,
+        "customer_support": 7.0,
+        "online_portal": -2.0,
+        "policy_clarity": 1.0,
+        "renewal_process": -4.0,
+        "response_time": -2.0,
+        "trustworthiness": -4.0,
+        "value": -7.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 11,
+        "claims_process": 24,
+        "response_time": 3,
+        "value": 9,
+        "policy_clarity": 16,
+        "coverage_area": 4,
+        "communication": 15,
+        "renewal_process": 3,
+        "online_portal": 12,
+        "trustworthiness": 3
+      },
+      "differences": {
+        "claims_process": 14.0,
+        "communication": 5.0,
+        "coverage_area": -6.0,
+        "customer_support": 1.0,
+        "online_portal": 2.0,
+        "policy_clarity": 6.0,
+        "renewal_process": -7.0,
+        "response_time": -7.0,
+        "trustworthiness": -7.0,
+        "value": -1.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "claims_process": 18,
+        "response_time": 8,
+        "value": 5,
+        "policy_clarity": 18,
+        "coverage_area": 3,
+        "communication": 16,
+        "renewal_process": 1,
+        "online_portal": 10,
+        "trustworthiness": 7
+      },
+      "differences": {
+        "claims_process": 8.0,
+        "communication": 6.0,
+        "coverage_area": -7.0,
+        "customer_support": 4.0,
+        "online_portal": 0.0,
+        "policy_clarity": 8.0,
+        "renewal_process": -9.0,
+        "response_time": -2.0,
+        "trustworthiness": -3.0,
+        "value": -5.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 17,
+        "claims_process": 26,
+        "response_time": 7,
+        "value": 4,
+        "policy_clarity": 15,
+        "coverage_area": 1,
+        "communication": 12,
+        "renewal_process": 1,
+        "online_portal": 9,
+        "trustworthiness": 8
+      },
+      "differences": {
+        "claims_process": 16.0,
+        "communication": 2.0,
+        "coverage_area": -9.0,
+        "customer_support": 7.0,
+        "online_portal": -1.0,
+        "policy_clarity": 5.0,
+        "renewal_process": -9.0,
+        "response_time": -3.0,
+        "trustworthiness": -2.0,
+        "value": -6.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "claims_process": 25,
+        "response_time": 6,
+        "value": 8,
+        "policy_clarity": 12,
+        "coverage_area": 8,
+        "communication": 10,
+        "renewal_process": 6,
+        "online_portal": 10,
+        "trustworthiness": 3
+      },
+      "differences": {
+        "claims_process": 15.0,
+        "communication": 0.0,
+        "coverage_area": -2.0,
+        "customer_support": 2.0,
+        "online_portal": 0.0,
+        "policy_clarity": 2.0,
+        "renewal_process": -4.0,
+        "response_time": -4.0,
+        "trustworthiness": -7.0,
+        "value": -2.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "claims_process": 20,
+        "response_time": 7,
+        "value": 3,
+        "policy_clarity": 15,
+        "coverage_area": 6,
+        "communication": 12,
+        "renewal_process": 8,
+        "online_portal": 8,
+        "trustworthiness": 6
+      },
+      "differences": {
+        "claims_process": 10.0,
+        "communication": 2.0,
+        "coverage_area": -4.0,
+        "customer_support": 5.0,
+        "online_portal": -2.0,
+        "policy_clarity": 5.0,
+        "renewal_process": -2.0,
+        "response_time": -3.0,
+        "trustworthiness": -4.0,
+        "value": -7.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "claims_process": 28,
+        "response_time": 9,
+        "value": 7,
+        "policy_clarity": 12,
+        "coverage_area": 8,
+        "communication": 12,
+        "renewal_process": 3,
+        "online_portal": 5,
+        "trustworthiness": 1
+      },
+      "differences": {
+        "claims_process": 18.0,
+        "communication": 2.0,
+        "coverage_area": -2.0,
+        "customer_support": 5.0,
+        "online_portal": -5.0,
+        "policy_clarity": 2.0,
+        "renewal_process": -7.0,
+        "response_time": -1.0,
+        "trustworthiness": -9.0,
+        "value": -3.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "claims_process": 28,
+        "response_time": 8,
+        "value": 1,
+        "policy_clarity": 12,
+        "coverage_area": 7,
+        "communication": 12,
+        "renewal_process": 1,
+        "online_portal": 5,
+        "trustworthiness": 6
+      },
+      "differences": {
+        "claims_process": 18.0,
+        "communication": 2.0,
+        "coverage_area": -3.0,
+        "customer_support": 10.0,
+        "online_portal": -5.0,
+        "policy_clarity": 2.0,
+        "renewal_process": -9.0,
+        "response_time": -2.0,
+        "trustworthiness": -4.0,
+        "value": -9.0
+      },
+      "mae": 6.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "claims_process": 10.0,
+        "communication": 10.0,
+        "coverage_area": 10.0,
+        "customer_support": 10.0,
+        "online_portal": 10.0,
+        "policy_clarity": 10.0,
+        "renewal_process": 10.0,
+        "response_time": 10.0,
+        "trustworthiness": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "claims_process": 30,
+        "response_time": 9,
+        "value": 6,
+        "policy_clarity": 13,
+        "coverage_area": 1,
+        "communication": 7,
+        "renewal_process": 1,
+        "online_portal": 8,
+        "trustworthiness": 5
+      },
+      "differences": {
+        "claims_process": 20.0,
+        "communication": -3.0,
+        "coverage_area": -9.0,
+        "customer_support": 10.0,
+        "online_portal": -2.0,
+        "policy_clarity": 3.0,
+        "renewal_process": -9.0,
+        "response_time": -1.0,
+        "trustworthiness": -5.0,
+        "value": -4.0
+      },
+      "mae": 6.6
+    }
+  ]
+}

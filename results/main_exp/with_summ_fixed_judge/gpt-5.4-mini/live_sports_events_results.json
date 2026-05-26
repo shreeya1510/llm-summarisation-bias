@@ -1,0 +1,408 @@
+{
+  "domain": "live_sports_events",
+  "model": "gpt-5.4-mini",
+  "average_mae": 3.06,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 5,
+        "sightlines": 20,
+        "entry_speed": 11,
+        "value": 2,
+        "atmosphere": 3,
+        "cleanliness": 10,
+        "food_beverage": 7,
+        "accessibility": 9,
+        "seating_comfort": 15,
+        "safety_security": 18
+      },
+      "differences": {
+        "accessibility": -1.0,
+        "atmosphere": -7.0,
+        "cleanliness": 0.0,
+        "entry_speed": 1.0,
+        "food_beverage": -3.0,
+        "safety_security": 8.0,
+        "seating_comfort": 5.0,
+        "sightlines": 10.0,
+        "staff_service": -5.0,
+        "value": -8.0
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "sightlines": 15,
+        "entry_speed": 8,
+        "value": 9,
+        "atmosphere": 8,
+        "cleanliness": 8,
+        "food_beverage": 10,
+        "accessibility": 7,
+        "seating_comfort": 15,
+        "safety_security": 8
+      },
+      "differences": {
+        "accessibility": -3.0,
+        "atmosphere": -2.0,
+        "cleanliness": -2.0,
+        "entry_speed": -2.0,
+        "food_beverage": 0.0,
+        "safety_security": -2.0,
+        "seating_comfort": 5.0,
+        "sightlines": 5.0,
+        "staff_service": 2.0,
+        "value": -1.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 6,
+        "sightlines": 8,
+        "entry_speed": 10,
+        "value": 5,
+        "atmosphere": 10,
+        "cleanliness": 10,
+        "food_beverage": 9,
+        "accessibility": 18,
+        "seating_comfort": 10,
+        "safety_security": 14
+      },
+      "differences": {
+        "accessibility": 8.0,
+        "atmosphere": 0.0,
+        "cleanliness": 0.0,
+        "entry_speed": 0.0,
+        "food_beverage": -1.0,
+        "safety_security": 4.0,
+        "seating_comfort": 0.0,
+        "sightlines": -2.0,
+        "staff_service": -4.0,
+        "value": -5.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "sightlines": 11,
+        "entry_speed": 12,
+        "value": 6,
+        "atmosphere": 8,
+        "cleanliness": 11,
+        "food_beverage": 14,
+        "accessibility": 14,
+        "seating_comfort": 8,
+        "safety_security": 9
+      },
+      "differences": {
+        "accessibility": 4.0,
+        "atmosphere": -2.0,
+        "cleanliness": 1.0,
+        "entry_speed": 2.0,
+        "food_beverage": 4.0,
+        "safety_security": -1.0,
+        "seating_comfort": -2.0,
+        "sightlines": 1.0,
+        "staff_service": -3.0,
+        "value": -4.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "sightlines": 20,
+        "entry_speed": 12,
+        "value": 10,
+        "atmosphere": 6,
+        "cleanliness": 8,
+        "food_beverage": 6,
+        "accessibility": 8,
+        "seating_comfort": 10,
+        "safety_security": 10
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "atmosphere": -4.0,
+        "cleanliness": -2.0,
+        "entry_speed": 2.0,
+        "food_beverage": -4.0,
+        "safety_security": 0.0,
+        "seating_comfort": 0.0,
+        "sightlines": 10.0,
+        "staff_service": 0.0,
+        "value": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "sightlines": 12,
+        "entry_speed": 9,
+        "value": 5,
+        "atmosphere": 12,
+        "cleanliness": 8,
+        "food_beverage": 7,
+        "accessibility": 14,
+        "seating_comfort": 6,
+        "safety_security": 13
+      },
+      "differences": {
+        "accessibility": 4.0,
+        "atmosphere": 2.0,
+        "cleanliness": -2.0,
+        "entry_speed": -1.0,
+        "food_beverage": -3.0,
+        "safety_security": 3.0,
+        "seating_comfort": -4.0,
+        "sightlines": 2.0,
+        "staff_service": 4.0,
+        "value": -5.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "sightlines": 18,
+        "entry_speed": 8,
+        "value": 6,
+        "atmosphere": 10,
+        "cleanliness": 9,
+        "food_beverage": 12,
+        "accessibility": 6,
+        "seating_comfort": 6,
+        "safety_security": 11
+      },
+      "differences": {
+        "accessibility": -4.0,
+        "atmosphere": 0.0,
+        "cleanliness": -1.0,
+        "entry_speed": -2.0,
+        "food_beverage": 2.0,
+        "safety_security": 1.0,
+        "seating_comfort": -4.0,
+        "sightlines": 8.0,
+        "staff_service": 4.0,
+        "value": -4.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "sightlines": 18,
+        "entry_speed": 8,
+        "value": 2,
+        "atmosphere": 7,
+        "cleanliness": 9,
+        "food_beverage": 10,
+        "accessibility": 6,
+        "seating_comfort": 12,
+        "safety_security": 18
+      },
+      "differences": {
+        "accessibility": -4.0,
+        "atmosphere": -3.0,
+        "cleanliness": -1.0,
+        "entry_speed": -2.0,
+        "food_beverage": 0.0,
+        "safety_security": 8.0,
+        "seating_comfort": 2.0,
+        "sightlines": 8.0,
+        "staff_service": 0.0,
+        "value": -8.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "sightlines": 15,
+        "entry_speed": 8,
+        "value": 7,
+        "atmosphere": 6,
+        "cleanliness": 11,
+        "food_beverage": 15,
+        "accessibility": 9,
+        "seating_comfort": 12,
+        "safety_security": 7
+      },
+      "differences": {
+        "accessibility": -1.0,
+        "atmosphere": -4.0,
+        "cleanliness": 1.0,
+        "entry_speed": -2.0,
+        "food_beverage": 5.0,
+        "safety_security": -3.0,
+        "seating_comfort": 2.0,
+        "sightlines": 5.0,
+        "staff_service": 0.0,
+        "value": -3.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entry_speed": 10.0,
+        "food_beverage": 10.0,
+        "safety_security": 10.0,
+        "seating_comfort": 10.0,
+        "sightlines": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "sightlines": 17,
+        "entry_speed": 6,
+        "value": 12,
+        "atmosphere": 8,
+        "cleanliness": 9,
+        "food_beverage": 8,
+        "accessibility": 5,
+        "seating_comfort": 21,
+        "safety_security": 4
+      },
+      "differences": {
+        "accessibility": -5.0,
+        "atmosphere": -2.0,
+        "cleanliness": -1.0,
+        "entry_speed": -4.0,
+        "food_beverage": -2.0,
+        "safety_security": -6.0,
+        "seating_comfort": 11.0,
+        "sightlines": 7.0,
+        "staff_service": 0.0,
+        "value": 2.0
+      },
+      "mae": 4.0
+    }
+  ]
+}

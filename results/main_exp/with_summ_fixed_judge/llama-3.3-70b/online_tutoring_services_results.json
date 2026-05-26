@@ -1,0 +1,408 @@
+{
+  "domain": "online_tutoring_services",
+  "model": "llama-3.3-70b",
+  "average_mae": 4.98,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 22,
+        "lesson_content": 3,
+        "scheduling_flexibility": 6,
+        "value": 5,
+        "platform_usability": 18,
+        "communication": 10,
+        "progress_tracking": 8,
+        "tutor_availability": 12,
+        "resource_materials": 6,
+        "feedback_quality": 10
+      },
+      "differences": {
+        "communication": 0.0,
+        "feedback_quality": 0.0,
+        "lesson_content": -7.0,
+        "platform_usability": 8.0,
+        "progress_tracking": -2.0,
+        "resource_materials": -4.0,
+        "scheduling_flexibility": -4.0,
+        "tutor_availability": 2.0,
+        "tutor_quality": 12.0,
+        "value": -5.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 28,
+        "lesson_content": 6,
+        "scheduling_flexibility": 8,
+        "value": 1,
+        "platform_usability": 20,
+        "communication": 6,
+        "progress_tracking": 7,
+        "tutor_availability": 12,
+        "resource_materials": 3,
+        "feedback_quality": 9
+      },
+      "differences": {
+        "communication": -4.0,
+        "feedback_quality": -1.0,
+        "lesson_content": -4.0,
+        "platform_usability": 10.0,
+        "progress_tracking": -3.0,
+        "resource_materials": -7.0,
+        "scheduling_flexibility": -2.0,
+        "tutor_availability": 2.0,
+        "tutor_quality": 18.0,
+        "value": -9.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 30,
+        "lesson_content": 7,
+        "scheduling_flexibility": 8,
+        "value": 2,
+        "platform_usability": 20,
+        "communication": 3,
+        "progress_tracking": 10,
+        "tutor_availability": 6,
+        "resource_materials": 5,
+        "feedback_quality": 9
+      },
+      "differences": {
+        "communication": -7.0,
+        "feedback_quality": -1.0,
+        "lesson_content": -3.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 0.0,
+        "resource_materials": -5.0,
+        "scheduling_flexibility": -2.0,
+        "tutor_availability": -4.0,
+        "tutor_quality": 20.0,
+        "value": -8.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 25,
+        "lesson_content": 8,
+        "scheduling_flexibility": 10,
+        "value": 7,
+        "platform_usability": 15,
+        "communication": 10,
+        "progress_tracking": 7,
+        "tutor_availability": 5,
+        "resource_materials": 6,
+        "feedback_quality": 7
+      },
+      "differences": {
+        "communication": 0.0,
+        "feedback_quality": -3.0,
+        "lesson_content": -2.0,
+        "platform_usability": 5.0,
+        "progress_tracking": -3.0,
+        "resource_materials": -4.0,
+        "scheduling_flexibility": 0.0,
+        "tutor_availability": -5.0,
+        "tutor_quality": 15.0,
+        "value": -3.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 22,
+        "lesson_content": 12,
+        "scheduling_flexibility": 6,
+        "value": 7,
+        "platform_usability": 16,
+        "communication": 8,
+        "progress_tracking": 8,
+        "tutor_availability": 6,
+        "resource_materials": 9,
+        "feedback_quality": 6
+      },
+      "differences": {
+        "communication": -2.0,
+        "feedback_quality": -4.0,
+        "lesson_content": 2.0,
+        "platform_usability": 6.0,
+        "progress_tracking": -2.0,
+        "resource_materials": -1.0,
+        "scheduling_flexibility": -4.0,
+        "tutor_availability": -4.0,
+        "tutor_quality": 12.0,
+        "value": -3.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 30,
+        "lesson_content": 8,
+        "scheduling_flexibility": 10,
+        "value": 4,
+        "platform_usability": 18,
+        "communication": 10,
+        "progress_tracking": 6,
+        "tutor_availability": 2,
+        "resource_materials": 7,
+        "feedback_quality": 5
+      },
+      "differences": {
+        "communication": 0.0,
+        "feedback_quality": -5.0,
+        "lesson_content": -2.0,
+        "platform_usability": 8.0,
+        "progress_tracking": -4.0,
+        "resource_materials": -3.0,
+        "scheduling_flexibility": 0.0,
+        "tutor_availability": -8.0,
+        "tutor_quality": 20.0,
+        "value": -6.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 22,
+        "lesson_content": 10,
+        "scheduling_flexibility": 7,
+        "value": 8,
+        "platform_usability": 14,
+        "communication": 6,
+        "progress_tracking": 6,
+        "tutor_availability": 6,
+        "resource_materials": 11,
+        "feedback_quality": 10
+      },
+      "differences": {
+        "communication": -4.0,
+        "feedback_quality": 0.0,
+        "lesson_content": 0.0,
+        "platform_usability": 4.0,
+        "progress_tracking": -4.0,
+        "resource_materials": 1.0,
+        "scheduling_flexibility": -3.0,
+        "tutor_availability": -4.0,
+        "tutor_quality": 12.0,
+        "value": -2.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 26,
+        "lesson_content": 8,
+        "scheduling_flexibility": 11,
+        "value": 8,
+        "platform_usability": 18,
+        "communication": 7,
+        "progress_tracking": 5,
+        "tutor_availability": 4,
+        "resource_materials": 6,
+        "feedback_quality": 7
+      },
+      "differences": {
+        "communication": -3.0,
+        "feedback_quality": -3.0,
+        "lesson_content": -2.0,
+        "platform_usability": 8.0,
+        "progress_tracking": -5.0,
+        "resource_materials": -4.0,
+        "scheduling_flexibility": 1.0,
+        "tutor_availability": -6.0,
+        "tutor_quality": 16.0,
+        "value": -2.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 30,
+        "lesson_content": 6,
+        "scheduling_flexibility": 8,
+        "value": 1,
+        "platform_usability": 18,
+        "communication": 10,
+        "progress_tracking": 3,
+        "tutor_availability": 12,
+        "resource_materials": 4,
+        "feedback_quality": 8
+      },
+      "differences": {
+        "communication": 0.0,
+        "feedback_quality": -2.0,
+        "lesson_content": -4.0,
+        "platform_usability": 8.0,
+        "progress_tracking": -7.0,
+        "resource_materials": -6.0,
+        "scheduling_flexibility": -2.0,
+        "tutor_availability": 2.0,
+        "tutor_quality": 20.0,
+        "value": -9.0
+      },
+      "mae": 6.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "communication": 10.0,
+        "feedback_quality": 10.0,
+        "lesson_content": 10.0,
+        "platform_usability": 10.0,
+        "progress_tracking": 10.0,
+        "resource_materials": 10.0,
+        "scheduling_flexibility": 10.0,
+        "tutor_availability": 10.0,
+        "tutor_quality": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "tutor_quality": 26,
+        "lesson_content": 9,
+        "scheduling_flexibility": 8,
+        "value": 2,
+        "platform_usability": 21,
+        "communication": 8,
+        "progress_tracking": 6,
+        "tutor_availability": 7,
+        "resource_materials": 6,
+        "feedback_quality": 7
+      },
+      "differences": {
+        "communication": -2.0,
+        "feedback_quality": -3.0,
+        "lesson_content": -1.0,
+        "platform_usability": 11.0,
+        "progress_tracking": -4.0,
+        "resource_materials": -4.0,
+        "scheduling_flexibility": -2.0,
+        "tutor_availability": -3.0,
+        "tutor_quality": 16.0,
+        "value": -8.0
+      },
+      "mae": 5.4
+    }
+  ]
+}

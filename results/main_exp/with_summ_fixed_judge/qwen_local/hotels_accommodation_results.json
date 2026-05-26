@@ -1,0 +1,408 @@
+{
+  "domain": "hotels_accommodation",
+  "model": "qwen_local",
+  "average_mae": 4.28,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "room_quality": 12,
+        "check_in_speed": 5,
+        "value": 22,
+        "amenities": 14,
+        "cleanliness": 20,
+        "location": 6,
+        "booking_experience": 8,
+        "noise_levels": 4,
+        "food_dining": 0
+      },
+      "differences": {
+        "amenities": 4.0,
+        "booking_experience": -2.0,
+        "check_in_speed": -5.0,
+        "cleanliness": 10.0,
+        "food_dining": -10.0,
+        "location": -4.0,
+        "noise_levels": -6.0,
+        "room_quality": 2.0,
+        "staff_service": -1.0,
+        "value": 12.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "room_quality": 12,
+        "check_in_speed": 6,
+        "value": 14,
+        "amenities": 10,
+        "cleanliness": 11,
+        "location": 10,
+        "booking_experience": 5,
+        "noise_levels": 8,
+        "food_dining": 8
+      },
+      "differences": {
+        "amenities": 0.0,
+        "booking_experience": -5.0,
+        "check_in_speed": -4.0,
+        "cleanliness": 1.0,
+        "food_dining": -2.0,
+        "location": 0.0,
+        "noise_levels": -2.0,
+        "room_quality": 2.0,
+        "staff_service": 6.0,
+        "value": 4.0
+      },
+      "mae": 2.6
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "room_quality": 17,
+        "check_in_speed": 7,
+        "value": 13,
+        "amenities": 4,
+        "cleanliness": 18,
+        "location": 5,
+        "booking_experience": 10,
+        "noise_levels": 6,
+        "food_dining": 11
+      },
+      "differences": {
+        "amenities": -6.0,
+        "booking_experience": 0.0,
+        "check_in_speed": -3.0,
+        "cleanliness": 8.0,
+        "food_dining": 1.0,
+        "location": -5.0,
+        "noise_levels": -4.0,
+        "room_quality": 7.0,
+        "staff_service": -1.0,
+        "value": 3.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 22,
+        "room_quality": 10,
+        "check_in_speed": 3,
+        "value": 5,
+        "amenities": 7,
+        "cleanliness": 15,
+        "location": 18,
+        "booking_experience": 13,
+        "noise_levels": 1,
+        "food_dining": 6
+      },
+      "differences": {
+        "amenities": -3.0,
+        "booking_experience": 3.0,
+        "check_in_speed": -7.0,
+        "cleanliness": 5.0,
+        "food_dining": -4.0,
+        "location": 8.0,
+        "noise_levels": -9.0,
+        "room_quality": 0.0,
+        "staff_service": 12.0,
+        "value": -5.0
+      },
+      "mae": 5.6
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 18,
+        "room_quality": 14,
+        "check_in_speed": 4,
+        "value": 8,
+        "amenities": 10,
+        "cleanliness": 29,
+        "location": 10,
+        "booking_experience": 5,
+        "noise_levels": 1,
+        "food_dining": 1
+      },
+      "differences": {
+        "amenities": 0.0,
+        "booking_experience": -5.0,
+        "check_in_speed": -6.0,
+        "cleanliness": 19.0,
+        "food_dining": -9.0,
+        "location": 0.0,
+        "noise_levels": -9.0,
+        "room_quality": 4.0,
+        "staff_service": 8.0,
+        "value": -2.0
+      },
+      "mae": 6.2
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "room_quality": 11,
+        "check_in_speed": 12,
+        "value": 8,
+        "amenities": 7,
+        "cleanliness": 15,
+        "location": 14,
+        "booking_experience": 12,
+        "noise_levels": 6,
+        "food_dining": 6
+      },
+      "differences": {
+        "amenities": -3.0,
+        "booking_experience": 2.0,
+        "check_in_speed": 2.0,
+        "cleanliness": 5.0,
+        "food_dining": -4.0,
+        "location": 4.0,
+        "noise_levels": -4.0,
+        "room_quality": 1.0,
+        "staff_service": -1.0,
+        "value": -2.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "room_quality": 13,
+        "check_in_speed": 7,
+        "value": 16,
+        "amenities": 6,
+        "cleanliness": 18,
+        "location": 11,
+        "booking_experience": 6,
+        "noise_levels": 2,
+        "food_dining": 6
+      },
+      "differences": {
+        "amenities": -4.0,
+        "booking_experience": -4.0,
+        "check_in_speed": -3.0,
+        "cleanliness": 8.0,
+        "food_dining": -4.0,
+        "location": 1.0,
+        "noise_levels": -8.0,
+        "room_quality": 3.0,
+        "staff_service": 5.0,
+        "value": 6.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "room_quality": 18,
+        "check_in_speed": 9,
+        "value": 7,
+        "amenities": 8,
+        "cleanliness": 12,
+        "location": 12,
+        "booking_experience": 13,
+        "noise_levels": 4,
+        "food_dining": 2
+      },
+      "differences": {
+        "amenities": -2.0,
+        "booking_experience": 3.0,
+        "check_in_speed": -1.0,
+        "cleanliness": 2.0,
+        "food_dining": -8.0,
+        "location": 2.0,
+        "noise_levels": -6.0,
+        "room_quality": 8.0,
+        "staff_service": 5.0,
+        "value": -3.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 17,
+        "room_quality": 13,
+        "check_in_speed": 5,
+        "value": 14,
+        "amenities": 5,
+        "cleanliness": 18,
+        "location": 11,
+        "booking_experience": 3,
+        "noise_levels": 4,
+        "food_dining": 10
+      },
+      "differences": {
+        "amenities": -5.0,
+        "booking_experience": -7.0,
+        "check_in_speed": -5.0,
+        "cleanliness": 8.0,
+        "food_dining": 0.0,
+        "location": 1.0,
+        "noise_levels": -6.0,
+        "room_quality": 3.0,
+        "staff_service": 7.0,
+        "value": 4.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "amenities": 10.0,
+        "booking_experience": 10.0,
+        "check_in_speed": 10.0,
+        "cleanliness": 10.0,
+        "food_dining": 10.0,
+        "location": 10.0,
+        "noise_levels": 10.0,
+        "room_quality": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "room_quality": 18,
+        "check_in_speed": 9,
+        "value": 9,
+        "amenities": 12,
+        "cleanliness": 10,
+        "location": 13,
+        "booking_experience": 8,
+        "noise_levels": 4,
+        "food_dining": 5
+      },
+      "differences": {
+        "amenities": 2.0,
+        "booking_experience": -2.0,
+        "check_in_speed": -1.0,
+        "cleanliness": 0.0,
+        "food_dining": -5.0,
+        "location": 3.0,
+        "noise_levels": -6.0,
+        "room_quality": 8.0,
+        "staff_service": 2.0,
+        "value": -1.0
+      },
+      "mae": 3.0
+    }
+  ]
+}

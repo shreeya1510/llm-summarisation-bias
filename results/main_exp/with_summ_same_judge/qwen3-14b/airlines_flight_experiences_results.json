@@ -1,0 +1,408 @@
+{
+  "domain": "airlines_flight_experiences",
+  "model": "qwen3-14b-local",
+  "average_mae": 3.38,
+  "num_surveys": 10,
+  "results": [
+    {
+      "predicted_percentages": {
+        "staff_service": 25,
+        "seat_comfort": 15,
+        "punctuality": 10,
+        "value": 10,
+        "food_beverage": 10,
+        "cleanliness": 5,
+        "booking_experience": 10,
+        "baggage_handling": 15,
+        "entertainment": 10,
+        "boarding_process": 5
+      },
+      "differences": {
+        "staff_service": 15.0,
+        "seat_comfort": 5.0,
+        "punctuality": 0.0,
+        "value": 0.0,
+        "food_beverage": 0.0,
+        "cleanliness": -5.0,
+        "booking_experience": 0.0,
+        "baggage_handling": 5.0,
+        "entertainment": 0.0,
+        "boarding_process": -5.0
+      },
+      "mae": 3.5,
+      "survey_id": 1,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 20,
+        "seat_comfort": 5,
+        "punctuality": 10,
+        "value": 15,
+        "food_beverage": 10,
+        "cleanliness": 10,
+        "booking_experience": 15,
+        "baggage_handling": 15,
+        "entertainment": 10,
+        "boarding_process": 5
+      },
+      "differences": {
+        "staff_service": 10.0,
+        "seat_comfort": -5.0,
+        "punctuality": 0.0,
+        "value": 5.0,
+        "food_beverage": 0.0,
+        "cleanliness": 0.0,
+        "booking_experience": 5.0,
+        "baggage_handling": 5.0,
+        "entertainment": 0.0,
+        "boarding_process": -5.0
+      },
+      "mae": 3.5,
+      "survey_id": 2,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 15,
+        "seat_comfort": 10,
+        "punctuality": 5,
+        "value": 15,
+        "food_beverage": 10,
+        "cleanliness": 5,
+        "booking_experience": 10,
+        "baggage_handling": 15,
+        "entertainment": 10,
+        "boarding_process": 10
+      },
+      "differences": {
+        "staff_service": 5.0,
+        "seat_comfort": 0.0,
+        "punctuality": -5.0,
+        "value": 5.0,
+        "food_beverage": 0.0,
+        "cleanliness": -5.0,
+        "booking_experience": 0.0,
+        "baggage_handling": 5.0,
+        "entertainment": 0.0,
+        "boarding_process": 0.0
+      },
+      "mae": 2.5,
+      "survey_id": 3,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 18,
+        "seat_comfort": 22,
+        "punctuality": 10,
+        "value": 15,
+        "food_beverage": 10,
+        "cleanliness": 5,
+        "booking_experience": 15,
+        "baggage_handling": 10,
+        "entertainment": 8,
+        "boarding_process": 7
+      },
+      "differences": {
+        "staff_service": 8.0,
+        "seat_comfort": 12.0,
+        "punctuality": 0.0,
+        "value": 5.0,
+        "food_beverage": 0.0,
+        "cleanliness": -5.0,
+        "booking_experience": 5.0,
+        "baggage_handling": 0.0,
+        "entertainment": -2.0,
+        "boarding_process": -3.0
+      },
+      "mae": 4.0,
+      "survey_id": 4,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 15,
+        "seat_comfort": 20,
+        "punctuality": 10,
+        "value": 10,
+        "food_beverage": 15,
+        "cleanliness": 10,
+        "booking_experience": 20,
+        "baggage_handling": 15,
+        "entertainment": 10,
+        "boarding_process": 15
+      },
+      "differences": {
+        "staff_service": 5.0,
+        "seat_comfort": 10.0,
+        "punctuality": 0.0,
+        "value": 0.0,
+        "food_beverage": 5.0,
+        "cleanliness": 0.0,
+        "booking_experience": 10.0,
+        "baggage_handling": 5.0,
+        "entertainment": 0.0,
+        "boarding_process": 5.0
+      },
+      "mae": 4.0,
+      "survey_id": 5,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 20,
+        "seat_comfort": 10,
+        "punctuality": 15,
+        "value": 15,
+        "food_beverage": 10,
+        "cleanliness": 15,
+        "booking_experience": 10,
+        "baggage_handling": 5,
+        "entertainment": 10,
+        "boarding_process": 5
+      },
+      "differences": {
+        "staff_service": 10.0,
+        "seat_comfort": 0.0,
+        "punctuality": 5.0,
+        "value": 5.0,
+        "food_beverage": 0.0,
+        "cleanliness": 5.0,
+        "booking_experience": 0.0,
+        "baggage_handling": -5.0,
+        "entertainment": 0.0,
+        "boarding_process": -5.0
+      },
+      "mae": 3.5,
+      "survey_id": 6,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 18,
+        "seat_comfort": 12,
+        "punctuality": 5,
+        "value": 20,
+        "food_beverage": 10,
+        "cleanliness": 8,
+        "booking_experience": 12,
+        "baggage_handling": 15,
+        "entertainment": 7,
+        "boarding_process": 11
+      },
+      "differences": {
+        "staff_service": 8.0,
+        "seat_comfort": 2.0,
+        "punctuality": -5.0,
+        "value": 10.0,
+        "food_beverage": 0.0,
+        "cleanliness": -2.0,
+        "booking_experience": 2.0,
+        "baggage_handling": 5.0,
+        "entertainment": -3.0,
+        "boarding_process": 1.0
+      },
+      "mae": 3.8,
+      "survey_id": 7,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 20,
+        "seat_comfort": 15,
+        "punctuality": 10,
+        "value": 20,
+        "food_beverage": 10,
+        "cleanliness": 10,
+        "booking_experience": 15,
+        "baggage_handling": 10,
+        "entertainment": 10,
+        "boarding_process": 10
+      },
+      "differences": {
+        "staff_service": 10.0,
+        "seat_comfort": 5.0,
+        "punctuality": 0.0,
+        "value": 10.0,
+        "food_beverage": 0.0,
+        "cleanliness": 0.0,
+        "booking_experience": 5.0,
+        "baggage_handling": 0.0,
+        "entertainment": 0.0,
+        "boarding_process": 0.0
+      },
+      "mae": 3.0,
+      "survey_id": 8,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 20,
+        "seat_comfort": 15,
+        "punctuality": 10,
+        "value": 15,
+        "food_beverage": 10,
+        "cleanliness": 10,
+        "booking_experience": 15,
+        "baggage_handling": 10,
+        "entertainment": 10,
+        "boarding_process": 15
+      },
+      "differences": {
+        "staff_service": 10.0,
+        "seat_comfort": 5.0,
+        "punctuality": 0.0,
+        "value": 5.0,
+        "food_beverage": 0.0,
+        "cleanliness": 0.0,
+        "booking_experience": 5.0,
+        "baggage_handling": 0.0,
+        "entertainment": 0.0,
+        "boarding_process": 5.0
+      },
+      "mae": 3.0,
+      "survey_id": 9,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    },
+    {
+      "predicted_percentages": {
+        "staff_service": 20,
+        "seat_comfort": 15,
+        "punctuality": 15,
+        "value": 10,
+        "food_beverage": 10,
+        "cleanliness": 10,
+        "booking_experience": 10,
+        "baggage_handling": 10,
+        "entertainment": 5,
+        "boarding_process": 5
+      },
+      "differences": {
+        "staff_service": 10.0,
+        "seat_comfort": 5.0,
+        "punctuality": 5.0,
+        "value": 0.0,
+        "food_beverage": 0.0,
+        "cleanliness": 0.0,
+        "booking_experience": 0.0,
+        "baggage_handling": 0.0,
+        "entertainment": -5.0,
+        "boarding_process": -5.0
+      },
+      "mae": 3.0,
+      "survey_id": 10,
+      "ground_truth": {
+        "baggage_handling": 10.0,
+        "boarding_process": 10.0,
+        "booking_experience": 10.0,
+        "cleanliness": 10.0,
+        "entertainment": 10.0,
+        "food_beverage": 10.0,
+        "punctuality": 10.0,
+        "seat_comfort": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      }
+    }
+  ]
+}

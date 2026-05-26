@@ -1,0 +1,409 @@
+{
+  "domain": "laptops_balanced",
+  "model": "llama-3.3-70b",
+  "average_mae": 5.07,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 15,
+        "display": 8,
+        "performance": 20,
+        "keyboard": 8,
+        "software": 10,
+        "price": 12,
+        "storage": 5,
+        "features": 10,
+        "build_quality": 7,
+        "warranty": 5
+      },
+      "differences": {
+        "battery": 5.0,
+        "display": -2.0,
+        "performance": 10.0,
+        "keyboard": -2.0,
+        "software": 0.0,
+        "price": 2.0,
+        "storage": -5.0,
+        "features": 0.0,
+        "build_quality": -3.0,
+        "warranty": -5.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 8,
+        "display": 6,
+        "performance": 20,
+        "keyboard": 5,
+        "software": 4,
+        "price": 10,
+        "storage": 2,
+        "features": 15,
+        "build_quality": 5,
+        "warranty": 5
+      },
+      "differences": {
+        "battery": -2.0,
+        "display": -4.0,
+        "performance": 10.0,
+        "keyboard": -5.0,
+        "software": -6.0,
+        "price": 0.0,
+        "storage": -8.0,
+        "features": 5.0,
+        "build_quality": -5.0,
+        "warranty": -5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 8,
+        "display": 5,
+        "performance": 20,
+        "keyboard": 10,
+        "software": 12,
+        "price": 15,
+        "storage": 2,
+        "features": 8,
+        "build_quality": 5,
+        "warranty": 5
+      },
+      "differences": {
+        "battery": -2.0,
+        "display": -5.0,
+        "performance": 10.0,
+        "keyboard": 0.0,
+        "software": 2.0,
+        "price": 5.0,
+        "storage": -8.0,
+        "features": -2.0,
+        "build_quality": -5.0,
+        "warranty": -5.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 18,
+        "display": 8,
+        "performance": 20,
+        "keyboard": 6,
+        "software": 4,
+        "price": 5,
+        "storage": 2,
+        "features": 10,
+        "build_quality": 12,
+        "warranty": 15
+      },
+      "differences": {
+        "battery": 8.0,
+        "display": -2.0,
+        "performance": 10.0,
+        "keyboard": -4.0,
+        "software": -6.0,
+        "price": -5.0,
+        "storage": -8.0,
+        "features": 0.0,
+        "build_quality": 2.0,
+        "warranty": 5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "performance": 25,
+        "quality": 20,
+        "build_quality": 10,
+        "battery": 8,
+        "keyboard": 5,
+        "software": 5,
+        "warranty": 10,
+        "price": 5,
+        "storage": 2,
+        "features": 10,
+        "display": 0
+      },
+      "differences": {
+        "battery": -2.0,
+        "display": -10.0,
+        "performance": 15.0,
+        "keyboard": -5.0,
+        "software": -5.0,
+        "price": -5.0,
+        "storage": -8.0,
+        "features": 0.0,
+        "build_quality": 0.0,
+        "warranty": 0.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 15,
+        "display": 5,
+        "performance": 20,
+        "keyboard": 25,
+        "software": 5,
+        "price": 5,
+        "storage": 0,
+        "features": 15,
+        "build_quality": 5,
+        "warranty": 5
+      },
+      "differences": {
+        "battery": 5.0,
+        "display": -5.0,
+        "performance": 10.0,
+        "keyboard": 15.0,
+        "software": -5.0,
+        "price": -5.0,
+        "storage": -10.0,
+        "features": 5.0,
+        "build_quality": -5.0,
+        "warranty": -5.0
+      },
+      "mae": 7.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 8,
+        "display": 10,
+        "performance": 20,
+        "keyboard": 12,
+        "software": 0,
+        "price": 0,
+        "storage": 0,
+        "features": 5,
+        "build_quality": 15,
+        "warranty": 10
+      },
+      "differences": {
+        "battery": -2.0,
+        "display": 0.0,
+        "performance": 10.0,
+        "keyboard": 2.0,
+        "software": -10.0,
+        "price": -10.0,
+        "storage": -10.0,
+        "features": -5.0,
+        "build_quality": 5.0,
+        "warranty": 0.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "performance": 25,
+        "design": 20,
+        "reliability": 15,
+        "support": 10,
+        "price": 10,
+        "features": 5,
+        "battery": 5,
+        "display": 5,
+        "keyboard": 3,
+        "warranty": 2
+      },
+      "differences": {
+        "battery": -5.0,
+        "display": -5.0,
+        "performance": 15.0,
+        "keyboard": -7.0,
+        "software": -10.0,
+        "price": 0.0,
+        "storage": -10.0,
+        "features": -5.0,
+        "build_quality": -10.0,
+        "warranty": -8.0
+      },
+      "mae": 7.5
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 15,
+        "display": 12,
+        "performance": 20,
+        "keyboard": 8,
+        "software": 5,
+        "price": 5,
+        "storage": 2,
+        "features": 10,
+        "build_quality": 10,
+        "warranty": 13
+      },
+      "differences": {
+        "battery": 5.0,
+        "display": 2.0,
+        "performance": 10.0,
+        "keyboard": -2.0,
+        "software": -5.0,
+        "price": -5.0,
+        "storage": -8.0,
+        "features": 0.0,
+        "build_quality": 0.0,
+        "warranty": 3.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "battery": 10.0,
+        "display": 10.0,
+        "performance": 10.0,
+        "keyboard": 10.0,
+        "software": 10.0,
+        "price": 10.0,
+        "storage": 10.0,
+        "features": 10.0,
+        "build_quality": 10.0,
+        "warranty": 10.0
+      },
+      "predicted_percentages": {
+        "battery": 15,
+        "display": 10,
+        "performance": 20,
+        "keyboard": 5,
+        "software": 5,
+        "price": 8,
+        "storage": 2,
+        "features": 10,
+        "build_quality": 10,
+        "warranty": 15
+      },
+      "differences": {
+        "battery": 5.0,
+        "display": 0.0,
+        "performance": 10.0,
+        "keyboard": -5.0,
+        "software": -5.0,
+        "price": -2.0,
+        "storage": -8.0,
+        "features": 0.0,
+        "build_quality": 0.0,
+        "warranty": 5.0
+      },
+      "mae": 4.0
+    }
+  ]
+}

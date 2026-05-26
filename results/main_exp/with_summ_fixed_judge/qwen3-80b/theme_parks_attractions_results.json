@@ -1,0 +1,408 @@
+{
+  "domain": "theme_parks_attractions",
+  "model": "qwen3-80b",
+  "average_mae": 3.86,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "ride_quality": 13,
+        "queue_times": 13,
+        "value": 16,
+        "atmosphere": 8,
+        "cleanliness": 3,
+        "food_beverage": 16,
+        "accessibility": 14,
+        "entertainment_variety": 2,
+        "safety": 7
+      },
+      "differences": {
+        "accessibility": 4.0,
+        "atmosphere": -2.0,
+        "cleanliness": -7.0,
+        "entertainment_variety": -8.0,
+        "food_beverage": 6.0,
+        "queue_times": 3.0,
+        "ride_quality": 3.0,
+        "safety": -3.0,
+        "staff_service": -2.0,
+        "value": 6.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 14,
+        "ride_quality": 16,
+        "queue_times": 10,
+        "value": 8,
+        "atmosphere": 3,
+        "cleanliness": 6,
+        "food_beverage": 5,
+        "accessibility": 12,
+        "entertainment_variety": 6,
+        "safety": 20
+      },
+      "differences": {
+        "accessibility": 2.0,
+        "atmosphere": -7.0,
+        "cleanliness": -4.0,
+        "entertainment_variety": -4.0,
+        "food_beverage": -5.0,
+        "queue_times": 0.0,
+        "ride_quality": 6.0,
+        "safety": 10.0,
+        "staff_service": 4.0,
+        "value": -2.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "ride_quality": 8,
+        "queue_times": 5,
+        "value": 14,
+        "atmosphere": 5,
+        "cleanliness": 15,
+        "food_beverage": 6,
+        "accessibility": 8,
+        "entertainment_variety": 8,
+        "safety": 18
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "atmosphere": -5.0,
+        "cleanliness": 5.0,
+        "entertainment_variety": -2.0,
+        "food_beverage": -4.0,
+        "queue_times": -5.0,
+        "ride_quality": -2.0,
+        "safety": 8.0,
+        "staff_service": 3.0,
+        "value": 4.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "ride_quality": 12,
+        "queue_times": 12,
+        "value": 10,
+        "atmosphere": 6,
+        "cleanliness": 11,
+        "food_beverage": 9,
+        "accessibility": 9,
+        "entertainment_variety": 8,
+        "safety": 13
+      },
+      "differences": {
+        "accessibility": -1.0,
+        "atmosphere": -4.0,
+        "cleanliness": 1.0,
+        "entertainment_variety": -2.0,
+        "food_beverage": -1.0,
+        "queue_times": 2.0,
+        "ride_quality": 2.0,
+        "safety": 3.0,
+        "staff_service": 0.0,
+        "value": 0.0
+      },
+      "mae": 1.6
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 16,
+        "ride_quality": 20,
+        "queue_times": 12,
+        "value": 7,
+        "atmosphere": 8,
+        "cleanliness": 4,
+        "food_beverage": 14,
+        "accessibility": 8,
+        "entertainment_variety": 5,
+        "safety": 6
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "atmosphere": -2.0,
+        "cleanliness": -6.0,
+        "entertainment_variety": -5.0,
+        "food_beverage": 4.0,
+        "queue_times": 2.0,
+        "ride_quality": 10.0,
+        "safety": -4.0,
+        "staff_service": 6.0,
+        "value": -3.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "ride_quality": 15,
+        "queue_times": 12,
+        "value": 15,
+        "atmosphere": 6,
+        "cleanliness": 11,
+        "food_beverage": 10,
+        "accessibility": 6,
+        "entertainment_variety": 5,
+        "safety": 12
+      },
+      "differences": {
+        "accessibility": -4.0,
+        "atmosphere": -4.0,
+        "cleanliness": 1.0,
+        "entertainment_variety": -5.0,
+        "food_beverage": 0.0,
+        "queue_times": 2.0,
+        "ride_quality": 5.0,
+        "safety": 2.0,
+        "staff_service": -2.0,
+        "value": 5.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "ride_quality": 15,
+        "queue_times": 3,
+        "value": 20,
+        "atmosphere": 10,
+        "cleanliness": 14,
+        "food_beverage": 6,
+        "accessibility": 4,
+        "entertainment_variety": 1,
+        "safety": 18
+      },
+      "differences": {
+        "accessibility": -6.0,
+        "atmosphere": 0.0,
+        "cleanliness": 4.0,
+        "entertainment_variety": -9.0,
+        "food_beverage": -4.0,
+        "queue_times": -7.0,
+        "ride_quality": 5.0,
+        "safety": 8.0,
+        "staff_service": -1.0,
+        "value": 10.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 11,
+        "ride_quality": 13,
+        "queue_times": 9,
+        "value": 16,
+        "atmosphere": 6,
+        "cleanliness": 5,
+        "food_beverage": 7,
+        "accessibility": 8,
+        "entertainment_variety": 5,
+        "safety": 20
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "atmosphere": -4.0,
+        "cleanliness": -5.0,
+        "entertainment_variety": -5.0,
+        "food_beverage": -3.0,
+        "queue_times": -1.0,
+        "ride_quality": 3.0,
+        "safety": 10.0,
+        "staff_service": 1.0,
+        "value": 6.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "ride_quality": 6,
+        "queue_times": 7,
+        "value": 13,
+        "atmosphere": 14,
+        "cleanliness": 14,
+        "food_beverage": 11,
+        "accessibility": 17,
+        "entertainment_variety": 8,
+        "safety": 11
+      },
+      "differences": {
+        "accessibility": 7.0,
+        "atmosphere": 4.0,
+        "cleanliness": 4.0,
+        "entertainment_variety": -2.0,
+        "food_beverage": 1.0,
+        "queue_times": -3.0,
+        "ride_quality": -4.0,
+        "safety": 1.0,
+        "staff_service": -1.0,
+        "value": 3.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 10.0,
+        "entertainment_variety": 10.0,
+        "food_beverage": 10.0,
+        "queue_times": 10.0,
+        "ride_quality": 10.0,
+        "safety": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "ride_quality": 18,
+        "queue_times": 6,
+        "value": 8,
+        "atmosphere": 5,
+        "cleanliness": 14,
+        "food_beverage": 12,
+        "accessibility": 6,
+        "entertainment_variety": 3,
+        "safety": 18
+      },
+      "differences": {
+        "accessibility": -4.0,
+        "atmosphere": -5.0,
+        "cleanliness": 4.0,
+        "entertainment_variety": -7.0,
+        "food_beverage": 2.0,
+        "queue_times": -4.0,
+        "ride_quality": 8.0,
+        "safety": 8.0,
+        "staff_service": 0.0,
+        "value": -2.0
+      },
+      "mae": 4.4
+    }
+  ]
+}

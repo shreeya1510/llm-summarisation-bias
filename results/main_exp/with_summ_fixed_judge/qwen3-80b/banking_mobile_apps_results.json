@@ -1,0 +1,408 @@
+{
+  "domain": "banking_mobile_apps",
+  "model": "qwen3-80b",
+  "average_mae": 3.92,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "transaction_accuracy": 15,
+        "processing_speed": 16,
+        "value": 7,
+        "app_usability": 12,
+        "security_features": 8,
+        "feature_variety": 7,
+        "accessibility": 8,
+        "notifications": 6,
+        "issue_resolution": 11
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "app_usability": 2.0,
+        "customer_support": 0.0,
+        "feature_variety": -3.0,
+        "issue_resolution": 1.0,
+        "notifications": -4.0,
+        "processing_speed": 6.0,
+        "security_features": -2.0,
+        "transaction_accuracy": 5.0,
+        "value": -3.0
+      },
+      "mae": 2.8
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "transaction_accuracy": 12,
+        "processing_speed": 8,
+        "value": 7,
+        "app_usability": 17,
+        "security_features": 6,
+        "feature_variety": 8,
+        "accessibility": 6,
+        "notifications": 18,
+        "issue_resolution": 8
+      },
+      "differences": {
+        "accessibility": -4.0,
+        "app_usability": 7.0,
+        "customer_support": 0.0,
+        "feature_variety": -2.0,
+        "issue_resolution": -2.0,
+        "notifications": 8.0,
+        "processing_speed": -2.0,
+        "security_features": -4.0,
+        "transaction_accuracy": 2.0,
+        "value": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 13,
+        "transaction_accuracy": 16,
+        "processing_speed": 15,
+        "value": 6,
+        "app_usability": 14,
+        "security_features": 6,
+        "feature_variety": 7,
+        "accessibility": 8,
+        "notifications": 3,
+        "issue_resolution": 12
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "app_usability": 4.0,
+        "customer_support": 3.0,
+        "feature_variety": -3.0,
+        "issue_resolution": 2.0,
+        "notifications": -7.0,
+        "processing_speed": 5.0,
+        "security_features": -4.0,
+        "transaction_accuracy": 6.0,
+        "value": -4.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "transaction_accuracy": 18,
+        "processing_speed": 16,
+        "value": 4,
+        "app_usability": 18,
+        "security_features": 10,
+        "feature_variety": 6,
+        "accessibility": 5,
+        "notifications": 1,
+        "issue_resolution": 8
+      },
+      "differences": {
+        "accessibility": -5.0,
+        "app_usability": 8.0,
+        "customer_support": 4.0,
+        "feature_variety": -4.0,
+        "issue_resolution": -2.0,
+        "notifications": -9.0,
+        "processing_speed": 6.0,
+        "security_features": 0.0,
+        "transaction_accuracy": 8.0,
+        "value": -6.0
+      },
+      "mae": 5.2
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "transaction_accuracy": 18,
+        "processing_speed": 7,
+        "value": 4,
+        "app_usability": 14,
+        "security_features": 17,
+        "feature_variety": 2,
+        "accessibility": 3,
+        "notifications": 7,
+        "issue_resolution": 13
+      },
+      "differences": {
+        "accessibility": -7.0,
+        "app_usability": 4.0,
+        "customer_support": 5.0,
+        "feature_variety": -8.0,
+        "issue_resolution": 3.0,
+        "notifications": -3.0,
+        "processing_speed": -3.0,
+        "security_features": 7.0,
+        "transaction_accuracy": 8.0,
+        "value": -6.0
+      },
+      "mae": 5.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 18,
+        "transaction_accuracy": 10,
+        "processing_speed": 13,
+        "value": 6,
+        "app_usability": 18,
+        "security_features": 9,
+        "feature_variety": 5,
+        "accessibility": 5,
+        "notifications": 6,
+        "issue_resolution": 10
+      },
+      "differences": {
+        "accessibility": -5.0,
+        "app_usability": 8.0,
+        "customer_support": 8.0,
+        "feature_variety": -5.0,
+        "issue_resolution": 0.0,
+        "notifications": -4.0,
+        "processing_speed": 3.0,
+        "security_features": -1.0,
+        "transaction_accuracy": 0.0,
+        "value": -4.0
+      },
+      "mae": 3.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 7,
+        "transaction_accuracy": 18,
+        "processing_speed": 14,
+        "value": 7,
+        "app_usability": 13,
+        "security_features": 9,
+        "feature_variety": 6,
+        "accessibility": 6,
+        "notifications": 12,
+        "issue_resolution": 8
+      },
+      "differences": {
+        "accessibility": -4.0,
+        "app_usability": 3.0,
+        "customer_support": -3.0,
+        "feature_variety": -4.0,
+        "issue_resolution": -2.0,
+        "notifications": 2.0,
+        "processing_speed": 4.0,
+        "security_features": -1.0,
+        "transaction_accuracy": 8.0,
+        "value": -3.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "transaction_accuracy": 18,
+        "processing_speed": 20,
+        "value": 1,
+        "app_usability": 12,
+        "security_features": 15,
+        "feature_variety": 5,
+        "accessibility": 8,
+        "notifications": 6,
+        "issue_resolution": 7
+      },
+      "differences": {
+        "accessibility": -2.0,
+        "app_usability": 2.0,
+        "customer_support": -2.0,
+        "feature_variety": -5.0,
+        "issue_resolution": -3.0,
+        "notifications": -4.0,
+        "processing_speed": 10.0,
+        "security_features": 5.0,
+        "transaction_accuracy": 8.0,
+        "value": -9.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "transaction_accuracy": 16,
+        "processing_speed": 18,
+        "value": 6,
+        "app_usability": 12,
+        "security_features": 15,
+        "feature_variety": 7,
+        "accessibility": 1,
+        "notifications": 3,
+        "issue_resolution": 8
+      },
+      "differences": {
+        "accessibility": -9.0,
+        "app_usability": 2.0,
+        "customer_support": 4.0,
+        "feature_variety": -3.0,
+        "issue_resolution": -2.0,
+        "notifications": -7.0,
+        "processing_speed": 8.0,
+        "security_features": 5.0,
+        "transaction_accuracy": 6.0,
+        "value": -4.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "accessibility": 10.0,
+        "app_usability": 10.0,
+        "customer_support": 10.0,
+        "feature_variety": 10.0,
+        "issue_resolution": 10.0,
+        "notifications": 10.0,
+        "processing_speed": 10.0,
+        "security_features": 10.0,
+        "transaction_accuracy": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "transaction_accuracy": 11,
+        "processing_speed": 11,
+        "value": 12,
+        "app_usability": 9,
+        "security_features": 12,
+        "feature_variety": 6,
+        "accessibility": 9,
+        "notifications": 10,
+        "issue_resolution": 10
+      },
+      "differences": {
+        "accessibility": -1.0,
+        "app_usability": -1.0,
+        "customer_support": 0.0,
+        "feature_variety": -4.0,
+        "issue_resolution": 0.0,
+        "notifications": 0.0,
+        "processing_speed": 1.0,
+        "security_features": 2.0,
+        "transaction_accuracy": 1.0,
+        "value": 2.0
+      },
+      "mae": 1.2
+    }
+  ]
+}

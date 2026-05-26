@@ -1,0 +1,408 @@
+{
+  "domain": "university_degree_courses",
+  "model": "llama-3.3-70b",
+  "average_mae": 4.2033,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 8,
+        "teaching_quality": 20,
+        "assessment_timeliness": 5,
+        "value": 10,
+        "facilities": 12,
+        "course_content": 15,
+        "career_preparation": 10,
+        "accessibility": 8,
+        "feedback_quality": 7,
+        "workload_balance": 5
+      },
+      "differences": {
+        "accessibility": -3.1111000000000004,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": -1.1111000000000004,
+        "course_content": 3.8888999999999996,
+        "facilities": 0.8888999999999996,
+        "feedback_quality": -4.1111,
+        "teaching_quality": 8.8889,
+        "value": -1.1111000000000004,
+        "workload_balance": -6.1111,
+        "administrative_support": 8.0
+      },
+      "mae": 4.33333
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "teaching_quality": 20,
+        "course_content": 18,
+        "career_preparation": 15,
+        "facilities": 10,
+        "value": 8,
+        "feedback_quality": 6,
+        "accessibility": 5,
+        "administrative_support": 4,
+        "workload_balance": 4,
+        "assessment_timeliness": 10
+      },
+      "differences": {
+        "accessibility": -6.1111,
+        "assessment_timeliness": -1.1111000000000004,
+        "career_preparation": 3.8888999999999996,
+        "course_content": 6.8889,
+        "facilities": -1.1111000000000004,
+        "feedback_quality": -5.1111,
+        "teaching_quality": 8.8889,
+        "value": -3.1111000000000004,
+        "workload_balance": -7.1111,
+        "administrative_support": 4.0
+      },
+      "mae": 4.7333300000000005
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 5,
+        "teaching_quality": 20,
+        "assessment_timeliness": 5,
+        "value": 10,
+        "facilities": 15,
+        "course_content": 15,
+        "career_preparation": 10,
+        "accessibility": 5,
+        "feedback_quality": 5,
+        "workload_balance": 10
+      },
+      "differences": {
+        "accessibility": -6.1111,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": -1.1111000000000004,
+        "course_content": 3.8888999999999996,
+        "facilities": 3.8888999999999996,
+        "feedback_quality": -6.1111,
+        "teaching_quality": 8.8889,
+        "value": -1.1111000000000004,
+        "workload_balance": -1.1111000000000004,
+        "administrative_support": 5.0
+      },
+      "mae": 4.33333
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "teaching_quality": 20,
+        "course_content": 18,
+        "academic_support": 5,
+        "assessment_timeliness": 2,
+        "value": 15,
+        "facilities": 8,
+        "career_preparation": 12,
+        "accessibility": 5,
+        "feedback_quality": 10,
+        "workload_balance": 5
+      },
+      "differences": {
+        "accessibility": -6.1111,
+        "assessment_timeliness": -9.1111,
+        "career_preparation": 0.8888999999999996,
+        "course_content": 6.8889,
+        "facilities": -3.1111000000000004,
+        "feedback_quality": -1.1111000000000004,
+        "teaching_quality": 8.8889,
+        "value": 3.8888999999999996,
+        "workload_balance": -6.1111,
+        "administrative_support": 0.0
+      },
+      "mae": 4.61111
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 8,
+        "teaching_quality": 20,
+        "assessment_timeliness": 5,
+        "value": 15,
+        "facilities": 8,
+        "course_content": 12,
+        "career_preparation": 10,
+        "accessibility": 7,
+        "feedback_quality": 10,
+        "workload_balance": 5
+      },
+      "differences": {
+        "accessibility": -4.1111,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": -1.1111000000000004,
+        "course_content": 0.8888999999999996,
+        "facilities": -3.1111000000000004,
+        "feedback_quality": -1.1111000000000004,
+        "teaching_quality": 8.8889,
+        "value": 3.8888999999999996,
+        "workload_balance": -6.1111,
+        "administrative_support": 8.0
+      },
+      "mae": 4.33333
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 5,
+        "teaching_quality": 20,
+        "assessment_timeliness": 5,
+        "value": 15,
+        "facilities": 10,
+        "course_content": 15,
+        "career_preparation": 10,
+        "accessibility": 10,
+        "feedback_quality": 5,
+        "workload_balance": 5
+      },
+      "differences": {
+        "accessibility": -1.1111000000000004,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": -1.1111000000000004,
+        "course_content": 3.8888999999999996,
+        "facilities": -1.1111000000000004,
+        "feedback_quality": -6.1111,
+        "teaching_quality": 8.8889,
+        "value": 3.8888999999999996,
+        "workload_balance": -6.1111,
+        "administrative_support": 5.0
+      },
+      "mae": 4.33333
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 5,
+        "teaching_quality": 15,
+        "assessment_timeliness": 8,
+        "value": 10,
+        "facilities": 12,
+        "course_content": 18,
+        "career_preparation": 8,
+        "accessibility": 6,
+        "feedback_quality": 10,
+        "workload_balance": 8
+      },
+      "differences": {
+        "accessibility": -5.1111,
+        "assessment_timeliness": -3.1111000000000004,
+        "career_preparation": -3.1111000000000004,
+        "course_content": 6.8889,
+        "facilities": 0.8888999999999996,
+        "feedback_quality": -1.1111000000000004,
+        "teaching_quality": 3.8888999999999996,
+        "value": -1.1111000000000004,
+        "workload_balance": -3.1111000000000004,
+        "administrative_support": 5.0
+      },
+      "mae": 3.33333
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 5,
+        "teaching_quality": 20,
+        "assessment_timeliness": 5,
+        "value": 10,
+        "facilities": 5,
+        "course_content": 15,
+        "career_preparation": 10,
+        "accessibility": 10,
+        "feedback_quality": 10,
+        "workload_balance": 10
+      },
+      "differences": {
+        "accessibility": -1.1111000000000004,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": -1.1111000000000004,
+        "course_content": 3.8888999999999996,
+        "facilities": -6.1111,
+        "feedback_quality": -1.1111000000000004,
+        "teaching_quality": 8.8889,
+        "value": -1.1111000000000004,
+        "workload_balance": -1.1111000000000004,
+        "administrative_support": 5.0
+      },
+      "mae": 3.55555
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "administrative_support": 5,
+        "teaching_quality": 20,
+        "assessment_timeliness": 5,
+        "value": 10,
+        "facilities": 10,
+        "course_content": 15,
+        "career_preparation": 5,
+        "accessibility": 10,
+        "feedback_quality": 10,
+        "workload_balance": 10
+      },
+      "differences": {
+        "accessibility": -1.1111000000000004,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": -6.1111,
+        "course_content": 3.8888999999999996,
+        "facilities": -1.1111000000000004,
+        "feedback_quality": -1.1111000000000004,
+        "teaching_quality": 8.8889,
+        "value": -1.1111000000000004,
+        "workload_balance": -1.1111000000000004,
+        "administrative_support": 5.0
+      },
+      "mae": 3.55555
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "accessibility": 11.1111,
+        "assessment_timeliness": 11.1111,
+        "career_preparation": 11.1111,
+        "course_content": 11.1111,
+        "facilities": 11.1111,
+        "feedback_quality": 11.1111,
+        "teaching_quality": 11.1111,
+        "value": 11.1111,
+        "workload_balance": 11.1111,
+        "administrative_support": 0.0
+      },
+      "predicted_percentages": {
+        "teaching_quality": 20,
+        "value": 18,
+        "course_content": 15,
+        "career_preparation": 12,
+        "facilities": 8,
+        "feedback_quality": 8,
+        "assessment_timeliness": 5,
+        "administrative_support": 4,
+        "accessibility": 5,
+        "workload_balance": 5
+      },
+      "differences": {
+        "accessibility": -6.1111,
+        "assessment_timeliness": -6.1111,
+        "career_preparation": 0.8888999999999996,
+        "course_content": 3.8888999999999996,
+        "facilities": -3.1111000000000004,
+        "feedback_quality": -3.1111000000000004,
+        "teaching_quality": 8.8889,
+        "value": 6.8889,
+        "workload_balance": -6.1111,
+        "administrative_support": 4.0
+      },
+      "mae": 4.91111
+    }
+  ]
+}

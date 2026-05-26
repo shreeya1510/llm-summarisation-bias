@@ -1,0 +1,407 @@
+{
+  "domain": "gp_primary_care_clinics",
+  "model": "llama-3.3-70b",
+  "average_mae": 4.1,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "diagnosis_quality": 15,
+        "wait_times": 20,
+        "value": 5,
+        "appointment_availability": 15,
+        "cleanliness": 0,
+        "communication": 15,
+        "prescription_accuracy": 5,
+        "follow_up_care": 5,
+        "online_portal": 10
+      },
+      "differences": {
+        "wait_times": -5.0,
+        "communication": -5.0,
+        "follow_up_care": -10.0,
+        "appointment_availability": 5.0,
+        "diagnosis_quality": 5.0,
+        "prescription_accuracy": -2.5,
+        "value": 0.0,
+        "staff_service": 7.5,
+        "online_portal": 7.5,
+        "cleanliness": -2.5
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "diagnosis_quality": 10,
+        "wait_times": 20,
+        "value": 2,
+        "appointment_availability": 15,
+        "cleanliness": 5,
+        "communication": 18,
+        "prescription_accuracy": 8,
+        "follow_up_care": 8,
+        "online_portal": 6
+      },
+      "differences": {
+        "wait_times": -5.0,
+        "communication": -2.0,
+        "follow_up_care": -7.0,
+        "appointment_availability": 5.0,
+        "diagnosis_quality": 0.0,
+        "prescription_accuracy": 0.5,
+        "value": -3.0,
+        "staff_service": 5.5,
+        "online_portal": 3.5,
+        "cleanliness": 2.5
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "diagnosis_quality": 8,
+        "wait_times": 15,
+        "value": 5,
+        "appointment_availability": 12,
+        "cleanliness": 2,
+        "communication": 18,
+        "prescription_accuracy": 5,
+        "follow_up_care": 10,
+        "online_portal": 5
+      },
+      "differences": {
+        "wait_times": -10.0,
+        "communication": -2.0,
+        "follow_up_care": -5.0,
+        "appointment_availability": 2.0,
+        "diagnosis_quality": -2.0,
+        "prescription_accuracy": -2.5,
+        "value": 0.0,
+        "staff_service": 7.5,
+        "online_portal": 2.5,
+        "cleanliness": -0.5
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "wait_times": 25,
+        "communication": 20,
+        "prescription_accuracy": 15,
+        "follow_up_care": 10,
+        "appointment_availability": 10,
+        "value": 5,
+        "diagnosis_quality": 5,
+        "staff_service": 5,
+        "cleanliness": 2,
+        "online_portal": 3
+      },
+      "differences": {
+        "wait_times": 0.0,
+        "communication": 0.0,
+        "follow_up_care": -5.0,
+        "appointment_availability": 0.0,
+        "diagnosis_quality": -5.0,
+        "prescription_accuracy": 7.5,
+        "value": 0.0,
+        "staff_service": 2.5,
+        "online_portal": 0.5,
+        "cleanliness": -0.5
+      },
+      "mae": 2.1
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "diagnosis_quality": 8,
+        "wait_times": 20,
+        "value": 2,
+        "appointment_availability": 12,
+        "cleanliness": 1,
+        "communication": 18,
+        "prescription_accuracy": 8,
+        "follow_up_care": 10,
+        "online_portal": 11
+      },
+      "differences": {
+        "wait_times": -5.0,
+        "communication": -2.0,
+        "follow_up_care": -5.0,
+        "appointment_availability": 2.0,
+        "diagnosis_quality": -2.0,
+        "prescription_accuracy": 0.5,
+        "value": -3.0,
+        "staff_service": 7.5,
+        "online_portal": 8.5,
+        "cleanliness": -1.5
+      },
+      "mae": 3.7
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "diagnosis_quality": 4,
+        "wait_times": 15,
+        "value": 2,
+        "appointment_availability": 18,
+        "cleanliness": 5,
+        "communication": 20,
+        "prescription_accuracy": 12,
+        "follow_up_care": 10,
+        "online_portal": 6
+      },
+      "differences": {
+        "wait_times": -10.0,
+        "communication": 0.0,
+        "follow_up_care": -5.0,
+        "appointment_availability": 8.0,
+        "diagnosis_quality": -6.0,
+        "prescription_accuracy": 4.5,
+        "value": -3.0,
+        "staff_service": 5.5,
+        "online_portal": 3.5,
+        "cleanliness": 2.5
+      },
+      "mae": 4.8
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "diagnosis_quality": 15,
+        "wait_times": 20,
+        "value": 5,
+        "appointment_availability": 15,
+        "cleanliness": 0,
+        "communication": 20,
+        "prescription_accuracy": 5,
+        "follow_up_care": 10
+      },
+      "differences": {
+        "wait_times": -5.0,
+        "communication": 0.0,
+        "follow_up_care": -5.0,
+        "appointment_availability": 5.0,
+        "diagnosis_quality": 5.0,
+        "prescription_accuracy": -2.5,
+        "value": 0.0,
+        "staff_service": 7.5,
+        "online_portal": -2.5,
+        "cleanliness": -2.5
+      },
+      "mae": 3.5
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "diagnosis_quality": 15,
+        "wait_times": 18,
+        "value": 5,
+        "appointment_availability": 10,
+        "cleanliness": 2,
+        "communication": 20,
+        "prescription_accuracy": 5,
+        "follow_up_care": 3,
+        "online_portal": 2
+      },
+      "differences": {
+        "wait_times": -7.0,
+        "communication": 0.0,
+        "follow_up_care": -12.0,
+        "appointment_availability": 0.0,
+        "diagnosis_quality": 5.0,
+        "prescription_accuracy": -2.5,
+        "value": 0.0,
+        "staff_service": 17.5,
+        "online_portal": -0.5,
+        "cleanliness": -0.5
+      },
+      "mae": 4.5
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 20,
+        "diagnosis_quality": 15,
+        "wait_times": 10,
+        "value": 5,
+        "appointment_availability": 8,
+        "cleanliness": 2,
+        "communication": 20,
+        "prescription_accuracy": 8,
+        "follow_up_care": 7,
+        "online_portal": 5
+      },
+      "differences": {
+        "wait_times": -15.0,
+        "communication": 0.0,
+        "follow_up_care": -8.0,
+        "appointment_availability": -2.0,
+        "diagnosis_quality": 5.0,
+        "prescription_accuracy": 0.5,
+        "value": 0.0,
+        "staff_service": 17.5,
+        "online_portal": 2.5,
+        "cleanliness": -0.5
+      },
+      "mae": 5.1
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "wait_times": 25.0,
+        "communication": 20.0,
+        "follow_up_care": 15.0,
+        "appointment_availability": 10.0,
+        "diagnosis_quality": 10.0,
+        "prescription_accuracy": 7.5,
+        "value": 5.0,
+        "staff_service": 2.5,
+        "online_portal": 2.5,
+        "cleanliness": 2.5
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "diagnosis_quality": 5,
+        "wait_times": 20,
+        "value": 0,
+        "appointment_availability": 10,
+        "cleanliness": 0,
+        "communication": 25,
+        "prescription_accuracy": 10,
+        "follow_up_care": 5,
+        "online_portal": 10
+      },
+      "differences": {
+        "wait_times": -5.0,
+        "communication": 5.0,
+        "follow_up_care": -10.0,
+        "appointment_availability": 0.0,
+        "diagnosis_quality": -5.0,
+        "prescription_accuracy": 2.5,
+        "value": -5.0,
+        "staff_service": 12.5,
+        "online_portal": 7.5,
+        "cleanliness": -2.5
+      },
+      "mae": 5.5
+    }
+  ]
+}

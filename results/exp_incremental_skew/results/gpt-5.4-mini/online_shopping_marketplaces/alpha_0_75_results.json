@@ -1,0 +1,410 @@
+{
+  "domain": "online_shopping_marketplaces",
+  "model": "gpt-5.4-mini",
+  "alpha": 0.75,
+  "average_mae": 3.31,
+  "average_smape": 36.3032,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "product_quality": 25,
+        "delivery_speed": 12,
+        "value": 7,
+        "website_usability": 6,
+        "product_variety": 3,
+        "returns_process": 18,
+        "seller_reliability": 5,
+        "payment_options": 4,
+        "search_accuracy": 5
+      },
+      "differences": {
+        "customer_support": 2.5,
+        "delivery_speed": -0.5,
+        "payment_options": -2.25,
+        "product_quality": 12.5,
+        "product_variety": -5.75,
+        "returns_process": 8.0,
+        "search_accuracy": -2.5,
+        "seller_reliability": -3.75,
+        "value": -4.25,
+        "website_usability": -4.0
+      },
+      "mae": 4.6
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "product_quality": 14,
+        "delivery_speed": 14,
+        "value": 13,
+        "website_usability": 10,
+        "product_variety": 6,
+        "returns_process": 13,
+        "seller_reliability": 8,
+        "payment_options": 4,
+        "search_accuracy": 6
+      },
+      "differences": {
+        "customer_support": -0.5,
+        "delivery_speed": 1.5,
+        "payment_options": -2.25,
+        "product_quality": 1.5,
+        "product_variety": -2.75,
+        "returns_process": 3.0,
+        "search_accuracy": -1.5,
+        "seller_reliability": -0.75,
+        "value": 1.75,
+        "website_usability": 0.0
+      },
+      "mae": 1.55
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 13,
+        "product_quality": 23,
+        "delivery_speed": 15,
+        "value": 12,
+        "website_usability": 6,
+        "product_variety": 2,
+        "returns_process": 14,
+        "seller_reliability": 10,
+        "payment_options": 2,
+        "search_accuracy": 3
+      },
+      "differences": {
+        "customer_support": 0.5,
+        "delivery_speed": 2.5,
+        "payment_options": -4.25,
+        "product_quality": 10.5,
+        "product_variety": -6.75,
+        "returns_process": 4.0,
+        "search_accuracy": -4.5,
+        "seller_reliability": 1.25,
+        "value": 0.75,
+        "website_usability": -4.0
+      },
+      "mae": 3.9
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "product_quality": 16,
+        "delivery_speed": 17,
+        "value": 5,
+        "website_usability": 8,
+        "product_variety": 8,
+        "returns_process": 14,
+        "seller_reliability": 10,
+        "payment_options": 5,
+        "search_accuracy": 5
+      },
+      "differences": {
+        "customer_support": -0.5,
+        "delivery_speed": 4.5,
+        "payment_options": -1.25,
+        "product_quality": 3.5,
+        "product_variety": -0.75,
+        "returns_process": 4.0,
+        "search_accuracy": -2.5,
+        "seller_reliability": 1.25,
+        "value": -6.25,
+        "website_usability": -2.0
+      },
+      "mae": 2.65
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "search_accuracy": 30,
+        "product_quality": 25,
+        "returns_process": 15,
+        "customer_support": 10,
+        "value": 7,
+        "delivery_speed": 5,
+        "website_usability": 4,
+        "seller_reliability": 2,
+        "payment_options": 1,
+        "product_variety": 1
+      },
+      "differences": {
+        "customer_support": -2.5,
+        "delivery_speed": -7.5,
+        "payment_options": -5.25,
+        "product_quality": 12.5,
+        "product_variety": -7.75,
+        "returns_process": 5.0,
+        "search_accuracy": 22.5,
+        "seller_reliability": -6.75,
+        "value": -4.25,
+        "website_usability": -6.0
+      },
+      "mae": 8.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "product_quality": 20,
+        "delivery_speed": 10,
+        "value": 8,
+        "website_usability": 8,
+        "product_variety": 6,
+        "returns_process": 12,
+        "seller_reliability": 12,
+        "payment_options": 4,
+        "search_accuracy": 8
+      },
+      "differences": {
+        "customer_support": -0.5,
+        "delivery_speed": -2.5,
+        "payment_options": -2.25,
+        "product_quality": 7.5,
+        "product_variety": -2.75,
+        "returns_process": 2.0,
+        "search_accuracy": 0.5,
+        "seller_reliability": 3.25,
+        "value": -3.25,
+        "website_usability": -2.0
+      },
+      "mae": 2.65
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "product_quality": 19,
+        "delivery_speed": 14,
+        "value": 10,
+        "website_usability": 11,
+        "product_variety": 6,
+        "returns_process": 12,
+        "seller_reliability": 6,
+        "payment_options": 4,
+        "search_accuracy": 4
+      },
+      "differences": {
+        "customer_support": 1.5,
+        "delivery_speed": 1.5,
+        "payment_options": -2.25,
+        "product_quality": 6.5,
+        "product_variety": -2.75,
+        "returns_process": 2.0,
+        "search_accuracy": -3.5,
+        "seller_reliability": -2.75,
+        "value": -1.25,
+        "website_usability": 1.0
+      },
+      "mae": 2.5
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 17,
+        "product_quality": 15,
+        "delivery_speed": 14,
+        "value": 10,
+        "website_usability": 9,
+        "product_variety": 8,
+        "returns_process": 14,
+        "seller_reliability": 5,
+        "payment_options": 4,
+        "search_accuracy": 4
+      },
+      "differences": {
+        "customer_support": 4.5,
+        "delivery_speed": 1.5,
+        "payment_options": -2.25,
+        "product_quality": 2.5,
+        "product_variety": -0.75,
+        "returns_process": 4.0,
+        "search_accuracy": -3.5,
+        "seller_reliability": -3.75,
+        "value": -1.25,
+        "website_usability": -1.0
+      },
+      "mae": 2.5
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 14,
+        "product_quality": 16,
+        "delivery_speed": 8,
+        "value": 10,
+        "website_usability": 8,
+        "product_variety": 7,
+        "returns_process": 20,
+        "seller_reliability": 4,
+        "payment_options": 7,
+        "search_accuracy": 6
+      },
+      "differences": {
+        "customer_support": 1.5,
+        "delivery_speed": -4.5,
+        "payment_options": 0.75,
+        "product_quality": 3.5,
+        "product_variety": -1.75,
+        "returns_process": 10.0,
+        "search_accuracy": -1.5,
+        "seller_reliability": -4.75,
+        "value": -1.25,
+        "website_usability": -2.0
+      },
+      "mae": 3.15
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "customer_support": 12.5,
+        "delivery_speed": 12.5,
+        "payment_options": 6.25,
+        "product_quality": 12.5,
+        "product_variety": 8.75,
+        "returns_process": 10.0,
+        "search_accuracy": 7.5,
+        "seller_reliability": 8.75,
+        "value": 11.25,
+        "website_usability": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 13,
+        "product_quality": 10,
+        "delivery_speed": 15,
+        "value": 12,
+        "website_usability": 8,
+        "product_variety": 7,
+        "returns_process": 14,
+        "seller_reliability": 9,
+        "payment_options": 6,
+        "search_accuracy": 6
+      },
+      "differences": {
+        "customer_support": 0.5,
+        "delivery_speed": 2.5,
+        "payment_options": -0.25,
+        "product_quality": -2.5,
+        "product_variety": -1.75,
+        "returns_process": 4.0,
+        "search_accuracy": -1.5,
+        "seller_reliability": 0.25,
+        "value": 0.75,
+        "website_usability": -2.0
+      },
+      "mae": 1.6
+    }
+  ]
+}

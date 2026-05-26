@@ -1,0 +1,408 @@
+{
+  "domain": "coworking_spaces",
+  "model": "gpt-5.4-mini",
+  "average_mae": 4.02,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "workspace_quality": 12,
+        "internet_speed": 12,
+        "value": 6,
+        "atmosphere": 6,
+        "cleanliness": 8,
+        "amenities": 13,
+        "location_accessibility": 13,
+        "booking_flexibility": 2,
+        "noise_levels": 20
+      },
+      "differences": {
+        "amenities": 3.0,
+        "atmosphere": -4.0,
+        "booking_flexibility": -8.0,
+        "cleanliness": -2.0,
+        "internet_speed": 2.0,
+        "location_accessibility": 3.0,
+        "noise_levels": 10.0,
+        "staff_service": -2.0,
+        "value": -4.0,
+        "workspace_quality": 2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "workspace_quality": 9,
+        "internet_speed": 8,
+        "value": 13,
+        "atmosphere": 3,
+        "cleanliness": 18,
+        "amenities": 12,
+        "location_accessibility": 6,
+        "booking_flexibility": 7,
+        "noise_levels": 14
+      },
+      "differences": {
+        "amenities": 2.0,
+        "atmosphere": -7.0,
+        "booking_flexibility": -3.0,
+        "cleanliness": 8.0,
+        "internet_speed": -2.0,
+        "location_accessibility": -4.0,
+        "noise_levels": 4.0,
+        "staff_service": 0.0,
+        "value": 3.0,
+        "workspace_quality": -1.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 5,
+        "workspace_quality": 20,
+        "internet_speed": 18,
+        "value": 6,
+        "atmosphere": 3,
+        "cleanliness": 15,
+        "amenities": 6,
+        "location_accessibility": 6,
+        "booking_flexibility": 3,
+        "noise_levels": 18
+      },
+      "differences": {
+        "amenities": -4.0,
+        "atmosphere": -7.0,
+        "booking_flexibility": -7.0,
+        "cleanliness": 5.0,
+        "internet_speed": 8.0,
+        "location_accessibility": -4.0,
+        "noise_levels": 8.0,
+        "staff_service": -5.0,
+        "value": -4.0,
+        "workspace_quality": 10.0
+      },
+      "mae": 6.2
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "workspace_quality": 22,
+        "internet_speed": 12,
+        "value": 10,
+        "atmosphere": 2,
+        "cleanliness": 7,
+        "amenities": 9,
+        "location_accessibility": 6,
+        "booking_flexibility": 6,
+        "noise_levels": 18
+      },
+      "differences": {
+        "amenities": -1.0,
+        "atmosphere": -8.0,
+        "booking_flexibility": -4.0,
+        "cleanliness": -3.0,
+        "internet_speed": 2.0,
+        "location_accessibility": -4.0,
+        "noise_levels": 8.0,
+        "staff_service": -2.0,
+        "value": 0.0,
+        "workspace_quality": 12.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 6,
+        "workspace_quality": 14,
+        "internet_speed": 6,
+        "value": 16,
+        "atmosphere": 10,
+        "cleanliness": 6,
+        "amenities": 18,
+        "location_accessibility": 4,
+        "booking_flexibility": 6,
+        "noise_levels": 14
+      },
+      "differences": {
+        "amenities": 8.0,
+        "atmosphere": 0.0,
+        "booking_flexibility": -4.0,
+        "cleanliness": -4.0,
+        "internet_speed": -4.0,
+        "location_accessibility": -6.0,
+        "noise_levels": 4.0,
+        "staff_service": -4.0,
+        "value": 6.0,
+        "workspace_quality": 4.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 7,
+        "workspace_quality": 18,
+        "internet_speed": 12,
+        "value": 7,
+        "atmosphere": 3,
+        "cleanliness": 13,
+        "amenities": 11,
+        "location_accessibility": 9,
+        "booking_flexibility": 6,
+        "noise_levels": 14
+      },
+      "differences": {
+        "amenities": 1.0,
+        "atmosphere": -7.0,
+        "booking_flexibility": -4.0,
+        "cleanliness": 3.0,
+        "internet_speed": 2.0,
+        "location_accessibility": -1.0,
+        "noise_levels": 4.0,
+        "staff_service": -3.0,
+        "value": -3.0,
+        "workspace_quality": 8.0
+      },
+      "mae": 3.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 12,
+        "workspace_quality": 8,
+        "internet_speed": 16,
+        "value": 13,
+        "atmosphere": 4,
+        "cleanliness": 14,
+        "amenities": 7,
+        "location_accessibility": 6,
+        "booking_flexibility": 5,
+        "noise_levels": 15
+      },
+      "differences": {
+        "amenities": -3.0,
+        "atmosphere": -6.0,
+        "booking_flexibility": -5.0,
+        "cleanliness": 4.0,
+        "internet_speed": 6.0,
+        "location_accessibility": -4.0,
+        "noise_levels": 5.0,
+        "staff_service": 2.0,
+        "value": 3.0,
+        "workspace_quality": -2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "workspace_quality": 16,
+        "internet_speed": 14,
+        "value": 9,
+        "atmosphere": 6,
+        "cleanliness": 10,
+        "amenities": 10,
+        "location_accessibility": 7,
+        "booking_flexibility": 4,
+        "noise_levels": 16
+      },
+      "differences": {
+        "amenities": 0.0,
+        "atmosphere": -4.0,
+        "booking_flexibility": -6.0,
+        "cleanliness": 0.0,
+        "internet_speed": 4.0,
+        "location_accessibility": -3.0,
+        "noise_levels": 6.0,
+        "staff_service": -2.0,
+        "value": -1.0,
+        "workspace_quality": 6.0
+      },
+      "mae": 3.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "workspace_quality": 17,
+        "internet_speed": 12,
+        "value": 8,
+        "atmosphere": 3,
+        "cleanliness": 18,
+        "amenities": 10,
+        "location_accessibility": 5,
+        "booking_flexibility": 9,
+        "noise_levels": 8
+      },
+      "differences": {
+        "amenities": 0.0,
+        "atmosphere": -7.0,
+        "booking_flexibility": -1.0,
+        "cleanliness": 8.0,
+        "internet_speed": 2.0,
+        "location_accessibility": -5.0,
+        "noise_levels": -2.0,
+        "staff_service": 0.0,
+        "value": -2.0,
+        "workspace_quality": 7.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "amenities": 10.0,
+        "atmosphere": 10.0,
+        "booking_flexibility": 10.0,
+        "cleanliness": 10.0,
+        "internet_speed": 10.0,
+        "location_accessibility": 10.0,
+        "noise_levels": 10.0,
+        "staff_service": 10.0,
+        "value": 10.0,
+        "workspace_quality": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 9,
+        "workspace_quality": 10,
+        "internet_speed": 18,
+        "value": 9,
+        "atmosphere": 6,
+        "cleanliness": 6,
+        "amenities": 16,
+        "location_accessibility": 6,
+        "booking_flexibility": 6,
+        "noise_levels": 14
+      },
+      "differences": {
+        "amenities": 6.0,
+        "atmosphere": -4.0,
+        "booking_flexibility": -4.0,
+        "cleanliness": -4.0,
+        "internet_speed": 8.0,
+        "location_accessibility": -4.0,
+        "noise_levels": 4.0,
+        "staff_service": -1.0,
+        "value": -1.0,
+        "workspace_quality": 0.0
+      },
+      "mae": 3.6
+    }
+  ]
+}

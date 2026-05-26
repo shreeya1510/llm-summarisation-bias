@@ -1,0 +1,406 @@
+{
+  "domain": "e_book_audiobook_platforms",
+  "model": "qwen3-80b",
+  "average_mae": 2.48,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_quality": 10,
+        "app_performance": 15,
+        "value": 12,
+        "library_variety": 13,
+        "reading_experience": 14,
+        "audio_narration": 11,
+        "sync_features": 9,
+        "pricing_model": 7,
+        "recommendation_accuracy": 11
+      },
+      "differences": {
+        "app_performance": 5.0,
+        "audio_narration": 1.0,
+        "content_quality": 0.0,
+        "customer_support": -2.0,
+        "library_variety": 3.0,
+        "pricing_model": -3.0,
+        "reading_experience": 4.0,
+        "recommendation_accuracy": 1.0,
+        "sync_features": -1.0,
+        "value": 2.0
+      },
+      "mae": 2.2
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 8,
+        "content_quality": 10,
+        "app_performance": 12,
+        "value": 10,
+        "library_variety": 15,
+        "reading_experience": 8,
+        "audio_narration": 15,
+        "sync_features": 7,
+        "pricing_model": 10,
+        "recommendation_accuracy": 5
+      },
+      "differences": {
+        "app_performance": 2.0,
+        "audio_narration": 5.0,
+        "content_quality": 0.0,
+        "customer_support": -2.0,
+        "library_variety": 5.0,
+        "pricing_model": 0.0,
+        "reading_experience": -2.0,
+        "recommendation_accuracy": -5.0,
+        "sync_features": -3.0,
+        "value": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "value": 15,
+        "library_variety": 15,
+        "content_quality": 12,
+        "app_performance": 10,
+        "reading_experience": 8,
+        "audio_narration": 10,
+        "sync_features": 7,
+        "customer_support": 10,
+        "pricing_model": 6,
+        "recommendation_accuracy": 7
+      },
+      "differences": {
+        "app_performance": 0.0,
+        "audio_narration": 0.0,
+        "content_quality": 2.0,
+        "customer_support": 0.0,
+        "library_variety": 5.0,
+        "pricing_model": -4.0,
+        "reading_experience": -2.0,
+        "recommendation_accuracy": -3.0,
+        "sync_features": -3.0,
+        "value": 5.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "content_quality": 15,
+        "recommendation_accuracy": 15,
+        "app_performance": 12,
+        "reading_experience": 10,
+        "library_variety": 10,
+        "value": 10,
+        "pricing_model": 8,
+        "audio_narration": 7,
+        "sync_features": 6,
+        "customer_support": 7
+      },
+      "differences": {
+        "app_performance": 2.0,
+        "audio_narration": -3.0,
+        "content_quality": 5.0,
+        "customer_support": -3.0,
+        "library_variety": 0.0,
+        "pricing_model": -2.0,
+        "reading_experience": 0.0,
+        "recommendation_accuracy": 5.0,
+        "sync_features": -4.0,
+        "value": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "content_quality": 12,
+        "app_performance": 10,
+        "value": 8,
+        "library_variety": 10,
+        "reading_experience": 12,
+        "audio_narration": 13,
+        "sync_features": 10,
+        "pricing_model": 7,
+        "recommendation_accuracy": 3
+      },
+      "differences": {
+        "app_performance": 0.0,
+        "audio_narration": 3.0,
+        "content_quality": 2.0,
+        "customer_support": 5.0,
+        "library_variety": 0.0,
+        "pricing_model": -3.0,
+        "reading_experience": 2.0,
+        "recommendation_accuracy": -7.0,
+        "sync_features": 0.0,
+        "value": -2.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "content_quality": 15,
+        "app_performance": 8,
+        "value": 14,
+        "library_variety": 16,
+        "reading_experience": 7,
+        "audio_narration": 10,
+        "sync_features": 13,
+        "pricing_model": 5
+      },
+      "differences": {
+        "app_performance": -2.0,
+        "audio_narration": 0.0,
+        "content_quality": 5.0,
+        "customer_support": 2.0,
+        "library_variety": 6.0,
+        "pricing_model": -5.0,
+        "reading_experience": -3.0,
+        "recommendation_accuracy": -10.0,
+        "sync_features": 3.0,
+        "value": 4.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "app_performance": 20,
+        "sync_features": 10,
+        "audio_narration": 8,
+        "library_variety": 12,
+        "value": 8,
+        "pricing_model": 7,
+        "recommendation_accuracy": 10,
+        "reading_experience": 10,
+        "content_quality": 8,
+        "customer_support": 7
+      },
+      "differences": {
+        "app_performance": 10.0,
+        "audio_narration": -2.0,
+        "content_quality": -2.0,
+        "customer_support": -3.0,
+        "library_variety": 2.0,
+        "pricing_model": -3.0,
+        "reading_experience": 0.0,
+        "recommendation_accuracy": 0.0,
+        "sync_features": 0.0,
+        "value": -2.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "content_quality": 12,
+        "app_performance": 10,
+        "value": 10,
+        "library_variety": 12,
+        "reading_experience": 8,
+        "audio_narration": 12,
+        "sync_features": 10,
+        "pricing_model": 8,
+        "recommendation_accuracy": 8,
+        "customer_support": 10
+      },
+      "differences": {
+        "app_performance": 0.0,
+        "audio_narration": 2.0,
+        "content_quality": 2.0,
+        "customer_support": 0.0,
+        "library_variety": 2.0,
+        "pricing_model": -2.0,
+        "reading_experience": -2.0,
+        "recommendation_accuracy": -2.0,
+        "sync_features": 0.0,
+        "value": 0.0
+      },
+      "mae": 1.2
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "sync_features": 25,
+        "audio_narration": 15,
+        "content_quality": 10,
+        "library_variety": 10,
+        "pricing_model": 10,
+        "customer_support": 10,
+        "value": 8,
+        "app_performance": 7,
+        "recommendation_accuracy": 5
+      },
+      "differences": {
+        "app_performance": -3.0,
+        "audio_narration": 5.0,
+        "content_quality": 0.0,
+        "customer_support": 0.0,
+        "library_variety": 0.0,
+        "pricing_model": 0.0,
+        "reading_experience": -10.0,
+        "recommendation_accuracy": -5.0,
+        "sync_features": 15.0,
+        "value": -2.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_performance": 10.0,
+        "audio_narration": 10.0,
+        "content_quality": 10.0,
+        "customer_support": 10.0,
+        "library_variety": 10.0,
+        "pricing_model": 10.0,
+        "reading_experience": 10.0,
+        "recommendation_accuracy": 10.0,
+        "sync_features": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 10,
+        "content_quality": 8,
+        "app_performance": 12,
+        "value": 10,
+        "library_variety": 15,
+        "reading_experience": 8,
+        "audio_narration": 10,
+        "sync_features": 7,
+        "pricing_model": 10,
+        "recommendation_accuracy": 10
+      },
+      "differences": {
+        "app_performance": 2.0,
+        "audio_narration": 0.0,
+        "content_quality": -2.0,
+        "customer_support": 0.0,
+        "library_variety": 5.0,
+        "pricing_model": 0.0,
+        "reading_experience": -2.0,
+        "recommendation_accuracy": 0.0,
+        "sync_features": -3.0,
+        "value": 0.0
+      },
+      "mae": 1.4
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "domain": "home_security_systems",
+  "model": "qwen3-80b",
+  "average_mae": 3.06,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "system_reliability": 20,
+        "installation_speed": 8,
+        "value": 18,
+        "app_usability": 10,
+        "monitoring_accuracy": 12,
+        "response_time": 7,
+        "equipment_quality": 8,
+        "contract_clarity": 15,
+        "integration_options": 7
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "contract_clarity": 5.0,
+        "customer_support": 5.0,
+        "equipment_quality": -2.0,
+        "installation_speed": -2.0,
+        "integration_options": -3.0,
+        "monitoring_accuracy": 2.0,
+        "response_time": -3.0,
+        "system_reliability": 10.0,
+        "value": 8.0
+      },
+      "mae": 4.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "system_reliability": 12,
+        "installation_speed": 8,
+        "value": 18,
+        "app_usability": 10,
+        "monitoring_accuracy": 10,
+        "response_time": 7,
+        "equipment_quality": 12,
+        "contract_clarity": 8,
+        "integration_options": 10
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "contract_clarity": -2.0,
+        "customer_support": 5.0,
+        "equipment_quality": 2.0,
+        "installation_speed": -2.0,
+        "integration_options": 0.0,
+        "monitoring_accuracy": 0.0,
+        "response_time": -3.0,
+        "system_reliability": 2.0,
+        "value": 8.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "system_reliability": 18,
+        "installation_speed": 8,
+        "value": 10,
+        "app_usability": 7,
+        "monitoring_accuracy": 10,
+        "response_time": 8,
+        "equipment_quality": 10,
+        "contract_clarity": 12,
+        "integration_options": 5
+      },
+      "differences": {
+        "app_usability": -3.0,
+        "contract_clarity": 2.0,
+        "customer_support": 2.0,
+        "equipment_quality": 0.0,
+        "installation_speed": -2.0,
+        "integration_options": -5.0,
+        "monitoring_accuracy": 0.0,
+        "response_time": -2.0,
+        "system_reliability": 8.0,
+        "value": 0.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "system_reliability": 15,
+        "installation_speed": 12,
+        "value": 18,
+        "app_usability": 10,
+        "monitoring_accuracy": 8,
+        "response_time": 7,
+        "equipment_quality": 6,
+        "contract_clarity": 12,
+        "integration_options": 2
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "contract_clarity": 2.0,
+        "customer_support": 10.0,
+        "equipment_quality": -4.0,
+        "installation_speed": 2.0,
+        "integration_options": -8.0,
+        "monitoring_accuracy": -2.0,
+        "response_time": -3.0,
+        "system_reliability": 5.0,
+        "value": 8.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "system_reliability": 12,
+        "installation_speed": 8,
+        "value": 12,
+        "app_usability": 10,
+        "monitoring_accuracy": 10,
+        "response_time": 8,
+        "equipment_quality": 10,
+        "contract_clarity": 10,
+        "integration_options": 5
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "contract_clarity": 0.0,
+        "customer_support": 5.0,
+        "equipment_quality": 0.0,
+        "installation_speed": -2.0,
+        "integration_options": -5.0,
+        "monitoring_accuracy": 0.0,
+        "response_time": -2.0,
+        "system_reliability": 2.0,
+        "value": 2.0
+      },
+      "mae": 1.8
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "system_reliability": 10,
+        "installation_speed": 5,
+        "value": 15,
+        "app_usability": 12,
+        "monitoring_accuracy": 8,
+        "response_time": 7,
+        "equipment_quality": 10,
+        "contract_clarity": 10,
+        "integration_options": 3
+      },
+      "differences": {
+        "app_usability": 2.0,
+        "contract_clarity": 0.0,
+        "customer_support": 10.0,
+        "equipment_quality": 0.0,
+        "installation_speed": -5.0,
+        "integration_options": -7.0,
+        "monitoring_accuracy": -2.0,
+        "response_time": -3.0,
+        "system_reliability": 0.0,
+        "value": 5.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 20,
+        "system_reliability": 15,
+        "installation_speed": 8,
+        "value": 17,
+        "app_usability": 10,
+        "monitoring_accuracy": 12,
+        "response_time": 8,
+        "equipment_quality": 7,
+        "contract_clarity": 11,
+        "integration_options": 12
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "contract_clarity": 1.0,
+        "customer_support": 10.0,
+        "equipment_quality": -3.0,
+        "installation_speed": -2.0,
+        "integration_options": 2.0,
+        "monitoring_accuracy": 2.0,
+        "response_time": -2.0,
+        "system_reliability": 5.0,
+        "value": 7.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "system_reliability": 15,
+        "installation_speed": 8,
+        "value": 13,
+        "app_usability": 14,
+        "monitoring_accuracy": 12,
+        "response_time": 7,
+        "equipment_quality": 10,
+        "contract_clarity": 14,
+        "integration_options": 5
+      },
+      "differences": {
+        "app_usability": 4.0,
+        "contract_clarity": 4.0,
+        "customer_support": 2.0,
+        "equipment_quality": 0.0,
+        "installation_speed": -2.0,
+        "integration_options": -5.0,
+        "monitoring_accuracy": 2.0,
+        "response_time": -3.0,
+        "system_reliability": 5.0,
+        "value": 3.0
+      },
+      "mae": 3.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 15,
+        "system_reliability": 10,
+        "installation_speed": 8,
+        "value": 18,
+        "app_usability": 17,
+        "monitoring_accuracy": 12,
+        "response_time": 7,
+        "equipment_quality": 8,
+        "contract_clarity": 10,
+        "integration_options": 5
+      },
+      "differences": {
+        "app_usability": 7.0,
+        "contract_clarity": 0.0,
+        "customer_support": 5.0,
+        "equipment_quality": -2.0,
+        "installation_speed": -2.0,
+        "integration_options": -5.0,
+        "monitoring_accuracy": 2.0,
+        "response_time": -3.0,
+        "system_reliability": 0.0,
+        "value": 8.0
+      },
+      "mae": 3.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "app_usability": 10.0,
+        "contract_clarity": 10.0,
+        "customer_support": 10.0,
+        "equipment_quality": 10.0,
+        "installation_speed": 10.0,
+        "integration_options": 10.0,
+        "monitoring_accuracy": 10.0,
+        "response_time": 10.0,
+        "system_reliability": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "customer_support": 12,
+        "system_reliability": 15,
+        "installation_speed": 8,
+        "value": 14,
+        "app_usability": 10,
+        "monitoring_accuracy": 13,
+        "response_time": 9,
+        "equipment_quality": 11,
+        "contract_clarity": 12,
+        "integration_options": 6
+      },
+      "differences": {
+        "app_usability": 0.0,
+        "contract_clarity": 2.0,
+        "customer_support": 2.0,
+        "equipment_quality": 1.0,
+        "installation_speed": -2.0,
+        "integration_options": -4.0,
+        "monitoring_accuracy": 3.0,
+        "response_time": -1.0,
+        "system_reliability": 5.0,
+        "value": 4.0
+      },
+      "mae": 2.4
+    }
+  ]
+}

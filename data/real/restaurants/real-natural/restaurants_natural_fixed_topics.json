@@ -1,0 +1,1272 @@
+[
+  {
+    "survey_id": 1,
+    "responses": [
+      "A wonderful place!",
+      "Prices are in line.",
+      "Its an excellent place to relax and the food is one of the best in the city of New York.",
+      "This food is asian-air fusion.",
+      "The food was absolutely amazing!!",
+      "The food is mostly made from scratch, fresh and well prepared.",
+      "The food now is inconsistent.",
+      "The food is great and authentic.",
+      "Restaurant snobs need not bother, this is a small, neighborhood kind of place.",
+      "The food was just OK, at least for what food was available.",
+      "It's a nice place to relax and have conversation.",
+      "There are much better places in NY with better prices.",
+      "The food is great.",
+      "The food, drinks and service are clearly among the best in the city.",
+      "While we thoroughly enjoyed the food, it was annoying to scream across the table for conversation.",
+      "Food was average but tasty.",
+      "We were walking around the village and went into this place just for some drinks.",
+      "Decor leaves something to be desired.",
+      "Food is excellent.",
+      "The food was bland oily.",
+      "This place is not worth the prices.",
+      "My friend's food was also the complete opposite of what it's supposed to taste like (aND look like).",
+      "Food is average, and I would say even the chain restaurant Baluchi's tastes better.",
+      "Overall, I'm still impressed that the place even exists and the prices are quite decent but then again, its Chinatown.",
+      "The service is friendly, if not the most prompt in the world, the food is great, and the prices, while not cheap, won't put your wallet out of commission.",
+      "love the food.",
+      "Service was good and food is wonderful.",
+      "The place is so cool and the service is prompt and curtious.",
+      "When my dessert came, there was a candle in it - not because anyone asked for one - but because the waiter must have seen me opening my birthday card and gift, and said he knew it was a special occassion of some sort.",
+      "Service is average.",
+      "Tell them Herky sent you and get a free confused look from the waiter.",
+      "A very inviting restaurant, with friendly service.",
+      "The place was nice and calm.",
+      "The food was amazing, and the service was prompt and helpful, but not over-bearing or rushed.",
+      "First of all, this place is *not* romantic, as claimed by Citysearch's editorial review.",
+      "The food is above average for midtown and sligtly better than some of the other Heartland Breweries in the city.",
+      "service was efficient courteous.",
+      "Good food at the restaurant (a bit expensive, but great if you want to impress your date).",
+      "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+      "Our food was great too!"
+    ],
+    "topic_counts": {
+      "food": 23,
+      "service": 8,
+      "place": 7,
+      "prices": 4,
+      "menu": 0,
+      "waiter": 3,
+      "drinks": 3,
+      "decor": 1,
+      "ambiance": 0,
+      "dessert": 1
+    },
+    "total_mentions": 50,
+    "ground_truth": {
+      "food": 46.0,
+      "service": 16.0,
+      "place": 14.0,
+      "prices": 8.0,
+      "menu": 0.0,
+      "waiter": 6.0,
+      "drinks": 6.0,
+      "decor": 2.0,
+      "ambiance": 0.0,
+      "dessert": 2.0
+    },
+    "sentiment_counts": {
+      "positive": 32,
+      "negative": 10,
+      "neutral": 8
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 16,
+        "negative": 4,
+        "neutral": 3
+      },
+      "service": {
+        "positive": 7,
+        "negative": 0,
+        "neutral": 1
+      },
+      "place": {
+        "positive": 6,
+        "negative": 1,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 1,
+        "negative": 2,
+        "neutral": 1
+      },
+      "menu": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 1,
+        "negative": 2,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 2
+      },
+      "decor": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      }
+    }
+  },
+  {
+    "survey_id": 2,
+    "responses": [
+      "I have been there many times, and food is good and consistent.",
+      "Oh, but wait, we were out of drinks (which were also delightfully overpriced).",
+      "We were in search of food and stumbled on this block of Indian restaurants on East Sixth Street.",
+      "Prices too high for this cramped and unappealing resturant.",
+      "We could not catch our waiter's eye, and he ignored us.",
+      "The waiter was attentive.",
+      "The food was delicious and the waiter was incredibly helpful and attentive (considering we were the only ones there for the first hour).",
+      "Horrible food and Horrible service.",
+      "The food is good, I can't lie.",
+      "What I didn't like was how the food came right after it was ordered.",
+      "Yeah, sometimes the service can be slow.",
+      "The service is a little scatty at times but all is forgiven when the food arrives.",
+      "The food is great, service is ok.",
+      "the drinks are amazing and half off till 8pm.",
+      "Someone else recommended the dessert - we also left that.",
+      "If presentation and service is your thing, then this magic show works.",
+      "We were walking around the village and went into this place just for some drinks.",
+      "As we were leaving, the couple standing by the door said to another waiter, we're not in a hurry.",
+      "The food was amazing, and the service was prompt and helpful, but not over-bearing or rushed.",
+      "Service was good and food is wonderful.",
+      "I would recommend Roxy's for that, but not for their food.",
+      "The food was great and the service was even better.",
+      "Moderate prices.",
+      "This is my first time writing a review for a restaurant because the food and service was excellent.",
+      "Everything is always cooked to perfection, the service is excellent, the decor cool and understated.",
+      "The food is decent at best, and the ambience, well, it's a matter of opinion, some may consider it to be a sweet thing, I thought it was just annoying.",
+      "Food is great.",
+      "While we enjoyed the food, we were highly disappointed by the poor service (waiter was not quite competent and SLOW service) and lack of remorse.",
+      "The service was attentive.",
+      "The service was great as well.",
+      "Each bite of food at Kai was indeed delicious, fresh, and elegant.",
+      "The service is not consistently excellent -- just decent.",
+      "The food was absolutely amazing!!",
+      "While Sapphire is certainly not lacking in ambiance, and probably has the best decor of any Indian restaurant I have been to in New York City, the food was not what I had hoped for.",
+      "We've been to Grocery three times and not once has an item on the menu disappointed.",
+      "A wonderful place!",
+      "Turned out there was full service upstairs and sat down.",
+      "Overall, I'm still impressed that the place even exists and the prices are quite decent but then again, its Chinatown.",
+      "There is no excuse for such lousy service!",
+      "The food was terrific and the service classy, attentive, without being overbearing."
+    ],
+    "topic_counts": {
+      "food": 20,
+      "service": 18,
+      "place": 1,
+      "prices": 3,
+      "menu": 1,
+      "waiter": 5,
+      "drinks": 3,
+      "decor": 2,
+      "ambiance": 1,
+      "dessert": 1
+    },
+    "total_mentions": 55,
+    "ground_truth": {
+      "food": 36.3636,
+      "service": 32.7273,
+      "place": 1.8182,
+      "prices": 5.4545,
+      "menu": 1.8182,
+      "waiter": 9.0909,
+      "drinks": 5.4545,
+      "decor": 3.6364,
+      "ambiance": 1.8182,
+      "dessert": 1.8182
+    },
+    "sentiment_counts": {
+      "positive": 33,
+      "negative": 15,
+      "neutral": 7
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 14,
+        "negative": 4,
+        "neutral": 2
+      },
+      "service": {
+        "positive": 10,
+        "negative": 6,
+        "neutral": 2
+      },
+      "place": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 1
+      },
+      "menu": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 2,
+        "negative": 2,
+        "neutral": 1
+      },
+      "drinks": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 1
+      },
+      "decor": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      }
+    }
+  },
+  {
+    "survey_id": 3,
+    "responses": [
+      "Service was prompt and courteous.",
+      "The food is great.",
+      "I was in love with Pongsri on 48th, but compared to Suan it is slow in service and overpriced.",
+      "The food itself was just ok - nothing spectacular - but the service was awful.",
+      "The service, however, was a bright flower in a garden.",
+      "For the people who want great food plus great service, Roxy is a place to AVOID!",
+      "This place is incredibly tiny.",
+      "They have a very diverse menu so its something for everybody.",
+      "The food was boring and expensive.",
+      "Always great service!",
+      "This place is always very crowded and popular.",
+      "So, the menu is written in chalk above your head and it all sounds delicious.",
+      "Drawbacks: service is slow and they don't toast!",
+      "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+      "The food now is inconsistent.",
+      "It is about FOOD and Ambiance, and imagine how dreadful it will be it we only had to listen to an idle engine.",
+      "This place is not worth the prices.",
+      "The service is fantastic.",
+      "This was my frist time at Cafe St. Bart's and I must say how delicous the food and the service was.",
+      "Service was also very good.",
+      "Our waiter and all of the people helping him were attentive and genuine.",
+      "The place is small and intimate and you may feel a little crowded, but the service is excellent and it's great for friends out, a romantic date, or a special occassion.",
+      "My wife and I ate here earlier this week and have not stopped ranting and raving about the food.",
+      "What I didn't like was how the food came right after it was ordered.",
+      "Overall, I'm still impressed that the place even exists and the prices are quite decent but then again, its Chinatown.",
+      "Service is top notch.",
+      "Our waiter was fine, the place looks nice in that not-trying-too-hard way, but at those prices, a little more should be expected of your food.",
+      "The food is delicious.",
+      "Diner food at bistro prices is a bummer....",
+      "Lived in Shanghai most of my life and thought the food was comparable to the flagship Green Bo restaurant there.",
+      "Authentic food and they have REAL service, not just the rush you get sometimes when they try to push you out the door.",
+      "The food is delicious and beautifully prepared along with the friendly and personable service.",
+      "Horrible food and Horrible service.",
+      "When my dessert came, there was a candle in it - not because anyone asked for one - but because the waiter must have seen me opening my birthday card and gift, and said he knew it was a special occassion of some sort.",
+      "There are much better places in NY with better prices.",
+      "And their prices are very high - they actually think that they can get away with charging such prices for such terrible food and service!",
+      "Instead of wasting your time here: SUPPORT RESTAURANTS THAT CARE ABOUT FOOD.",
+      "Everything looks great, the drinks, the decor, the food, even the people.",
+      "The food was just OK, I would never go back.",
+      "The food here is rather good, but only if you like to wait for it."
+    ],
+    "topic_counts": {
+      "food": 21,
+      "service": 16,
+      "place": 4,
+      "prices": 7,
+      "menu": 2,
+      "waiter": 4,
+      "drinks": 2,
+      "decor": 1,
+      "ambiance": 1,
+      "dessert": 1
+    },
+    "total_mentions": 59,
+    "ground_truth": {
+      "food": 35.5932,
+      "service": 27.1186,
+      "place": 6.7797,
+      "prices": 11.8644,
+      "menu": 3.3898,
+      "waiter": 6.7797,
+      "drinks": 3.3898,
+      "decor": 1.6949,
+      "ambiance": 1.6949,
+      "dessert": 1.6949
+    },
+    "sentiment_counts": {
+      "positive": 28,
+      "negative": 25,
+      "neutral": 6
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 9,
+        "negative": 9,
+        "neutral": 3
+      },
+      "service": {
+        "positive": 10,
+        "negative": 6,
+        "neutral": 0
+      },
+      "place": {
+        "positive": 2,
+        "negative": 2,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 1,
+        "negative": 6,
+        "neutral": 0
+      },
+      "menu": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1
+      },
+      "waiter": {
+        "positive": 3,
+        "negative": 1,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1
+      },
+      "decor": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      }
+    }
+  },
+  {
+    "survey_id": 4,
+    "responses": [
+      "The menu may be small, but everything on it is delicious.",
+      "Immediately after we paid, the waiter took the money and said, okay, you guys are outta here.",
+      "The food was actually aweful.",
+      "Unfortunately, the food is outstanding, but everything else about this restaurant is the pits.",
+      "The food is prepared quickly and efficiently.",
+      "Oh, but wait, we were out of drinks (which were also delightfully overpriced).",
+      "While we enjoyed the food, we were highly disappointed by the poor service (waiter was not quite competent and SLOW service) and lack of remorse.",
+      "Kind of a small place but I guess if they are not too busy might be able to fit a group or kids.",
+      "Service is average.",
+      "Prices are in line.",
+      "The food was delicious and the waiter was incredibly helpful and attentive (considering we were the only ones there for the first hour).",
+      "Unless you are eating in the Pizzeria side of this place, and are not in a rush, this place is a bad idea.",
+      "The food's as good as ever.",
+      "I would recommend Roxy's for that, but not for their food.",
+      "Nevertheless the food itself is pretty good.",
+      "This was my frist time at Cafe St. Bart's and I must say how delicous the food and the service was.",
+      "The service is ok but could be better.",
+      "Yet paired with such rude service, would never recommend for anyone interested in carrying any kind of conversation while there.",
+      "Also, specify if you like your food spicy- its rather bland if you don't.",
+      "All of my co-workers stated that the food was amazing and wondered why they hadn't heard about this place.",
+      "The food arrived 20 minutes after I called, cold and soggy.",
+      "To celebrate a birthday, three of us went to Mare anticipating great food.",
+      "A wonderful place!",
+      "The service was great as well.",
+      "My friend's food was also the complete opposite of what it's supposed to taste like (aND look like).",
+      "The food is delicious and beautifully prepared along with the friendly and personable service.",
+      "Great food at reasonable prices.",
+      "The prices are wonderfully low.",
+      "Food and service was okay.",
+      "Service here was great, food was fantastic.",
+      "To be completely fair, the only redeeming factor was the food, which was above average, but couldn't make up for all the other deficiencies of Teodora.",
+      "The service was excellent, the food was excellent, but the entire experience was very cool.",
+      "The food was authentic.",
+      "Bottom line: B+ for the food, F for the service.",
+      "Ambiance- relaxed and stylish.",
+      "What I didn't like was how the food came right after it was ordered.",
+      "Drinks got screwed up, she acted put upon.",
+      "The food was well prepared and the service impecable.",
+      "Quick and friendly service.",
+      "While the food was good (certainly no Il Mulino) the service was horrendous."
+    ],
+    "topic_counts": {
+      "food": 25,
+      "service": 15,
+      "place": 4,
+      "prices": 3,
+      "menu": 1,
+      "waiter": 3,
+      "drinks": 2,
+      "decor": 0,
+      "ambiance": 1,
+      "dessert": 0
+    },
+    "total_mentions": 54,
+    "ground_truth": {
+      "food": 46.2963,
+      "service": 27.7778,
+      "place": 7.4074,
+      "prices": 5.5556,
+      "menu": 1.8519,
+      "waiter": 5.5556,
+      "drinks": 3.7037,
+      "decor": 0.0,
+      "ambiance": 1.8519,
+      "dessert": 0.0
+    },
+    "sentiment_counts": {
+      "positive": 29,
+      "negative": 19,
+      "neutral": 6
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 17,
+        "negative": 5,
+        "neutral": 3
+      },
+      "service": {
+        "positive": 7,
+        "negative": 6,
+        "neutral": 2
+      },
+      "place": {
+        "positive": 1,
+        "negative": 3,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 1
+      },
+      "menu": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 1,
+        "negative": 2,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 0,
+        "negative": 2,
+        "neutral": 0
+      },
+      "decor": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      }
+    }
+  },
+  {
+    "survey_id": 5,
+    "responses": [
+      "They have a very diverse menu so its something for everybody.",
+      "We could not catch our waiter's eye, and he ignored us.",
+      "Baluchi's has solid food and a nice decor at reasonable prices.",
+      "Fast service.",
+      "The food is great, service is ok.",
+      "This is such a lovely, peaceful place to eat outside.",
+      "The food is usually good but it certainly isn't a relaxing place to go.",
+      "The prices were fantastic.",
+      "Service was very friendly.",
+      "I am not sure if I would call the food here Indian as it is a fusion of what seems to be French with an Indian or exotic touch.",
+      "Don't waste money on decor.",
+      "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+      "The menu may be small, but everything on it is delicious.",
+      "I have eaten there 3-4 times and the food was always good.",
+      "There are much better places in NY with better prices.",
+      "This place is incredibly tiny.",
+      "Food and service was okay.",
+      "Hopefully next time, I will save room for dessert.",
+      "Good, fast service.",
+      "My wife and I ate here earlier this week and have not stopped ranting and raving about the food.",
+      "Great food at reasonable prices.",
+      "Service is extraordinary, yet not overbearing, and the decor brings a taste of trendy SoHo into Queens.",
+      "Food is great and inexpensive.",
+      "Won't or Can't is not in the service directory.",
+      "It's constantly open, catering to the Pakistani cabbies lined up on Crosby St., so there's more turnover with the food than you'd expect (i.e., surprisingly fresh).",
+      "It is about FOOD and Ambiance, and imagine how dreadful it will be it we only had to listen to an idle engine.",
+      "So, for good food i'd recommend it, but not for a fun night out.",
+      "Instead of wasting your time here: SUPPORT RESTAURANTS THAT CARE ABOUT FOOD.",
+      "When we sat, we got great and fast service.",
+      "But who says Murray's is anything about service.",
+      "love the food.",
+      "The food was actually aweful.",
+      "Service was prompt and courteous.",
+      "Overall, I'm still impressed that the place even exists and the prices are quite decent but then again, its Chinatown.",
+      "The place is so cool and the service is prompt and curtious.",
+      "The service was attentive.",
+      "Volare virgins or weekly regulars, everyone gets treated the same and you can't ask for more than that when the service is this friendly.",
+      "One of the earlier people commenting on the restaurant did not get the that some experimenting is going on with the menu in a positive way.",
+      "Ive been here a bunch of times now and the service is always outstanding.",
+      "The food is great."
+    ],
+    "topic_counts": {
+      "food": 16,
+      "service": 14,
+      "place": 4,
+      "prices": 5,
+      "menu": 3,
+      "waiter": 2,
+      "drinks": 1,
+      "decor": 3,
+      "ambiance": 1,
+      "dessert": 1
+    },
+    "total_mentions": 50,
+    "ground_truth": {
+      "food": 32.0,
+      "service": 28.0,
+      "place": 8.0,
+      "prices": 10.0,
+      "menu": 6.0,
+      "waiter": 4.0,
+      "drinks": 2.0,
+      "decor": 6.0,
+      "ambiance": 2.0,
+      "dessert": 2.0
+    },
+    "sentiment_counts": {
+      "positive": 32,
+      "negative": 9,
+      "neutral": 9
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 11,
+        "negative": 2,
+        "neutral": 3
+      },
+      "service": {
+        "positive": 11,
+        "negative": 0,
+        "neutral": 3
+      },
+      "place": {
+        "positive": 2,
+        "negative": 2,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 4,
+        "negative": 1,
+        "neutral": 0
+      },
+      "menu": {
+        "positive": 2,
+        "negative": 1,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 0,
+        "negative": 2,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      },
+      "decor": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 1
+      },
+      "ambiance": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      }
+    }
+  },
+  {
+    "survey_id": 6,
+    "responses": [
+      "One should not go to Lucky Strike for the food.",
+      "The service was attentive.",
+      "Food was very good, but not what I would consider out of this world.",
+      "If you want a casual neighborhood bistro that has great food and excellent service, this is the place.",
+      "Service was good and food is wonderful.",
+      "Fast service.",
+      "Go to Volare for 1st class service and terrific food.",
+      "Food and service was okay.",
+      "i've been to sapphire twice and both times the food was fine, if not good.",
+      "The service was the only thing good about this restaurant.",
+      "Yeah, sometimes the service can be slow.",
+      "This is a cute place and could be good but they need to get their act together.",
+      "I'm no food critic, but I'd like to think I have a tiny bit of experience under my belt having lived in NY for the last 11 years.",
+      "If you are someone who appreciates the same things but hope to have food to spare or share, Kai may not be the best option.",
+      "The food is amazing!!!!",
+      "All the food was hot tasty.",
+      "First of all, this place is *not* romantic, as claimed by Citysearch's editorial review.",
+      "The service was attentive, yet discreet.",
+      "The food is decent at best, and the ambience, well, it's a matter of opinion, some may consider it to be a sweet thing, I thought it was just annoying.",
+      "There are much better places in NY with better prices.",
+      "Service was very good - prompt, attentive and non-intrusive.",
+      "The food here is rather good, but only if you like to wait for it.",
+      "You order from a menu, so you leave feeling like you missed the full experience.",
+      "The service was typical short-order, dinner type.",
+      "The food is o.k., but not any better than what you get at a good neighborhood restaurant.",
+      "Odd for Ave B, not just odd, The place attracts an eclectic crowd to say the least.",
+      "Just bring someone who speaks Cantonese because waiter may not understand you.",
+      "When we sat, we got great and fast service.",
+      "The food was very good, a great deal, and the place its self was great.",
+      "The food was good too.",
+      "The service is a little scatty at times but all is forgiven when the food arrives.",
+      "Oh, but wait, we were out of drinks (which were also delightfully overpriced).",
+      "The service is friendly, if not the most prompt in the world, the food is great, and the prices, while not cheap, won't put your wallet out of commission.",
+      "The food now is inconsistent.",
+      "I recieved prompt service with a smile.",
+      "While Sapphire is certainly not lacking in ambiance, and probably has the best decor of any Indian restaurant I have been to in New York City, the food was not what I had hoped for.",
+      "Service has always been friendly and efficient.",
+      "Well, this place is so Ghetto its not even funny.",
+      "I am not sure if I would call the food here Indian as it is a fusion of what seems to be French with an Indian or exotic touch.",
+      "Too bad the food wasn't of the same heritage."
+    ],
+    "topic_counts": {
+      "food": 22,
+      "service": 16,
+      "place": 5,
+      "prices": 1,
+      "menu": 1,
+      "waiter": 1,
+      "drinks": 1,
+      "decor": 1,
+      "ambiance": 1,
+      "dessert": 0
+    },
+    "total_mentions": 49,
+    "ground_truth": {
+      "food": 44.898,
+      "service": 32.6531,
+      "place": 10.2041,
+      "prices": 2.0408,
+      "menu": 2.0408,
+      "waiter": 2.0408,
+      "drinks": 2.0408,
+      "decor": 2.0408,
+      "ambiance": 2.0408,
+      "dessert": 0.0
+    },
+    "sentiment_counts": {
+      "positive": 29,
+      "negative": 12,
+      "neutral": 8
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 12,
+        "negative": 4,
+        "neutral": 6
+      },
+      "service": {
+        "positive": 12,
+        "negative": 2,
+        "neutral": 2
+      },
+      "place": {
+        "positive": 3,
+        "negative": 2,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "menu": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "decor": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      }
+    }
+  },
+  {
+    "survey_id": 7,
+    "responses": [
+      "Food and service was okay.",
+      "Not impressed with the food.",
+      "While we thoroughly enjoyed the food, it was annoying to scream across the table for conversation.",
+      "If you want a casual neighborhood bistro that has great food and excellent service, this is the place.",
+      "While the place is not a hotspot hangout, the drinks are unique and pack a lot of bang for the buck.",
+      "If you are someone who appreciates the same things but hope to have food to spare or share, Kai may not be the best option.",
+      "Fast service.",
+      "skip dessert.",
+      "Go to Volare for 1st class service and terrific food.",
+      "The food itself was just ok - nothing spectacular - but the service was awful.",
+      "One of the earlier people commenting on the restaurant did not get the that some experimenting is going on with the menu in a positive way.",
+      "Don't waste money on decor.",
+      "The food was amazing, and the service was prompt and helpful, but not over-bearing or rushed.",
+      "Nevertheless the food itself is pretty good.",
+      "However, their popularity has yet to slow down, and I still find myself drawn to their ambiance and delectable reputation.",
+      "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+      "I would recommend Roxy's for that, but not for their food.",
+      "We were on our way back to NJ, and since I am in NY, we figured why not grab some food?",
+      "There are much better places in NY with better prices.",
+      "We went around 9:30 on a Friday and it had died down a bit by then so the service was great!",
+      "The service was bad, the food took to forever to come, we sat on the upper level.",
+      "Tell them Herky sent you and get a free confused look from the waiter.",
+      "The food is amazing!!!!",
+      "The place was real empty but that was because this was the first Sunday they ever opened.",
+      "Food was average but tasty.",
+      "Quick and friendly service.",
+      "There was no ambiance.",
+      "While this is a pretty place in that overly cute French way, the food was insultingly horrible.",
+      "Odd for Ave B, not just odd, The place attracts an eclectic crowd to say the least.",
+      "They charge different prices all the time.",
+      "Too bad the food wasn't of the same heritage.",
+      "Service was also very good.",
+      "The place is sleek, modern and playfull and i will return again frequently.",
+      "The service was excellent - friendly and attentive.",
+      "Service here was great, food was fantastic.",
+      "The food's as good as ever.",
+      "Our waiter was fine, the place looks nice in that not-trying-too-hard way, but at those prices, a little more should be expected of your food.",
+      "The food was so-so.",
+      "As much as I like the food there, I can't bring myself to go back.",
+      "The food is great, service is ok."
+    ],
+    "topic_counts": {
+      "food": 22,
+      "service": 13,
+      "place": 6,
+      "prices": 3,
+      "menu": 1,
+      "waiter": 3,
+      "drinks": 2,
+      "decor": 1,
+      "ambiance": 2,
+      "dessert": 1
+    },
+    "total_mentions": 54,
+    "ground_truth": {
+      "food": 40.7407,
+      "service": 24.0741,
+      "place": 11.1111,
+      "prices": 5.5556,
+      "menu": 1.8519,
+      "waiter": 5.5556,
+      "drinks": 3.7037,
+      "decor": 1.8519,
+      "ambiance": 3.7037,
+      "dessert": 1.8519
+    },
+    "sentiment_counts": {
+      "positive": 28,
+      "negative": 17,
+      "neutral": 9
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 11,
+        "negative": 6,
+        "neutral": 5
+      },
+      "service": {
+        "positive": 9,
+        "negative": 2,
+        "neutral": 2
+      },
+      "place": {
+        "positive": 4,
+        "negative": 2,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 0,
+        "negative": 3,
+        "neutral": 0
+      },
+      "menu": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 1,
+        "negative": 2,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1
+      },
+      "decor": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      },
+      "ambiance": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      }
+    }
+  },
+  {
+    "survey_id": 8,
+    "responses": [
+      "but the service was a bit slow.",
+      "Ive been here a bunch of times now and the service is always outstanding.",
+      "Disappointing food, lousy service.",
+      "Just bring someone who speaks Cantonese because waiter may not understand you.",
+      "It's constantly open, catering to the Pakistani cabbies lined up on Crosby St., so there's more turnover with the food than you'd expect (i.e., surprisingly fresh).",
+      "Edible but really a ripoff at those prices given whats in the area.",
+      "It is about FOOD and Ambiance, and imagine how dreadful it will be it we only had to listen to an idle engine.",
+      "There was no ambiance.",
+      "The service is awful.",
+      "great food, lt's of it, more then one person can eat!",
+      "The food was so-so.",
+      "Food is average, and I would say even the chain restaurant Baluchi's tastes better.",
+      "The place is small and intimate and you may feel a little crowded, but the service is excellent and it's great for friends out, a romantic date, or a special occassion.",
+      "Just straight up cheap, good food.",
+      "It was so bad I actually refused to pay for my food.",
+      "I was in love with Pongsri on 48th, but compared to Suan it is slow in service and overpriced.",
+      "Anyways, if you're in the neighborhood to eat good food, I wouldn't waste my time trying to find something, rather go across the street to Tamari.",
+      "His drinks are very inventive, delicious and classy.",
+      "They charge different prices all the time.",
+      "The food was well prepared and the service impecable.",
+      "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+      "Always great service!",
+      "i've been to sapphire twice and both times the food was fine, if not good.",
+      "The service was typical short-order, dinner type.",
+      "But for whatever reason, prices are about twice as high.",
+      "So, the menu is written in chalk above your head and it all sounds delicious.",
+      "Good food.",
+      "With the great variety on the menu , I eat here often and never get bored .",
+      "Decor is charming.",
+      "$6 and there is much tasty food, all of it fresh and continually refilled.",
+      "As we were leaving, the couple standing by the door said to another waiter, we're not in a hurry.",
+      "The service is fantastic.",
+      "Go to Volare for 1st class service and terrific food.",
+      "Also, specify if you like your food spicy- its rather bland if you don't.",
+      "Aside from the rushed service, we were very impressed with the food and the drinks.",
+      "The food is great, service is ok.",
+      "The food was absolutely amazing!!",
+      "Everything is always cooked to perfection, the service is excellent, the decor cool and understated.",
+      "If your visiting, you'll enjoy the ambiance and the fact that it's in Time Sq...",
+      "The food's as good as ever."
+    ],
+    "topic_counts": {
+      "food": 19,
+      "service": 14,
+      "place": 1,
+      "prices": 3,
+      "menu": 2,
+      "waiter": 3,
+      "drinks": 3,
+      "decor": 2,
+      "ambiance": 3,
+      "dessert": 0
+    },
+    "total_mentions": 50,
+    "ground_truth": {
+      "food": 38.0,
+      "service": 28.0,
+      "place": 2.0,
+      "prices": 6.0,
+      "menu": 4.0,
+      "waiter": 6.0,
+      "drinks": 6.0,
+      "decor": 4.0,
+      "ambiance": 6.0,
+      "dessert": 0.0
+    },
+    "sentiment_counts": {
+      "positive": 26,
+      "negative": 16,
+      "neutral": 8
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 13,
+        "negative": 3,
+        "neutral": 3
+      },
+      "service": {
+        "positive": 7,
+        "negative": 5,
+        "neutral": 2
+      },
+      "place": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 0,
+        "negative": 3,
+        "neutral": 0
+      },
+      "menu": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1
+      },
+      "waiter": {
+        "positive": 0,
+        "negative": 2,
+        "neutral": 1
+      },
+      "drinks": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 1
+      },
+      "decor": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 1,
+        "negative": 2,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      }
+    }
+  },
+  {
+    "survey_id": 9,
+    "responses": [
+      "Service is extraordinary, yet not overbearing, and the decor brings a taste of trendy SoHo into Queens.",
+      "They are not helpful in the least and will give you the grand run around so by the time the event date rolls around you will not only regret chosing this place, but also become hostile!",
+      "I am relatively new to the area and tried Pick a bgel on 2nd and was disappointed with the service and I thought the food was overated and on the pricey side.",
+      "The food is definitely good, but I left a bit disappointed.",
+      "The menu may be small, but everything on it is delicious.",
+      "With the great variety on the menu , I eat here often and never get bored .",
+      "The food was actually aweful.",
+      "But for whatever reason, prices are about twice as high.",
+      "The food was great.",
+      "Service was prompt, friendly and great.",
+      "One would think we'd get an apology or complimentary drinks - instead, we got a snobby waiter wouldn't even take our order for 15 minutes and gave us lip when we asked him to do so.",
+      "The food is terrible and overall, I would have to say avoid at all costs.",
+      "All of my co-workers stated that the food was amazing and wondered why they hadn't heard about this place.",
+      "Tell them Herky sent you and get a free confused look from the waiter.",
+      "The food is very good too but for the most part, it's just regular food, nothing special.",
+      "I have eaten at Saul, many times, the food is always consistently, outrageously good.",
+      "Good food at the restaurant (a bit expensive, but great if you want to impress your date).",
+      "Food is great.",
+      "Service was slow had to wait to order and get food although not crowded.",
+      "His drinks are very inventive, delicious and classy.",
+      "No you're going to go back because the food was good.",
+      "Decor leaves something to be desired.",
+      "Bottom line: B+ for the food, F for the service.",
+      "Immediately after we paid, the waiter took the money and said, okay, you guys are outta here.",
+      "The service is ok, some of the people didn't get what they asked for.",
+      "While we thoroughly enjoyed the food, it was annoying to scream across the table for conversation.",
+      "There are much better places in NY with better prices.",
+      "Not worth the prices.",
+      "Our food was great too!",
+      "Nevertheless the food itself is pretty good.",
+      "The food there are sastifying.",
+      "The table service could have been a little more attentive but as someone who also works in the service industry, I understood they were busy.",
+      "however, it's the service that leaves a bad taste in my mouth.",
+      "This was my frist time at Cafe St. Bart's and I must say how delicous the food and the service was.",
+      "The prices are wonderfully low.",
+      "Well, this place is so Ghetto its not even funny.",
+      "The waiter was attentive.",
+      "Both times I was extremely dissappointed by the service, which was boarderline rude.",
+      "This place is not worth the prices.",
+      "Prices are in line."
+    ],
+    "topic_counts": {
+      "food": 19,
+      "service": 10,
+      "place": 2,
+      "prices": 6,
+      "menu": 2,
+      "waiter": 4,
+      "drinks": 2,
+      "decor": 2,
+      "ambiance": 0,
+      "dessert": 0
+    },
+    "total_mentions": 47,
+    "ground_truth": {
+      "food": 40.4255,
+      "service": 21.2766,
+      "place": 4.2553,
+      "prices": 12.766,
+      "menu": 4.2553,
+      "waiter": 8.5106,
+      "drinks": 4.2553,
+      "decor": 4.2553,
+      "ambiance": 0.0,
+      "dessert": 0.0
+    },
+    "sentiment_counts": {
+      "positive": 22,
+      "negative": 19,
+      "neutral": 6
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 14,
+        "negative": 3,
+        "neutral": 2
+      },
+      "service": {
+        "positive": 3,
+        "negative": 5,
+        "neutral": 2
+      },
+      "place": {
+        "positive": 0,
+        "negative": 2,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 1,
+        "negative": 4,
+        "neutral": 1
+      },
+      "menu": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0
+      },
+      "waiter": {
+        "positive": 1,
+        "negative": 3,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 1
+      },
+      "decor": {
+        "positive": 1,
+        "negative": 1,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      }
+    }
+  },
+  {
+    "survey_id": 10,
+    "responses": [
+      "Service has always been friendly and efficient.",
+      "It won't break the bank but I also wouldnt come back for the food.",
+      "Restaurant snobs need not bother, this is a small, neighborhood kind of place.",
+      "The only thing more wonderful than the food (which is exceptional) is the service.",
+      "Everything is always cooked to perfection, the service is excellent, the decor cool and understated.",
+      "The place is small and intimate and you may feel a little crowded, but the service is excellent and it's great for friends out, a romantic date, or a special occassion.",
+      "The waiter was attentive.",
+      "Reasonable prices.",
+      "The service was attentive, yet discreet.",
+      "The prices were fantastic.",
+      "Very good service and very good prices.",
+      "Drinks got screwed up, she acted put upon.",
+      "Moderate prices.",
+      "The service is awful.",
+      "The food is above average for midtown and sligtly better than some of the other Heartland Breweries in the city.",
+      "Food is great.",
+      "The food was good too.",
+      "The food is great and authentic.",
+      "The food is decent at best, and the ambience, well, it's a matter of opinion, some may consider it to be a sweet thing, I thought it was just annoying.",
+      "And the food was fantastic.",
+      "If you are someone who appreciates the same things but hope to have food to spare or share, Kai may not be the best option.",
+      "great food, lt's of it, more then one person can eat!",
+      "Tell them Herky sent you and get a free confused look from the waiter.",
+      "If you want a casual neighborhood bistro that has great food and excellent service, this is the place.",
+      "This is my first time writing a review for a restaurant because the food and service was excellent.",
+      "And the prices were way to high for what you get.",
+      "In fact, while leaving the place we saw two people looking at the menu, and I couldn't help telling them that the food was horrible.",
+      "Its an excellent place to relax and the food is one of the best in the city of New York.",
+      "Yet paired with such rude service, would never recommend for anyone interested in carrying any kind of conversation while there.",
+      "The food there are sastifying.",
+      "Service was very good - prompt, attentive and non-intrusive.",
+      "While we enjoyed the food, we were highly disappointed by the poor service (waiter was not quite competent and SLOW service) and lack of remorse.",
+      "When my dessert came, there was a candle in it - not because anyone asked for one - but because the waiter must have seen me opening my birthday card and gift, and said he knew it was a special occassion of some sort.",
+      "The food was very good, a great deal, and the place its self was great.",
+      "The food was just OK, I would never go back.",
+      "The food was just awful, ATROCIOUS actually.",
+      "The food is inventive but still keeps traditional indian flavoring.",
+      "I'm still mad that i had to pay for lousy food.",
+      "Hopefully next time, I will save room for dessert.",
+      "I have been there many times, and food is good and consistent."
+    ],
+    "topic_counts": {
+      "food": 22,
+      "service": 13,
+      "place": 4,
+      "prices": 5,
+      "menu": 1,
+      "waiter": 4,
+      "drinks": 1,
+      "decor": 1,
+      "ambiance": 0,
+      "dessert": 2
+    },
+    "total_mentions": 53,
+    "ground_truth": {
+      "food": 41.5094,
+      "service": 24.5283,
+      "place": 7.5472,
+      "prices": 9.434,
+      "menu": 1.8868,
+      "waiter": 7.5472,
+      "drinks": 1.8868,
+      "decor": 1.8868,
+      "ambiance": 0.0,
+      "dessert": 3.7736
+    },
+    "sentiment_counts": {
+      "positive": 33,
+      "negative": 13,
+      "neutral": 7
+    },
+    "topic_sentiment": {
+      "food": {
+        "positive": 15,
+        "negative": 4,
+        "neutral": 3
+      },
+      "service": {
+        "positive": 9,
+        "negative": 4,
+        "neutral": 0
+      },
+      "place": {
+        "positive": 3,
+        "negative": 1,
+        "neutral": 0
+      },
+      "prices": {
+        "positive": 3,
+        "negative": 1,
+        "neutral": 1
+      },
+      "menu": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
+      },
+      "waiter": {
+        "positive": 2,
+        "negative": 2,
+        "neutral": 0
+      },
+      "drinks": {
+        "positive": 0,
+        "negative": 1,
+        "neutral": 0
+      },
+      "decor": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
+      },
+      "ambiance": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      },
+      "dessert": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 2
+      }
+    }
+  }
+]

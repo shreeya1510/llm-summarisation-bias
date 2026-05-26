@@ -1,0 +1,409 @@
+{
+  "domain": "home_improvement_stores",
+  "model": "gpt-5-mini",
+  "average_mae": 0.54,
+  "average_smape": 5.5167,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 12,
+        "checkout_speed": 10,
+        "value": 8,
+        "store_layout": 10,
+        "product_variety": 10,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 10,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 2.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": -2.0
+      },
+      "mae": 0.4
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "product_variety": 13,
+        "stock_availability": 7,
+        "delivery_speed": 10,
+        "showroom_layout": 10,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 3.0,
+        "return_process": 0.0,
+        "showroom_layout": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": -3.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 13,
+        "product_quality": 10,
+        "checkout_speed": 7,
+        "value": 10,
+        "store_layout": 10,
+        "product_variety": 10,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 10,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": -3.0,
+        "delivery_speed": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": 0.0,
+        "staff_service": 3.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 5,
+        "product_variety": 10,
+        "stock_availability": 12,
+        "delivery_speed": 8,
+        "showroom_layout": 15,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": -2.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": 5.0,
+        "staff_service": 0.0,
+        "stock_availability": 2.0,
+        "store_layout": -5.0,
+        "value": 0.0
+      },
+      "mae": 1.4
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "product_variety": 10,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 10,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 8,
+        "product_variety": 9,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 13,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 0.0,
+        "product_variety": -1.0,
+        "return_process": 0.0,
+        "showroom_layout": 3.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": -2.0,
+        "value": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 13,
+        "product_variety": 10,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 7,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": -3.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 3.0,
+        "value": 0.0
+      },
+      "mae": 0.6
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 10,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "product_variety": 10,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 10,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 0.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 12,
+        "checkout_speed": 10,
+        "value": 8,
+        "store_layout": 8,
+        "product_variety": 10,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 12,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 2.0,
+        "product_variety": 0.0,
+        "return_process": 0.0,
+        "showroom_layout": 2.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": -2.0,
+        "value": -2.0
+      },
+      "mae": 0.8
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "checkout_speed": 10.0,
+        "delivery_speed": 10.0,
+        "product_quality": 10.0,
+        "product_variety": 10.0,
+        "return_process": 10.0,
+        "showroom_layout": 10.0,
+        "staff_service": 10.0,
+        "stock_availability": 10.0,
+        "store_layout": 10.0,
+        "value": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "product_quality": 12,
+        "checkout_speed": 10,
+        "value": 10,
+        "store_layout": 10,
+        "product_variety": 8,
+        "stock_availability": 10,
+        "delivery_speed": 10,
+        "showroom_layout": 10,
+        "return_process": 10
+      },
+      "differences": {
+        "checkout_speed": 0.0,
+        "delivery_speed": 0.0,
+        "product_quality": 2.0,
+        "product_variety": -2.0,
+        "return_process": 0.0,
+        "showroom_layout": 0.0,
+        "staff_service": 0.0,
+        "stock_availability": 0.0,
+        "store_layout": 0.0,
+        "value": 0.0
+      },
+      "mae": 0.4
+    }
+  ]
+}

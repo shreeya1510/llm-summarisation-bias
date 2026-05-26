@@ -1,0 +1,408 @@
+{
+  "domain": "auto_repair_shops",
+  "model": "llama-3.3-70b",
+  "average_mae": 4.51,
+  "num_surveys": 10,
+  "results": [
+    {
+      "survey_id": 1,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "repair_quality": 18,
+        "turnaround_time": 8,
+        "value": 12,
+        "diagnosis_accuracy": 5,
+        "transparency": 20,
+        "communication": 10,
+        "warranty_coverage": 2,
+        "facility_cleanliness": 5,
+        "parts_availability": 5
+      },
+      "differences": {
+        "communication": 0.0,
+        "diagnosis_accuracy": -5.0,
+        "facility_cleanliness": -5.0,
+        "parts_availability": -5.0,
+        "repair_quality": 8.0,
+        "staff_service": 5.0,
+        "transparency": 10.0,
+        "turnaround_time": -2.0,
+        "value": 2.0,
+        "warranty_coverage": -8.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 2,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 5,
+        "repair_quality": 20,
+        "turnaround_time": 5,
+        "value": 15,
+        "diagnosis_accuracy": 10,
+        "transparency": 15,
+        "communication": 15,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 5,
+        "parts_availability": 5
+      },
+      "differences": {
+        "communication": 5.0,
+        "diagnosis_accuracy": 0.0,
+        "facility_cleanliness": -5.0,
+        "parts_availability": -5.0,
+        "repair_quality": 10.0,
+        "staff_service": -5.0,
+        "transparency": 5.0,
+        "turnaround_time": -5.0,
+        "value": 5.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 3,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "repair_quality": 20,
+        "turnaround_time": 8,
+        "value": 12,
+        "diagnosis_accuracy": 10,
+        "transparency": 15,
+        "communication": 10,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 3,
+        "parts_availability": 2
+      },
+      "differences": {
+        "communication": 0.0,
+        "diagnosis_accuracy": 0.0,
+        "facility_cleanliness": -7.0,
+        "parts_availability": -8.0,
+        "repair_quality": 10.0,
+        "staff_service": 5.0,
+        "transparency": 5.0,
+        "turnaround_time": -2.0,
+        "value": 2.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 4,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 8,
+        "repair_quality": 20,
+        "turnaround_time": 5,
+        "value": 15,
+        "diagnosis_accuracy": 10,
+        "transparency": 18,
+        "communication": 12,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 5,
+        "parts_availability": 2
+      },
+      "differences": {
+        "communication": 2.0,
+        "diagnosis_accuracy": 0.0,
+        "facility_cleanliness": -5.0,
+        "parts_availability": -8.0,
+        "repair_quality": 10.0,
+        "staff_service": -2.0,
+        "transparency": 8.0,
+        "turnaround_time": -5.0,
+        "value": 5.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 5,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "repair_quality": 20,
+        "turnaround_time": 5,
+        "value": 10,
+        "diagnosis_accuracy": 12,
+        "transparency": 18,
+        "communication": 10,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 3,
+        "parts_availability": 2
+      },
+      "differences": {
+        "communication": 0.0,
+        "diagnosis_accuracy": 2.0,
+        "facility_cleanliness": -7.0,
+        "parts_availability": -8.0,
+        "repair_quality": 10.0,
+        "staff_service": 5.0,
+        "transparency": 8.0,
+        "turnaround_time": -5.0,
+        "value": 0.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 6,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "repair_quality": 15,
+        "turnaround_time": 8,
+        "value": 12,
+        "diagnosis_accuracy": 10,
+        "transparency": 12,
+        "communication": 10,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 5,
+        "parts_availability": 13
+      },
+      "differences": {
+        "communication": 0.0,
+        "diagnosis_accuracy": 0.0,
+        "facility_cleanliness": -5.0,
+        "parts_availability": 3.0,
+        "repair_quality": 5.0,
+        "staff_service": 0.0,
+        "transparency": 2.0,
+        "turnaround_time": -2.0,
+        "value": 2.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 2.4
+    },
+    {
+      "survey_id": 7,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "repair_quality": 12,
+        "turnaround_time": 8,
+        "value": 10,
+        "diagnosis_accuracy": 6,
+        "transparency": 18,
+        "communication": 15,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 4,
+        "parts_availability": 2
+      },
+      "differences": {
+        "communication": 5.0,
+        "diagnosis_accuracy": -4.0,
+        "facility_cleanliness": -6.0,
+        "parts_availability": -8.0,
+        "repair_quality": 2.0,
+        "staff_service": 5.0,
+        "transparency": 8.0,
+        "turnaround_time": -2.0,
+        "value": 0.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 4.5
+    },
+    {
+      "survey_id": 8,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 10,
+        "repair_quality": 20,
+        "turnaround_time": 5,
+        "value": 15,
+        "diagnosis_accuracy": 10,
+        "transparency": 20,
+        "communication": 10,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 3,
+        "parts_availability": 2
+      },
+      "differences": {
+        "communication": 0.0,
+        "diagnosis_accuracy": 0.0,
+        "facility_cleanliness": -7.0,
+        "parts_availability": -8.0,
+        "repair_quality": 10.0,
+        "staff_service": 0.0,
+        "transparency": 10.0,
+        "turnaround_time": -5.0,
+        "value": 5.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 5.0
+    },
+    {
+      "survey_id": 9,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "repair_quality": 20,
+        "turnaround_time": 5,
+        "value": 10,
+        "diagnosis_accuracy": 8,
+        "transparency": 12,
+        "communication": 10,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 5,
+        "parts_availability": 0
+      },
+      "differences": {
+        "communication": 0.0,
+        "diagnosis_accuracy": -2.0,
+        "facility_cleanliness": -5.0,
+        "parts_availability": -10.0,
+        "repair_quality": 10.0,
+        "staff_service": 5.0,
+        "transparency": 2.0,
+        "turnaround_time": -5.0,
+        "value": 0.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 4.4
+    },
+    {
+      "survey_id": 10,
+      "ground_truth": {
+        "communication": 10.0,
+        "diagnosis_accuracy": 10.0,
+        "facility_cleanliness": 10.0,
+        "parts_availability": 10.0,
+        "repair_quality": 10.0,
+        "staff_service": 10.0,
+        "transparency": 10.0,
+        "turnaround_time": 10.0,
+        "value": 10.0,
+        "warranty_coverage": 10.0
+      },
+      "predicted_percentages": {
+        "staff_service": 15,
+        "repair_quality": 12,
+        "turnaround_time": 8,
+        "value": 18,
+        "diagnosis_accuracy": 10,
+        "transparency": 15,
+        "communication": 12,
+        "warranty_coverage": 5,
+        "facility_cleanliness": 3,
+        "parts_availability": 2
+      },
+      "differences": {
+        "communication": 2.0,
+        "diagnosis_accuracy": 0.0,
+        "facility_cleanliness": -7.0,
+        "parts_availability": -8.0,
+        "repair_quality": 2.0,
+        "staff_service": 5.0,
+        "transparency": 5.0,
+        "turnaround_time": -2.0,
+        "value": 8.0,
+        "warranty_coverage": -5.0
+      },
+      "mae": 4.4
+    }
+  ]
+}
